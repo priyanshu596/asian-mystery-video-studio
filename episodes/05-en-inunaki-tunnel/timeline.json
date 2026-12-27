@@ -1,0 +1,1839 @@
+{
+  "id": "ep05-en-inunaki-tunnel",
+  "slug": "05-en-inunaki-tunnel",
+  "language": "en",
+  "viralMode": true,
+  "hookBanner": "JAPAN · SEALED WITH CONCRETE",
+  "title": "Why Japan Sealed This Tunnel Forever",
+  "subtitle": "The Old Inunaki Tunnel, Fukuoka",
+  "country": "Japan",
+  "region": "Miyawaka · Fukuoka",
+  "year": "1988",
+  "coordinates": "33.69° N, 130.56° E",
+  "category": "uncanny_folklore",
+  "closingQuestion": "Why won't locals drive past Old Inunaki after dark?",
+  "caseStatus": "RESTRICTED",
+  "accentColor": "#D93829",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1268,
+  "durationSeconds": 52.83,
+  "audioTrack": "episodes/05-en-inunaki-tunnel/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "Why did the",
+      "startMs": 60.0,
+      "endMs": 687.2,
+      "words": [
+        {
+          "word": "Why",
+          "startMs": 60.0,
+          "endMs": 269.1
+        },
+        {
+          "word": "did",
+          "startMs": 269.1,
+          "endMs": 478.1
+        },
+        {
+          "word": "the",
+          "startMs": 478.1,
+          "endMs": 687.2
+        }
+      ]
+    },
+    {
+      "text": "Japanese government wall",
+      "startMs": 687.2,
+      "endMs": 2220.2,
+      "words": [
+        {
+          "word": "Japanese",
+          "startMs": 687.2,
+          "endMs": 1244.6
+        },
+        {
+          "word": "government",
+          "startMs": 1244.6,
+          "endMs": 1941.5
+        },
+        {
+          "word": "wall",
+          "startMs": 1941.5,
+          "endMs": 2220.2
+        }
+      ]
+    },
+    {
+      "text": "off this mountain",
+      "startMs": 2220.2,
+      "endMs": 3265.5,
+      "words": [
+        {
+          "word": "off",
+          "startMs": 2220.2,
+          "endMs": 2429.3
+        },
+        {
+          "word": "this",
+          "startMs": 2429.3,
+          "endMs": 2708.0
+        },
+        {
+          "word": "mountain",
+          "startMs": 2708.0,
+          "endMs": 3265.5
+        }
+      ]
+    },
+    {
+      "text": "tunnel with giant",
+      "startMs": 3265.5,
+      "endMs": 4310.8,
+      "words": [
+        {
+          "word": "tunnel",
+          "startMs": 3265.5,
+          "endMs": 3683.6
+        },
+        {
+          "word": "with",
+          "startMs": 3683.6,
+          "endMs": 3962.4
+        },
+        {
+          "word": "giant",
+          "startMs": 3962.4,
+          "endMs": 4310.8
+        }
+      ]
+    },
+    {
+      "text": "concrete blocks—and ban",
+      "startMs": 4310.8,
+      "endMs": 5704.5,
+      "words": [
+        {
+          "word": "concrete",
+          "startMs": 4310.8,
+          "endMs": 4868.3
+        },
+        {
+          "word": "blocks—and",
+          "startMs": 4868.3,
+          "endMs": 5495.4
+        },
+        {
+          "word": "ban",
+          "startMs": 5495.4,
+          "endMs": 5704.5
+        }
+      ]
+    },
+    {
+      "text": "anyone from going",
+      "startMs": 5704.5,
+      "endMs": 6749.8,
+      "words": [
+        {
+          "word": "anyone",
+          "startMs": 5704.5,
+          "endMs": 6122.6
+        },
+        {
+          "word": "from",
+          "startMs": 6122.6,
+          "endMs": 6401.4
+        },
+        {
+          "word": "going",
+          "startMs": 6401.4,
+          "endMs": 6749.8
+        }
+      ]
+    },
+    {
+      "text": "near it?",
+      "startMs": 6749.8,
+      "endMs": 7342.1,
+      "words": [
+        {
+          "word": "near",
+          "startMs": 6749.8,
+          "endMs": 7028.5
+        },
+        {
+          "word": "it?",
+          "startMs": 7028.5,
+          "endMs": 7342.1
+        }
+      ]
+    },
+    {
+      "text": "Carved through freezing",
+      "startMs": 7562.1,
+      "endMs": 9140.0,
+      "words": [
+        {
+          "word": "Carved",
+          "startMs": 7562.1,
+          "endMs": 8012.9
+        },
+        {
+          "word": "through",
+          "startMs": 8012.9,
+          "endMs": 8538.9
+        },
+        {
+          "word": "freezing",
+          "startMs": 8538.9,
+          "endMs": 9140.0
+        }
+      ]
+    },
+    {
+      "text": "cedar mountains in",
+      "startMs": 9140.0,
+      "endMs": 10342.3,
+      "words": [
+        {
+          "word": "cedar",
+          "startMs": 9140.0,
+          "endMs": 9515.7
+        },
+        {
+          "word": "mountains",
+          "startMs": 9515.7,
+          "endMs": 10192.0
+        },
+        {
+          "word": "in",
+          "startMs": 10192.0,
+          "endMs": 10342.3
+        }
+      ]
+    },
+    {
+      "text": "1949, Old Inunaki",
+      "startMs": 10342.3,
+      "endMs": 11484.4,
+      "words": [
+        {
+          "word": "1949,",
+          "startMs": 10342.3,
+          "endMs": 10733.0
+        },
+        {
+          "word": "Old",
+          "startMs": 10733.0,
+          "endMs": 10958.4
+        },
+        {
+          "word": "Inunaki",
+          "startMs": 10958.4,
+          "endMs": 11484.4
+        }
+      ]
+    },
+    {
+      "text": "Tunnel was abandoned",
+      "startMs": 11484.4,
+      "endMs": 12837.0,
+      "words": [
+        {
+          "word": "Tunnel",
+          "startMs": 11484.4,
+          "endMs": 11935.3
+        },
+        {
+          "word": "was",
+          "startMs": 11935.3,
+          "endMs": 12160.7
+        },
+        {
+          "word": "abandoned",
+          "startMs": 12160.7,
+          "endMs": 12837.0
+        }
+      ]
+    },
+    {
+      "text": "after a wider",
+      "startMs": 12837.0,
+      "endMs": 13663.5,
+      "words": [
+        {
+          "word": "after",
+          "startMs": 12837.0,
+          "endMs": 13212.7
+        },
+        {
+          "word": "a",
+          "startMs": 13212.7,
+          "endMs": 13287.8
+        },
+        {
+          "word": "wider",
+          "startMs": 13287.8,
+          "endMs": 13663.5
+        }
+      ]
+    },
+    {
+      "text": "highway opened nearby.",
+      "startMs": 13663.5,
+      "endMs": 15279.0,
+      "words": [
+        {
+          "word": "highway",
+          "startMs": 13663.5,
+          "endMs": 14189.5
+        },
+        {
+          "word": "opened",
+          "startMs": 14189.5,
+          "endMs": 14640.3
+        },
+        {
+          "word": "nearby.",
+          "startMs": 14640.3,
+          "endMs": 15279.0
+        }
+      ]
+    },
+    {
+      "text": "Then in December",
+      "startMs": 15509.0,
+      "endMs": 16528.1,
+      "words": [
+        {
+          "word": "Then",
+          "startMs": 15509.0,
+          "endMs": 15800.2
+        },
+        {
+          "word": "in",
+          "startMs": 15800.2,
+          "endMs": 15945.8
+        },
+        {
+          "word": "December",
+          "startMs": 15945.8,
+          "endMs": 16528.1
+        }
+      ]
+    },
+    {
+      "text": "1988, a brutal",
+      "startMs": 16528.1,
+      "endMs": 17416.2,
+      "words": [
+        {
+          "word": "1988,",
+          "startMs": 16528.1,
+          "endMs": 16906.6
+        },
+        {
+          "word": "a",
+          "startMs": 16906.6,
+          "endMs": 16979.4
+        },
+        {
+          "word": "brutal",
+          "startMs": 16979.4,
+          "endMs": 17416.2
+        }
+      ]
+    },
+    {
+      "text": "murder inside the",
+      "startMs": 17416.2,
+      "endMs": 18508.1,
+      "words": [
+        {
+          "word": "murder",
+          "startMs": 17416.2,
+          "endMs": 17852.9
+        },
+        {
+          "word": "inside",
+          "startMs": 17852.9,
+          "endMs": 18289.7
+        },
+        {
+          "word": "the",
+          "startMs": 18289.7,
+          "endMs": 18508.1
+        }
+      ]
+    },
+    {
+      "text": "dark tunnel turned",
+      "startMs": 18508.1,
+      "endMs": 19672.7,
+      "words": [
+        {
+          "word": "dark",
+          "startMs": 18508.1,
+          "endMs": 18799.2
+        },
+        {
+          "word": "tunnel",
+          "startMs": 18799.2,
+          "endMs": 19236.0
+        },
+        {
+          "word": "turned",
+          "startMs": 19236.0,
+          "endMs": 19672.7
+        }
+      ]
+    },
+    {
+      "text": "the mountain road",
+      "startMs": 19672.7,
+      "endMs": 20764.6,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 19672.7,
+          "endMs": 19891.1
+        },
+        {
+          "word": "mountain",
+          "startMs": 19891.1,
+          "endMs": 20473.4
+        },
+        {
+          "word": "road",
+          "startMs": 20473.4,
+          "endMs": 20764.6
+        }
+      ]
+    },
+    {
+      "text": "into Japan's most",
+      "startMs": 20764.6,
+      "endMs": 21783.7,
+      "words": [
+        {
+          "word": "into",
+          "startMs": 20764.6,
+          "endMs": 21055.8
+        },
+        {
+          "word": "Japan's",
+          "startMs": 21055.8,
+          "endMs": 21492.5
+        },
+        {
+          "word": "most",
+          "startMs": 21492.5,
+          "endMs": 21783.7
+        }
+      ]
+    },
+    {
+      "text": "feared location.",
+      "startMs": 21783.7,
+      "endMs": 22984.8,
+      "words": [
+        {
+          "word": "feared",
+          "startMs": 21783.7,
+          "endMs": 22220.5
+        },
+        {
+          "word": "location.",
+          "startMs": 22220.5,
+          "endMs": 22984.8
+        }
+      ]
+    },
+    {
+      "text": "Soon, hikers began",
+      "startMs": 23214.8,
+      "endMs": 24293.2,
+      "words": [
+        {
+          "word": "Soon,",
+          "startMs": 23214.8,
+          "endMs": 23560.9
+        },
+        {
+          "word": "hikers",
+          "startMs": 23560.9,
+          "endMs": 23960.4
+        },
+        {
+          "word": "began",
+          "startMs": 23960.4,
+          "endMs": 24293.2
+        }
+      ]
+    },
+    {
+      "text": "reporting static-filled phone",
+      "startMs": 24293.2,
+      "endMs": 26023.9,
+      "words": [
+        {
+          "word": "reporting",
+          "startMs": 24293.2,
+          "endMs": 24892.3
+        },
+        {
+          "word": "static-filled",
+          "startMs": 24892.3,
+          "endMs": 25691.1
+        },
+        {
+          "word": "phone",
+          "startMs": 25691.1,
+          "endMs": 26023.9
+        }
+      ]
+    },
+    {
+      "text": "calls, car engines",
+      "startMs": 26023.9,
+      "endMs": 27102.3,
+      "words": [
+        {
+          "word": "calls,",
+          "startMs": 26023.9,
+          "endMs": 26436.6
+        },
+        {
+          "word": "car",
+          "startMs": 26436.6,
+          "endMs": 26636.3
+        },
+        {
+          "word": "engines",
+          "startMs": 26636.3,
+          "endMs": 27102.3
+        }
+      ]
+    },
+    {
+      "text": "dying at the",
+      "startMs": 27102.3,
+      "endMs": 27768.0,
+      "words": [
+        {
+          "word": "dying",
+          "startMs": 27102.3,
+          "endMs": 27435.1
+        },
+        {
+          "word": "at",
+          "startMs": 27435.1,
+          "endMs": 27568.3
+        },
+        {
+          "word": "the",
+          "startMs": 27568.3,
+          "endMs": 27768.0
+        }
+      ]
+    },
+    {
+      "text": "entrance, and rumors",
+      "startMs": 27768.0,
+      "endMs": 28979.5,
+      "words": [
+        {
+          "word": "entrance,",
+          "startMs": 27768.0,
+          "endMs": 28380.4
+        },
+        {
+          "word": "and",
+          "startMs": 28380.4,
+          "endMs": 28580.1
+        },
+        {
+          "word": "rumors",
+          "startMs": 28580.1,
+          "endMs": 28979.5
+        }
+      ]
+    },
+    {
+      "text": "of a hidden",
+      "startMs": 28979.5,
+      "endMs": 29578.6,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 28979.5,
+          "endMs": 29112.6
+        },
+        {
+          "word": "a",
+          "startMs": 29112.6,
+          "endMs": 29179.2
+        },
+        {
+          "word": "hidden",
+          "startMs": 29179.2,
+          "endMs": 29578.6
+        }
+      ]
+    },
+    {
+      "text": "village erased from",
+      "startMs": 29578.6,
+      "endMs": 30710.2,
+      "words": [
+        {
+          "word": "village",
+          "startMs": 29578.6,
+          "endMs": 30044.6
+        },
+        {
+          "word": "erased",
+          "startMs": 30044.6,
+          "endMs": 30444.0
+        },
+        {
+          "word": "from",
+          "startMs": 30444.0,
+          "endMs": 30710.2
+        }
+      ]
+    },
+    {
+      "text": "Japanese maps.",
+      "startMs": 30710.2,
+      "endMs": 31675.5,
+      "words": [
+        {
+          "word": "Japanese",
+          "startMs": 30710.2,
+          "endMs": 31242.8
+        },
+        {
+          "word": "maps.",
+          "startMs": 31242.8,
+          "endMs": 31675.5
+        }
+      ]
+    },
+    {
+      "text": "To stop trespassers",
+      "startMs": 31905.5,
+      "endMs": 32997.4,
+      "words": [
+        {
+          "word": "To",
+          "startMs": 31905.5,
+          "endMs": 32034.0
+        },
+        {
+          "word": "stop",
+          "startMs": 32034.0,
+          "endMs": 32290.9
+        },
+        {
+          "word": "trespassers",
+          "startMs": 32290.9,
+          "endMs": 32997.4
+        }
+      ]
+    },
+    {
+      "text": "from disappearing into",
+      "startMs": 32997.4,
+      "endMs": 34281.9,
+      "words": [
+        {
+          "word": "from",
+          "startMs": 32997.4,
+          "endMs": 33254.3
+        },
+        {
+          "word": "disappearing",
+          "startMs": 33254.3,
+          "endMs": 34025.0
+        },
+        {
+          "word": "into",
+          "startMs": 34025.0,
+          "endMs": 34281.9
+        }
+      ]
+    },
+    {
+      "text": "the pitch-black shaft,",
+      "startMs": 34281.9,
+      "endMs": 35515.1,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 34281.9,
+          "endMs": 34474.6
+        },
+        {
+          "word": "pitch-black",
+          "startMs": 34474.6,
+          "endMs": 35116.9
+        },
+        {
+          "word": "shaft,",
+          "startMs": 35116.9,
+          "endMs": 35515.1
+        }
+      ]
+    },
+    {
+      "text": "officials stacked massive",
+      "startMs": 35515.1,
+      "endMs": 36992.3,
+      "words": [
+        {
+          "word": "officials",
+          "startMs": 35515.1,
+          "endMs": 36093.1
+        },
+        {
+          "word": "stacked",
+          "startMs": 36093.1,
+          "endMs": 36542.7
+        },
+        {
+          "word": "massive",
+          "startMs": 36542.7,
+          "endMs": 36992.3
+        }
+      ]
+    },
+    {
+      "text": "concrete blocks across",
+      "startMs": 36992.3,
+      "endMs": 38276.9,
+      "words": [
+        {
+          "word": "concrete",
+          "startMs": 36992.3,
+          "endMs": 37506.1
+        },
+        {
+          "word": "blocks",
+          "startMs": 37506.1,
+          "endMs": 37891.5
+        },
+        {
+          "word": "across",
+          "startMs": 37891.5,
+          "endMs": 38276.9
+        }
+      ]
+    },
+    {
+      "text": "both mouths of",
+      "startMs": 38276.9,
+      "endMs": 39047.6,
+      "words": [
+        {
+          "word": "both",
+          "startMs": 38276.9,
+          "endMs": 38533.8
+        },
+        {
+          "word": "mouths",
+          "startMs": 38533.8,
+          "endMs": 38919.1
+        },
+        {
+          "word": "of",
+          "startMs": 38919.1,
+          "endMs": 39047.6
+        }
+      ]
+    },
+    {
+      "text": "the tunnel.",
+      "startMs": 39047.6,
+      "endMs": 39786.2,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 39047.6,
+          "endMs": 39240.3
+        },
+        {
+          "word": "tunnel.",
+          "startMs": 39240.3,
+          "endMs": 39786.2
+        }
+      ]
+    },
+    {
+      "text": "Yet visitors who",
+      "startMs": 40016.2,
+      "endMs": 40895.4,
+      "words": [
+        {
+          "word": "Yet",
+          "startMs": 40016.2,
+          "endMs": 40204.6
+        },
+        {
+          "word": "visitors",
+          "startMs": 40204.6,
+          "endMs": 40707.0
+        },
+        {
+          "word": "who",
+          "startMs": 40707.0,
+          "endMs": 40895.4
+        }
+      ]
+    },
+    {
+      "text": "hike past the",
+      "startMs": 40895.4,
+      "endMs": 41586.2,
+      "words": [
+        {
+          "word": "hike",
+          "startMs": 40895.4,
+          "endMs": 41146.6
+        },
+        {
+          "word": "past",
+          "startMs": 41146.6,
+          "endMs": 41397.8
+        },
+        {
+          "word": "the",
+          "startMs": 41397.8,
+          "endMs": 41586.2
+        }
+      ]
+    },
+    {
+      "text": "rusted guardrails after",
+      "startMs": 41586.2,
+      "endMs": 42904.9,
+      "words": [
+        {
+          "word": "rusted",
+          "startMs": 41586.2,
+          "endMs": 41963.0
+        },
+        {
+          "word": "guardrails",
+          "startMs": 41963.0,
+          "endMs": 42590.9
+        },
+        {
+          "word": "after",
+          "startMs": 42590.9,
+          "endMs": 42904.9
+        }
+      ]
+    },
+    {
+      "text": "midnight still claim",
+      "startMs": 42904.9,
+      "endMs": 44035.3,
+      "words": [
+        {
+          "word": "midnight",
+          "startMs": 42904.9,
+          "endMs": 43407.3
+        },
+        {
+          "word": "still",
+          "startMs": 43407.3,
+          "endMs": 43721.3
+        },
+        {
+          "word": "claim",
+          "startMs": 43721.3,
+          "endMs": 44035.3
+        }
+      ]
+    },
+    {
+      "text": "they hear footsteps",
+      "startMs": 44035.3,
+      "endMs": 45102.9,
+      "words": [
+        {
+          "word": "they",
+          "startMs": 44035.3,
+          "endMs": 44286.5
+        },
+        {
+          "word": "hear",
+          "startMs": 44286.5,
+          "endMs": 44537.7
+        },
+        {
+          "word": "footsteps",
+          "startMs": 44537.7,
+          "endMs": 45102.9
+        }
+      ]
+    },
+    {
+      "text": "echoing from behind",
+      "startMs": 45102.9,
+      "endMs": 46170.5,
+      "words": [
+        {
+          "word": "echoing",
+          "startMs": 45102.9,
+          "endMs": 45542.5
+        },
+        {
+          "word": "from",
+          "startMs": 45542.5,
+          "endMs": 45793.7
+        },
+        {
+          "word": "behind",
+          "startMs": 45793.7,
+          "endMs": 46170.5
+        }
+      ]
+    },
+    {
+      "text": "the solid concrete",
+      "startMs": 46170.5,
+      "endMs": 47175.3,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 46170.5,
+          "endMs": 46358.9
+        },
+        {
+          "word": "solid",
+          "startMs": 46358.9,
+          "endMs": 46672.9
+        },
+        {
+          "word": "concrete",
+          "startMs": 46672.9,
+          "endMs": 47175.3
+        }
+      ]
+    },
+    {
+      "text": "wall.",
+      "startMs": 47175.3,
+      "endMs": 47583.5,
+      "words": [
+        {
+          "word": "wall.",
+          "startMs": 47175.3,
+          "endMs": 47583.5
+        }
+      ]
+    },
+    {
+      "text": "And anyone who",
+      "startMs": 47813.4,
+      "endMs": 48636.6,
+      "words": [
+        {
+          "word": "And",
+          "startMs": 47813.4,
+          "endMs": 48019.2
+        },
+        {
+          "word": "anyone",
+          "startMs": 48019.2,
+          "endMs": 48430.8
+        },
+        {
+          "word": "who",
+          "startMs": 48430.8,
+          "endMs": 48636.6
+        }
+      ]
+    },
+    {
+      "text": "shines a flashlight",
+      "startMs": 48636.6,
+      "endMs": 49802.9,
+      "words": [
+        {
+          "word": "shines",
+          "startMs": 48636.6,
+          "endMs": 49048.2
+        },
+        {
+          "word": "a",
+          "startMs": 49048.2,
+          "endMs": 49116.8
+        },
+        {
+          "word": "flashlight",
+          "startMs": 49116.8,
+          "endMs": 49802.9
+        }
+      ]
+    },
+    {
+      "text": "on those mossy",
+      "startMs": 49802.9,
+      "endMs": 50626.1,
+      "words": [
+        {
+          "word": "on",
+          "startMs": 49802.9,
+          "endMs": 49940.1
+        },
+        {
+          "word": "those",
+          "startMs": 49940.1,
+          "endMs": 50283.1
+        },
+        {
+          "word": "mossy",
+          "startMs": 50283.1,
+          "endMs": 50626.1
+        }
+      ]
+    },
+    {
+      "text": "blocks immediately wonders...",
+      "startMs": 50626.1,
+      "endMs": 52444.0,
+      "words": [
+        {
+          "word": "blocks",
+          "startMs": 50626.1,
+          "endMs": 51037.7
+        },
+        {
+          "word": "immediately",
+          "startMs": 51037.7,
+          "endMs": 51792.3
+        },
+        {
+          "word": "wonders...",
+          "startMs": 51792.3,
+          "endMs": 52444.0
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "narration": "Why did the Japanese government wall off this mountain tunnel with giant concrete blocks—and ban anyone from going near it?",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "FUKUOKA, JAPAN // OLD INUNAKI",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 180,
+      "startMs": 0.0,
+      "endMs": 7482.1,
+      "words": [
+        {
+          "word": "Why",
+          "startMs": 60.0,
+          "endMs": 269.1
+        },
+        {
+          "word": "did",
+          "startMs": 269.1,
+          "endMs": 478.1
+        },
+        {
+          "word": "the",
+          "startMs": 478.1,
+          "endMs": 687.2
+        },
+        {
+          "word": "Japanese",
+          "startMs": 687.2,
+          "endMs": 1244.6
+        },
+        {
+          "word": "government",
+          "startMs": 1244.6,
+          "endMs": 1941.5
+        },
+        {
+          "word": "wall",
+          "startMs": 1941.5,
+          "endMs": 2220.2
+        },
+        {
+          "word": "off",
+          "startMs": 2220.2,
+          "endMs": 2429.3
+        },
+        {
+          "word": "this",
+          "startMs": 2429.3,
+          "endMs": 2708.0
+        },
+        {
+          "word": "mountain",
+          "startMs": 2708.0,
+          "endMs": 3265.5
+        },
+        {
+          "word": "tunnel",
+          "startMs": 3265.5,
+          "endMs": 3683.6
+        },
+        {
+          "word": "with",
+          "startMs": 3683.6,
+          "endMs": 3962.4
+        },
+        {
+          "word": "giant",
+          "startMs": 3962.4,
+          "endMs": 4310.8
+        },
+        {
+          "word": "concrete",
+          "startMs": 4310.8,
+          "endMs": 4868.3
+        },
+        {
+          "word": "blocks—and",
+          "startMs": 4868.3,
+          "endMs": 5495.4
+        },
+        {
+          "word": "ban",
+          "startMs": 5495.4,
+          "endMs": 5704.5
+        },
+        {
+          "word": "anyone",
+          "startMs": 5704.5,
+          "endMs": 6122.6
+        },
+        {
+          "word": "from",
+          "startMs": 6122.6,
+          "endMs": 6401.4
+        },
+        {
+          "word": "going",
+          "startMs": 6401.4,
+          "endMs": 6749.8
+        },
+        {
+          "word": "near",
+          "startMs": 6749.8,
+          "endMs": 7028.5
+        },
+        {
+          "word": "it?",
+          "startMs": 7028.5,
+          "endMs": 7342.1
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "narration": "Carved through freezing cedar mountains in 1949, Old Inunaki Tunnel was abandoned after a wider highway opened nearby.",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "BUILT 1949 // ABANDONED 1975",
+      "chapterTitle": null,
+      "startFrame": 180,
+      "durationInFrames": 190,
+      "startMs": 7482.1,
+      "endMs": 15429.0,
+      "words": [
+        {
+          "word": "Carved",
+          "startMs": 7562.1,
+          "endMs": 8012.9
+        },
+        {
+          "word": "through",
+          "startMs": 8012.9,
+          "endMs": 8538.9
+        },
+        {
+          "word": "freezing",
+          "startMs": 8538.9,
+          "endMs": 9140.0
+        },
+        {
+          "word": "cedar",
+          "startMs": 9140.0,
+          "endMs": 9515.7
+        },
+        {
+          "word": "mountains",
+          "startMs": 9515.7,
+          "endMs": 10192.0
+        },
+        {
+          "word": "in",
+          "startMs": 10192.0,
+          "endMs": 10342.3
+        },
+        {
+          "word": "1949,",
+          "startMs": 10342.3,
+          "endMs": 10733.0
+        },
+        {
+          "word": "Old",
+          "startMs": 10733.0,
+          "endMs": 10958.4
+        },
+        {
+          "word": "Inunaki",
+          "startMs": 10958.4,
+          "endMs": 11484.4
+        },
+        {
+          "word": "Tunnel",
+          "startMs": 11484.4,
+          "endMs": 11935.3
+        },
+        {
+          "word": "was",
+          "startMs": 11935.3,
+          "endMs": 12160.7
+        },
+        {
+          "word": "abandoned",
+          "startMs": 12160.7,
+          "endMs": 12837.0
+        },
+        {
+          "word": "after",
+          "startMs": 12837.0,
+          "endMs": 13212.7
+        },
+        {
+          "word": "a",
+          "startMs": 13212.7,
+          "endMs": 13287.8
+        },
+        {
+          "word": "wider",
+          "startMs": 13287.8,
+          "endMs": 13663.5
+        },
+        {
+          "word": "highway",
+          "startMs": 13663.5,
+          "endMs": 14189.5
+        },
+        {
+          "word": "opened",
+          "startMs": 14189.5,
+          "endMs": 14640.3
+        },
+        {
+          "word": "nearby.",
+          "startMs": 14640.3,
+          "endMs": 15279.0
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "narration": "Then in December 1988, a brutal murder inside the dark tunnel turned the mountain road into Japan's most feared location.",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "DECEMBER 1988 // TRUE CRIME",
+      "chapterTitle": null,
+      "startFrame": 370,
+      "durationInFrames": 185,
+      "startMs": 15429.0,
+      "endMs": 23134.8,
+      "words": [
+        {
+          "word": "Then",
+          "startMs": 15509.0,
+          "endMs": 15800.2
+        },
+        {
+          "word": "in",
+          "startMs": 15800.2,
+          "endMs": 15945.8
+        },
+        {
+          "word": "December",
+          "startMs": 15945.8,
+          "endMs": 16528.1
+        },
+        {
+          "word": "1988,",
+          "startMs": 16528.1,
+          "endMs": 16906.6
+        },
+        {
+          "word": "a",
+          "startMs": 16906.6,
+          "endMs": 16979.4
+        },
+        {
+          "word": "brutal",
+          "startMs": 16979.4,
+          "endMs": 17416.2
+        },
+        {
+          "word": "murder",
+          "startMs": 17416.2,
+          "endMs": 17852.9
+        },
+        {
+          "word": "inside",
+          "startMs": 17852.9,
+          "endMs": 18289.7
+        },
+        {
+          "word": "the",
+          "startMs": 18289.7,
+          "endMs": 18508.1
+        },
+        {
+          "word": "dark",
+          "startMs": 18508.1,
+          "endMs": 18799.2
+        },
+        {
+          "word": "tunnel",
+          "startMs": 18799.2,
+          "endMs": 19236.0
+        },
+        {
+          "word": "turned",
+          "startMs": 19236.0,
+          "endMs": 19672.7
+        },
+        {
+          "word": "the",
+          "startMs": 19672.7,
+          "endMs": 19891.1
+        },
+        {
+          "word": "mountain",
+          "startMs": 19891.1,
+          "endMs": 20473.4
+        },
+        {
+          "word": "road",
+          "startMs": 20473.4,
+          "endMs": 20764.6
+        },
+        {
+          "word": "into",
+          "startMs": 20764.6,
+          "endMs": 21055.8
+        },
+        {
+          "word": "Japan's",
+          "startMs": 21055.8,
+          "endMs": 21492.5
+        },
+        {
+          "word": "most",
+          "startMs": 21492.5,
+          "endMs": 21783.7
+        },
+        {
+          "word": "feared",
+          "startMs": 21783.7,
+          "endMs": 22220.5
+        },
+        {
+          "word": "location.",
+          "startMs": 22220.5,
+          "endMs": 22984.8
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "legend",
+      "narration": "Soon, hikers began reporting static-filled phone calls, car engines dying at the entrance, and rumors of a hidden village erased from Japanese maps.",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "THE ERASED VILLAGE",
+      "chapterTitle": null,
+      "startFrame": 555,
+      "durationInFrames": 209,
+      "startMs": 23134.8,
+      "endMs": 31825.5,
+      "words": [
+        {
+          "word": "Soon,",
+          "startMs": 23214.8,
+          "endMs": 23560.9
+        },
+        {
+          "word": "hikers",
+          "startMs": 23560.9,
+          "endMs": 23960.4
+        },
+        {
+          "word": "began",
+          "startMs": 23960.4,
+          "endMs": 24293.2
+        },
+        {
+          "word": "reporting",
+          "startMs": 24293.2,
+          "endMs": 24892.3
+        },
+        {
+          "word": "static-filled",
+          "startMs": 24892.3,
+          "endMs": 25691.1
+        },
+        {
+          "word": "phone",
+          "startMs": 25691.1,
+          "endMs": 26023.9
+        },
+        {
+          "word": "calls,",
+          "startMs": 26023.9,
+          "endMs": 26436.6
+        },
+        {
+          "word": "car",
+          "startMs": 26436.6,
+          "endMs": 26636.3
+        },
+        {
+          "word": "engines",
+          "startMs": 26636.3,
+          "endMs": 27102.3
+        },
+        {
+          "word": "dying",
+          "startMs": 27102.3,
+          "endMs": 27435.1
+        },
+        {
+          "word": "at",
+          "startMs": 27435.1,
+          "endMs": 27568.3
+        },
+        {
+          "word": "the",
+          "startMs": 27568.3,
+          "endMs": 27768.0
+        },
+        {
+          "word": "entrance,",
+          "startMs": 27768.0,
+          "endMs": 28380.4
+        },
+        {
+          "word": "and",
+          "startMs": 28380.4,
+          "endMs": 28580.1
+        },
+        {
+          "word": "rumors",
+          "startMs": 28580.1,
+          "endMs": 28979.5
+        },
+        {
+          "word": "of",
+          "startMs": 28979.5,
+          "endMs": 29112.6
+        },
+        {
+          "word": "a",
+          "startMs": 29112.6,
+          "endMs": 29179.2
+        },
+        {
+          "word": "hidden",
+          "startMs": 29179.2,
+          "endMs": 29578.6
+        },
+        {
+          "word": "village",
+          "startMs": 29578.6,
+          "endMs": 30044.6
+        },
+        {
+          "word": "erased",
+          "startMs": 30044.6,
+          "endMs": 30444.0
+        },
+        {
+          "word": "from",
+          "startMs": 30444.0,
+          "endMs": 30710.2
+        },
+        {
+          "word": "Japanese",
+          "startMs": 30710.2,
+          "endMs": 31242.8
+        },
+        {
+          "word": "maps.",
+          "startMs": 31242.8,
+          "endMs": 31675.5
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "barrier",
+      "narration": "To stop trespassers from disappearing into the pitch-black shaft, officials stacked massive concrete blocks across both mouths of the tunnel.",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "SEALED PERMANENTLY",
+      "chapterTitle": null,
+      "startFrame": 764,
+      "durationInFrames": 194,
+      "startMs": 31825.5,
+      "endMs": 39936.2,
+      "words": [
+        {
+          "word": "To",
+          "startMs": 31905.5,
+          "endMs": 32034.0
+        },
+        {
+          "word": "stop",
+          "startMs": 32034.0,
+          "endMs": 32290.9
+        },
+        {
+          "word": "trespassers",
+          "startMs": 32290.9,
+          "endMs": 32997.4
+        },
+        {
+          "word": "from",
+          "startMs": 32997.4,
+          "endMs": 33254.3
+        },
+        {
+          "word": "disappearing",
+          "startMs": 33254.3,
+          "endMs": 34025.0
+        },
+        {
+          "word": "into",
+          "startMs": 34025.0,
+          "endMs": 34281.9
+        },
+        {
+          "word": "the",
+          "startMs": 34281.9,
+          "endMs": 34474.6
+        },
+        {
+          "word": "pitch-black",
+          "startMs": 34474.6,
+          "endMs": 35116.9
+        },
+        {
+          "word": "shaft,",
+          "startMs": 35116.9,
+          "endMs": 35515.1
+        },
+        {
+          "word": "officials",
+          "startMs": 35515.1,
+          "endMs": 36093.1
+        },
+        {
+          "word": "stacked",
+          "startMs": 36093.1,
+          "endMs": 36542.7
+        },
+        {
+          "word": "massive",
+          "startMs": 36542.7,
+          "endMs": 36992.3
+        },
+        {
+          "word": "concrete",
+          "startMs": 36992.3,
+          "endMs": 37506.1
+        },
+        {
+          "word": "blocks",
+          "startMs": 37506.1,
+          "endMs": 37891.5
+        },
+        {
+          "word": "across",
+          "startMs": 37891.5,
+          "endMs": 38276.9
+        },
+        {
+          "word": "both",
+          "startMs": 38276.9,
+          "endMs": 38533.8
+        },
+        {
+          "word": "mouths",
+          "startMs": 38533.8,
+          "endMs": 38919.1
+        },
+        {
+          "word": "of",
+          "startMs": 38919.1,
+          "endMs": 39047.6
+        },
+        {
+          "word": "the",
+          "startMs": 39047.6,
+          "endMs": 39240.3
+        },
+        {
+          "word": "tunnel.",
+          "startMs": 39240.3,
+          "endMs": 39786.2
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "narration": "Yet visitors who hike past the rusted guardrails after midnight still claim they hear footsteps echoing from behind the solid concrete wall.",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "STILL WATCHED AT NIGHT",
+      "chapterTitle": null,
+      "startFrame": 958,
+      "durationInFrames": 188,
+      "startMs": 39936.2,
+      "endMs": 47733.4,
+      "words": [
+        {
+          "word": "Yet",
+          "startMs": 40016.2,
+          "endMs": 40204.6
+        },
+        {
+          "word": "visitors",
+          "startMs": 40204.6,
+          "endMs": 40707.0
+        },
+        {
+          "word": "who",
+          "startMs": 40707.0,
+          "endMs": 40895.4
+        },
+        {
+          "word": "hike",
+          "startMs": 40895.4,
+          "endMs": 41146.6
+        },
+        {
+          "word": "past",
+          "startMs": 41146.6,
+          "endMs": 41397.8
+        },
+        {
+          "word": "the",
+          "startMs": 41397.8,
+          "endMs": 41586.2
+        },
+        {
+          "word": "rusted",
+          "startMs": 41586.2,
+          "endMs": 41963.0
+        },
+        {
+          "word": "guardrails",
+          "startMs": 41963.0,
+          "endMs": 42590.9
+        },
+        {
+          "word": "after",
+          "startMs": 42590.9,
+          "endMs": 42904.9
+        },
+        {
+          "word": "midnight",
+          "startMs": 42904.9,
+          "endMs": 43407.3
+        },
+        {
+          "word": "still",
+          "startMs": 43407.3,
+          "endMs": 43721.3
+        },
+        {
+          "word": "claim",
+          "startMs": 43721.3,
+          "endMs": 44035.3
+        },
+        {
+          "word": "they",
+          "startMs": 44035.3,
+          "endMs": 44286.5
+        },
+        {
+          "word": "hear",
+          "startMs": 44286.5,
+          "endMs": 44537.7
+        },
+        {
+          "word": "footsteps",
+          "startMs": 44537.7,
+          "endMs": 45102.9
+        },
+        {
+          "word": "echoing",
+          "startMs": 45102.9,
+          "endMs": 45542.5
+        },
+        {
+          "word": "from",
+          "startMs": 45542.5,
+          "endMs": 45793.7
+        },
+        {
+          "word": "behind",
+          "startMs": 45793.7,
+          "endMs": 46170.5
+        },
+        {
+          "word": "the",
+          "startMs": 46170.5,
+          "endMs": 46358.9
+        },
+        {
+          "word": "solid",
+          "startMs": 46358.9,
+          "endMs": 46672.9
+        },
+        {
+          "word": "concrete",
+          "startMs": 46672.9,
+          "endMs": 47175.3
+        },
+        {
+          "word": "wall.",
+          "startMs": 47175.3,
+          "endMs": 47583.5
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "narration": "And anyone who shines a flashlight on those mossy blocks immediately wonders...",
+      "image": "episodes/05-en-inunaki-tunnel/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "ACCESS // FORBIDDEN",
+      "chapterTitle": null,
+      "startFrame": 1146,
+      "durationInFrames": 122,
+      "startMs": 47733.4,
+      "endMs": 52584.1,
+      "words": [
+        {
+          "word": "And",
+          "startMs": 47813.4,
+          "endMs": 48019.2
+        },
+        {
+          "word": "anyone",
+          "startMs": 48019.2,
+          "endMs": 48430.8
+        },
+        {
+          "word": "who",
+          "startMs": 48430.8,
+          "endMs": 48636.6
+        },
+        {
+          "word": "shines",
+          "startMs": 48636.6,
+          "endMs": 49048.2
+        },
+        {
+          "word": "a",
+          "startMs": 49048.2,
+          "endMs": 49116.8
+        },
+        {
+          "word": "flashlight",
+          "startMs": 49116.8,
+          "endMs": 49802.9
+        },
+        {
+          "word": "on",
+          "startMs": 49802.9,
+          "endMs": 49940.1
+        },
+        {
+          "word": "those",
+          "startMs": 49940.1,
+          "endMs": 50283.1
+        },
+        {
+          "word": "mossy",
+          "startMs": 50283.1,
+          "endMs": 50626.1
+        },
+        {
+          "word": "blocks",
+          "startMs": 50626.1,
+          "endMs": 51037.7
+        },
+        {
+          "word": "immediately",
+          "startMs": 51037.7,
+          "endMs": 51792.3
+        },
+        {
+          "word": "wonders...",
+          "startMs": 51792.3,
+          "endMs": 52444.0
+        }
+      ]
+    }
+  ]
+}

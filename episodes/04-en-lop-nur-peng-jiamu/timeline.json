@@ -1,0 +1,1799 @@
+{
+  "id": "ep04-en-lop-nur-peng-jiamu",
+  "slug": "04-en-lop-nur-peng-jiamu",
+  "language": "en",
+  "viralMode": true,
+  "hookBanner": "CHINA · 1980 · TOP-SECRET DESERT",
+  "title": "China's Deadest Desert Swallowed a Genius",
+  "subtitle": "The Vanishing of Peng Jiamu",
+  "country": "China",
+  "region": "Lop Nur · Xinjiang",
+  "year": "1980",
+  "coordinates": "40.50° N, 90.50° E",
+  "category": "unsolved",
+  "closingQuestion": "What really happened to Peng Jiamu in Lop Nur?",
+  "caseStatus": "UNSOLVED",
+  "accentColor": "#C83E2B",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1322,
+  "durationSeconds": 55.08,
+  "audioTrack": "episodes/04-en-lop-nur-peng-jiamu/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "How did China's",
+      "startMs": 60.0,
+      "endMs": 981.6,
+      "words": [
+        {
+          "word": "How",
+          "startMs": 60.0,
+          "endMs": 290.4
+        },
+        {
+          "word": "did",
+          "startMs": 290.4,
+          "endMs": 520.8
+        },
+        {
+          "word": "China's",
+          "startMs": 520.8,
+          "endMs": 981.6
+        }
+      ]
+    },
+    {
+      "text": "most famous scientist",
+      "startMs": 981.6,
+      "endMs": 2440.7,
+      "words": [
+        {
+          "word": "most",
+          "startMs": 981.6,
+          "endMs": 1288.7
+        },
+        {
+          "word": "famous",
+          "startMs": 1288.7,
+          "endMs": 1749.5
+        },
+        {
+          "word": "scientist",
+          "startMs": 1749.5,
+          "endMs": 2440.7
+        }
+      ]
+    },
+    {
+      "text": "vanish without a",
+      "startMs": 2440.7,
+      "endMs": 3515.8,
+      "words": [
+        {
+          "word": "vanish",
+          "startMs": 2440.7,
+          "endMs": 2901.4
+        },
+        {
+          "word": "without",
+          "startMs": 2901.4,
+          "endMs": 3439.0
+        },
+        {
+          "word": "a",
+          "startMs": 3439.0,
+          "endMs": 3515.8
+        }
+      ]
+    },
+    {
+      "text": "single footprint in",
+      "startMs": 3515.8,
+      "endMs": 4821.3,
+      "words": [
+        {
+          "word": "single",
+          "startMs": 3515.8,
+          "endMs": 3976.6
+        },
+        {
+          "word": "footprint",
+          "startMs": 3976.6,
+          "endMs": 4667.8
+        },
+        {
+          "word": "in",
+          "startMs": 4667.8,
+          "endMs": 4821.3
+        }
+      ]
+    },
+    {
+      "text": "the flattest desert",
+      "startMs": 4821.3,
+      "endMs": 6126.9,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 4821.3,
+          "endMs": 5051.7
+        },
+        {
+          "word": "flattest",
+          "startMs": 5051.7,
+          "endMs": 5666.1
+        },
+        {
+          "word": "desert",
+          "startMs": 5666.1,
+          "endMs": 6126.9
+        }
+      ]
+    },
+    {
+      "text": "on Earth?",
+      "startMs": 6126.9,
+      "endMs": 6856.4,
+      "words": [
+        {
+          "word": "on",
+          "startMs": 6126.9,
+          "endMs": 6280.5
+        },
+        {
+          "word": "Earth?",
+          "startMs": 6280.5,
+          "endMs": 6856.4
+        }
+      ]
+    },
+    {
+      "text": "In June 1980,",
+      "startMs": 7076.4,
+      "endMs": 8174.2,
+      "words": [
+        {
+          "word": "In",
+          "startMs": 7076.4,
+          "endMs": 7272.4
+        },
+        {
+          "word": "June",
+          "startMs": 7272.4,
+          "endMs": 7664.5
+        },
+        {
+          "word": "1980,",
+          "startMs": 7664.5,
+          "endMs": 8174.2
+        }
+      ]
+    },
+    {
+      "text": "biochemist Peng Jiamu",
+      "startMs": 8174.2,
+      "endMs": 10036.6,
+      "words": [
+        {
+          "word": "biochemist",
+          "startMs": 8174.2,
+          "endMs": 9154.4
+        },
+        {
+          "word": "Peng",
+          "startMs": 9154.4,
+          "endMs": 9546.5
+        },
+        {
+          "word": "Jiamu",
+          "startMs": 9546.5,
+          "endMs": 10036.6
+        }
+      ]
+    },
+    {
+      "text": "led an expedition",
+      "startMs": 10036.6,
+      "endMs": 11506.9,
+      "words": [
+        {
+          "word": "led",
+          "startMs": 10036.6,
+          "endMs": 10330.6
+        },
+        {
+          "word": "an",
+          "startMs": 10330.6,
+          "endMs": 10526.7
+        },
+        {
+          "word": "expedition",
+          "startMs": 10526.7,
+          "endMs": 11506.9
+        }
+      ]
+    },
+    {
+      "text": "deep into Lop",
+      "startMs": 11506.9,
+      "endMs": 12585.1,
+      "words": [
+        {
+          "word": "deep",
+          "startMs": 11506.9,
+          "endMs": 11898.9
+        },
+        {
+          "word": "into",
+          "startMs": 11898.9,
+          "endMs": 12291.0
+        },
+        {
+          "word": "Lop",
+          "startMs": 12291.0,
+          "endMs": 12585.1
+        }
+      ]
+    },
+    {
+      "text": "Nur—the dried nuclear",
+      "startMs": 12585.1,
+      "endMs": 14349.4,
+      "words": [
+        {
+          "word": "Nur—the",
+          "startMs": 12585.1,
+          "endMs": 13173.2
+        },
+        {
+          "word": "dried",
+          "startMs": 13173.2,
+          "endMs": 13663.3
+        },
+        {
+          "word": "nuclear",
+          "startMs": 13663.3,
+          "endMs": 14349.4
+        }
+      ]
+    },
+    {
+      "text": "test basin locals",
+      "startMs": 14349.4,
+      "endMs": 15819.7,
+      "words": [
+        {
+          "word": "test",
+          "startMs": 14349.4,
+          "endMs": 14741.5
+        },
+        {
+          "word": "basin",
+          "startMs": 14741.5,
+          "endMs": 15231.6
+        },
+        {
+          "word": "locals",
+          "startMs": 15231.6,
+          "endMs": 15819.7
+        }
+      ]
+    },
+    {
+      "text": "call the Sea",
+      "startMs": 15819.7,
+      "endMs": 16799.9,
+      "words": [
+        {
+          "word": "call",
+          "startMs": 15819.7,
+          "endMs": 16211.8
+        },
+        {
+          "word": "the",
+          "startMs": 16211.8,
+          "endMs": 16505.8
+        },
+        {
+          "word": "Sea",
+          "startMs": 16505.8,
+          "endMs": 16799.9
+        }
+      ]
+    },
+    {
+      "text": "of Death.",
+      "startMs": 16799.9,
+      "endMs": 17731.1,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 16799.9,
+          "endMs": 16995.9
+        },
+        {
+          "word": "Death.",
+          "startMs": 16995.9,
+          "endMs": 17731.1
+        }
+      ]
+    },
+    {
+      "text": "When their fuel",
+      "startMs": 17961.1,
+      "endMs": 18938.1,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 17961.1,
+          "endMs": 18261.7
+        },
+        {
+          "word": "their",
+          "startMs": 18261.7,
+          "endMs": 18637.5
+        },
+        {
+          "word": "fuel",
+          "startMs": 18637.5,
+          "endMs": 18938.1
+        }
+      ]
+    },
+    {
+      "text": "and water nearly",
+      "startMs": 18938.1,
+      "endMs": 19990.2,
+      "words": [
+        {
+          "word": "and",
+          "startMs": 18938.1,
+          "endMs": 19163.5
+        },
+        {
+          "word": "water",
+          "startMs": 19163.5,
+          "endMs": 19539.3
+        },
+        {
+          "word": "nearly",
+          "startMs": 19539.3,
+          "endMs": 19990.2
+        }
+      ]
+    },
+    {
+      "text": "ran out,",
+      "startMs": 19990.2,
+      "endMs": 20531.3,
+      "words": [
+        {
+          "word": "ran",
+          "startMs": 19990.2,
+          "endMs": 20215.7
+        },
+        {
+          "word": "out,",
+          "startMs": 20215.7,
+          "endMs": 20531.3
+        }
+      ]
+    },
+    {
+      "text": "Peng refused to",
+      "startMs": 20531.3,
+      "endMs": 21508.3,
+      "words": [
+        {
+          "word": "Peng",
+          "startMs": 20531.3,
+          "endMs": 20831.9
+        },
+        {
+          "word": "refused",
+          "startMs": 20831.9,
+          "endMs": 21358.0
+        },
+        {
+          "word": "to",
+          "startMs": 21358.0,
+          "endMs": 21508.3
+        }
+      ]
+    },
+    {
+      "text": "pay for an",
+      "startMs": 21508.3,
+      "endMs": 22109.5,
+      "words": [
+        {
+          "word": "pay",
+          "startMs": 21508.3,
+          "endMs": 21733.7
+        },
+        {
+          "word": "for",
+          "startMs": 21733.7,
+          "endMs": 21959.2
+        },
+        {
+          "word": "an",
+          "startMs": 21959.2,
+          "endMs": 22109.5
+        }
+      ]
+    },
+    {
+      "text": "expensive military helicopter",
+      "startMs": 22109.5,
+      "endMs": 24138.6,
+      "words": [
+        {
+          "word": "expensive",
+          "startMs": 22109.5,
+          "endMs": 22785.9
+        },
+        {
+          "word": "military",
+          "startMs": 22785.9,
+          "endMs": 23387.1
+        },
+        {
+          "word": "helicopter",
+          "startMs": 23387.1,
+          "endMs": 24138.6
+        }
+      ]
+    },
+    {
+      "text": "rescue.",
+      "startMs": 24138.6,
+      "endMs": 24777.4,
+      "words": [
+        {
+          "word": "rescue.",
+          "startMs": 24138.6,
+          "endMs": 24777.4
+        }
+      ]
+    },
+    {
+      "text": "The next morning,",
+      "startMs": 25007.4,
+      "endMs": 26200.4,
+      "words": [
+        {
+          "word": "The",
+          "startMs": 25007.4,
+          "endMs": 25242.9
+        },
+        {
+          "word": "next",
+          "startMs": 25242.9,
+          "endMs": 25556.8
+        },
+        {
+          "word": "morning,",
+          "startMs": 25556.8,
+          "endMs": 26200.4
+        }
+      ]
+    },
+    {
+      "text": "his team found",
+      "startMs": 26200.4,
+      "endMs": 27142.2,
+      "words": [
+        {
+          "word": "his",
+          "startMs": 26200.4,
+          "endMs": 26435.8
+        },
+        {
+          "word": "team",
+          "startMs": 26435.8,
+          "endMs": 26749.7
+        },
+        {
+          "word": "found",
+          "startMs": 26749.7,
+          "endMs": 27142.2
+        }
+      ]
+    },
+    {
+      "text": "his jeep empty—and",
+      "startMs": 27142.2,
+      "endMs": 28319.4,
+      "words": [
+        {
+          "word": "his",
+          "startMs": 27142.2,
+          "endMs": 27377.6
+        },
+        {
+          "word": "jeep",
+          "startMs": 27377.6,
+          "endMs": 27691.6
+        },
+        {
+          "word": "empty—and",
+          "startMs": 27691.6,
+          "endMs": 28319.4
+        }
+      ]
+    },
+    {
+      "text": "one handwritten line",
+      "startMs": 28319.4,
+      "endMs": 29732.1,
+      "words": [
+        {
+          "word": "one",
+          "startMs": 28319.4,
+          "endMs": 28554.9
+        },
+        {
+          "word": "handwritten",
+          "startMs": 28554.9,
+          "endMs": 29418.2
+        },
+        {
+          "word": "line",
+          "startMs": 29418.2,
+          "endMs": 29732.1
+        }
+      ]
+    },
+    {
+      "text": "on his map:",
+      "startMs": 29732.1,
+      "endMs": 30454.2,
+      "words": [
+        {
+          "word": "on",
+          "startMs": 29732.1,
+          "endMs": 29889.1
+        },
+        {
+          "word": "his",
+          "startMs": 29889.1,
+          "endMs": 30124.6
+        },
+        {
+          "word": "map:",
+          "startMs": 30124.6,
+          "endMs": 30454.2
+        }
+      ]
+    },
+    {
+      "text": "I have gone",
+      "startMs": 30454.2,
+      "endMs": 31160.6,
+      "words": [
+        {
+          "word": "I",
+          "startMs": 30454.2,
+          "endMs": 30532.7
+        },
+        {
+          "word": "have",
+          "startMs": 30532.7,
+          "endMs": 30846.6
+        },
+        {
+          "word": "gone",
+          "startMs": 30846.6,
+          "endMs": 31160.6
+        }
+      ]
+    },
+    {
+      "text": "east to find",
+      "startMs": 31160.6,
+      "endMs": 31945.4,
+      "words": [
+        {
+          "word": "east",
+          "startMs": 31160.6,
+          "endMs": 31474.5
+        },
+        {
+          "word": "to",
+          "startMs": 31474.5,
+          "endMs": 31631.5
+        },
+        {
+          "word": "find",
+          "startMs": 31631.5,
+          "endMs": 31945.4
+        }
+      ]
+    },
+    {
+      "text": "water.",
+      "startMs": 31945.4,
+      "endMs": 32534.0,
+      "words": [
+        {
+          "word": "water.",
+          "startMs": 31945.4,
+          "endMs": 32534.0
+        }
+      ]
+    },
+    {
+      "text": "China launched one",
+      "startMs": 32774.0,
+      "endMs": 34034.0,
+      "words": [
+        {
+          "word": "China",
+          "startMs": 32774.0,
+          "endMs": 33167.8
+        },
+        {
+          "word": "launched",
+          "startMs": 33167.8,
+          "endMs": 33797.8
+        },
+        {
+          "word": "one",
+          "startMs": 33797.8,
+          "endMs": 34034.0
+        }
+      ]
+    },
+    {
+      "text": "of the largest",
+      "startMs": 34034.0,
+      "endMs": 34979.1,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 34034.0,
+          "endMs": 34191.5
+        },
+        {
+          "word": "the",
+          "startMs": 34191.5,
+          "endMs": 34427.8
+        },
+        {
+          "word": "largest",
+          "startMs": 34427.8,
+          "endMs": 34979.1
+        }
+      ]
+    },
+    {
+      "text": "manhunts in history.",
+      "startMs": 34979.1,
+      "endMs": 36514.7,
+      "words": [
+        {
+          "word": "manhunts",
+          "startMs": 34979.1,
+          "endMs": 35609.1
+        },
+        {
+          "word": "in",
+          "startMs": 35609.1,
+          "endMs": 35766.6
+        },
+        {
+          "word": "history.",
+          "startMs": 35766.6,
+          "endMs": 36514.7
+        }
+      ]
+    },
+    {
+      "text": "Dozens of aircraft,",
+      "startMs": 36514.7,
+      "endMs": 37869.3,
+      "words": [
+        {
+          "word": "Dozens",
+          "startMs": 36514.7,
+          "endMs": 36987.3
+        },
+        {
+          "word": "of",
+          "startMs": 36987.3,
+          "endMs": 37144.8
+        },
+        {
+          "word": "aircraft,",
+          "startMs": 37144.8,
+          "endMs": 37869.3
+        }
+      ]
+    },
+    {
+      "text": "helicopters, and over",
+      "startMs": 37869.3,
+      "endMs": 39381.3,
+      "words": [
+        {
+          "word": "helicopters,",
+          "startMs": 37869.3,
+          "endMs": 38830.1
+        },
+        {
+          "word": "and",
+          "startMs": 38830.1,
+          "endMs": 39066.3
+        },
+        {
+          "word": "over",
+          "startMs": 39066.3,
+          "endMs": 39381.3
+        }
+      ]
+    },
+    {
+      "text": "a thousand soldiers",
+      "startMs": 39381.3,
+      "endMs": 40720.1,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 39381.3,
+          "endMs": 39460.1
+        },
+        {
+          "word": "thousand",
+          "startMs": 39460.1,
+          "endMs": 40090.1
+        },
+        {
+          "word": "soldiers",
+          "startMs": 40090.1,
+          "endMs": 40720.1
+        }
+      ]
+    },
+    {
+      "text": "combed every mile",
+      "startMs": 40720.1,
+      "endMs": 41901.4,
+      "words": [
+        {
+          "word": "combed",
+          "startMs": 40720.1,
+          "endMs": 41192.7
+        },
+        {
+          "word": "every",
+          "startMs": 41192.7,
+          "endMs": 41586.4
+        },
+        {
+          "word": "mile",
+          "startMs": 41586.4,
+          "endMs": 41901.4
+        }
+      ]
+    },
+    {
+      "text": "of salt crust.",
+      "startMs": 41901.4,
+      "endMs": 42964.6,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 41901.4,
+          "endMs": 42058.9
+        },
+        {
+          "word": "salt",
+          "startMs": 42058.9,
+          "endMs": 42373.9
+        },
+        {
+          "word": "crust.",
+          "startMs": 42373.9,
+          "endMs": 42964.6
+        }
+      ]
+    },
+    {
+      "text": "They found six",
+      "startMs": 43194.6,
+      "endMs": 44136.0,
+      "words": [
+        {
+          "word": "They",
+          "startMs": 43194.6,
+          "endMs": 43508.4
+        },
+        {
+          "word": "found",
+          "startMs": 43508.4,
+          "endMs": 43900.6
+        },
+        {
+          "word": "six",
+          "startMs": 43900.6,
+          "endMs": 44136.0
+        }
+      ]
+    },
+    {
+      "text": "mummified bodies over",
+      "startMs": 44136.0,
+      "endMs": 45626.5,
+      "words": [
+        {
+          "word": "mummified",
+          "startMs": 44136.0,
+          "endMs": 44842.0
+        },
+        {
+          "word": "bodies",
+          "startMs": 44842.0,
+          "endMs": 45312.7
+        },
+        {
+          "word": "over",
+          "startMs": 45312.7,
+          "endMs": 45626.5
+        }
+      ]
+    },
+    {
+      "text": "the next thirty",
+      "startMs": 45626.5,
+      "endMs": 46646.3,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 45626.5,
+          "endMs": 45861.8
+        },
+        {
+          "word": "next",
+          "startMs": 45861.8,
+          "endMs": 46175.6
+        },
+        {
+          "word": "thirty",
+          "startMs": 46175.6,
+          "endMs": 46646.3
+        }
+      ]
+    },
+    {
+      "text": "years—and DNA proved",
+      "startMs": 46646.3,
+      "endMs": 47979.9,
+      "words": [
+        {
+          "word": "years—and",
+          "startMs": 46646.3,
+          "endMs": 47273.9
+        },
+        {
+          "word": "DNA",
+          "startMs": 47273.9,
+          "endMs": 47509.2
+        },
+        {
+          "word": "proved",
+          "startMs": 47509.2,
+          "endMs": 47979.9
+        }
+      ]
+    },
+    {
+      "text": "none of them",
+      "startMs": 47979.9,
+      "endMs": 48764.4,
+      "words": [
+        {
+          "word": "none",
+          "startMs": 47979.9,
+          "endMs": 48293.7
+        },
+        {
+          "word": "of",
+          "startMs": 48293.7,
+          "endMs": 48450.6
+        },
+        {
+          "word": "them",
+          "startMs": 48450.6,
+          "endMs": 48764.4
+        }
+      ]
+    },
+    {
+      "text": "were Peng Jiamu.",
+      "startMs": 48764.4,
+      "endMs": 49980.3,
+      "words": [
+        {
+          "word": "were",
+          "startMs": 48764.4,
+          "endMs": 49078.2
+        },
+        {
+          "word": "Peng",
+          "startMs": 49078.2,
+          "endMs": 49392.0
+        },
+        {
+          "word": "Jiamu.",
+          "startMs": 49392.0,
+          "endMs": 49980.3
+        }
+      ]
+    },
+    {
+      "text": "Even today,",
+      "startMs": 50220.3,
+      "endMs": 51012.0,
+      "words": [
+        {
+          "word": "Even",
+          "startMs": 50220.3,
+          "endMs": 50530.8
+        },
+        {
+          "word": "today,",
+          "startMs": 50530.8,
+          "endMs": 51012.0
+        }
+      ]
+    },
+    {
+      "text": "every expedition into",
+      "startMs": 51012.0,
+      "endMs": 52486.8,
+      "words": [
+        {
+          "word": "every",
+          "startMs": 51012.0,
+          "endMs": 51400.1
+        },
+        {
+          "word": "expedition",
+          "startMs": 51400.1,
+          "endMs": 52176.3
+        },
+        {
+          "word": "into",
+          "startMs": 52176.3,
+          "endMs": 52486.8
+        }
+      ]
+    },
+    {
+      "text": "Xinjiang still cannot",
+      "startMs": 52486.8,
+      "endMs": 53961.6,
+      "words": [
+        {
+          "word": "Xinjiang",
+          "startMs": 52486.8,
+          "endMs": 53107.8
+        },
+        {
+          "word": "still",
+          "startMs": 53107.8,
+          "endMs": 53495.9
+        },
+        {
+          "word": "cannot",
+          "startMs": 53495.9,
+          "endMs": 53961.6
+        }
+      ]
+    },
+    {
+      "text": "explain...",
+      "startMs": 53961.6,
+      "endMs": 54699.0,
+      "words": [
+        {
+          "word": "explain...",
+          "startMs": 53961.6,
+          "endMs": 54699.0
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "narration": "How did China's most famous scientist vanish without a single footprint in the flattest desert on Earth?",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "LOP NUR, CHINA // JUNE 17, 1980",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 168,
+      "startMs": 0.0,
+      "endMs": 6996.4,
+      "words": [
+        {
+          "word": "How",
+          "startMs": 60.0,
+          "endMs": 290.4
+        },
+        {
+          "word": "did",
+          "startMs": 290.4,
+          "endMs": 520.8
+        },
+        {
+          "word": "China's",
+          "startMs": 520.8,
+          "endMs": 981.6
+        },
+        {
+          "word": "most",
+          "startMs": 981.6,
+          "endMs": 1288.7
+        },
+        {
+          "word": "famous",
+          "startMs": 1288.7,
+          "endMs": 1749.5
+        },
+        {
+          "word": "scientist",
+          "startMs": 1749.5,
+          "endMs": 2440.7
+        },
+        {
+          "word": "vanish",
+          "startMs": 2440.7,
+          "endMs": 2901.4
+        },
+        {
+          "word": "without",
+          "startMs": 2901.4,
+          "endMs": 3439.0
+        },
+        {
+          "word": "a",
+          "startMs": 3439.0,
+          "endMs": 3515.8
+        },
+        {
+          "word": "single",
+          "startMs": 3515.8,
+          "endMs": 3976.6
+        },
+        {
+          "word": "footprint",
+          "startMs": 3976.6,
+          "endMs": 4667.8
+        },
+        {
+          "word": "in",
+          "startMs": 4667.8,
+          "endMs": 4821.3
+        },
+        {
+          "word": "the",
+          "startMs": 4821.3,
+          "endMs": 5051.7
+        },
+        {
+          "word": "flattest",
+          "startMs": 5051.7,
+          "endMs": 5666.1
+        },
+        {
+          "word": "desert",
+          "startMs": 5666.1,
+          "endMs": 6126.9
+        },
+        {
+          "word": "on",
+          "startMs": 6126.9,
+          "endMs": 6280.5
+        },
+        {
+          "word": "Earth?",
+          "startMs": 6280.5,
+          "endMs": 6856.4
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "narration": "In June 1980, biochemist Peng Jiamu led an expedition deep into Lop Nur—the dried nuclear test basin locals call the Sea of Death.",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_left",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "PENG JIAMU // EXPEDITION LEADER",
+      "chapterTitle": null,
+      "startFrame": 168,
+      "durationInFrames": 261,
+      "startMs": 6996.4,
+      "endMs": 17881.1,
+      "words": [
+        {
+          "word": "In",
+          "startMs": 7076.4,
+          "endMs": 7272.4
+        },
+        {
+          "word": "June",
+          "startMs": 7272.4,
+          "endMs": 7664.5
+        },
+        {
+          "word": "1980,",
+          "startMs": 7664.5,
+          "endMs": 8174.2
+        },
+        {
+          "word": "biochemist",
+          "startMs": 8174.2,
+          "endMs": 9154.4
+        },
+        {
+          "word": "Peng",
+          "startMs": 9154.4,
+          "endMs": 9546.5
+        },
+        {
+          "word": "Jiamu",
+          "startMs": 9546.5,
+          "endMs": 10036.6
+        },
+        {
+          "word": "led",
+          "startMs": 10036.6,
+          "endMs": 10330.6
+        },
+        {
+          "word": "an",
+          "startMs": 10330.6,
+          "endMs": 10526.7
+        },
+        {
+          "word": "expedition",
+          "startMs": 10526.7,
+          "endMs": 11506.9
+        },
+        {
+          "word": "deep",
+          "startMs": 11506.9,
+          "endMs": 11898.9
+        },
+        {
+          "word": "into",
+          "startMs": 11898.9,
+          "endMs": 12291.0
+        },
+        {
+          "word": "Lop",
+          "startMs": 12291.0,
+          "endMs": 12585.1
+        },
+        {
+          "word": "Nur—the",
+          "startMs": 12585.1,
+          "endMs": 13173.2
+        },
+        {
+          "word": "dried",
+          "startMs": 13173.2,
+          "endMs": 13663.3
+        },
+        {
+          "word": "nuclear",
+          "startMs": 13663.3,
+          "endMs": 14349.4
+        },
+        {
+          "word": "test",
+          "startMs": 14349.4,
+          "endMs": 14741.5
+        },
+        {
+          "word": "basin",
+          "startMs": 14741.5,
+          "endMs": 15231.6
+        },
+        {
+          "word": "locals",
+          "startMs": 15231.6,
+          "endMs": 15819.7
+        },
+        {
+          "word": "call",
+          "startMs": 15819.7,
+          "endMs": 16211.8
+        },
+        {
+          "word": "the",
+          "startMs": 16211.8,
+          "endMs": 16505.8
+        },
+        {
+          "word": "Sea",
+          "startMs": 16505.8,
+          "endMs": 16799.9
+        },
+        {
+          "word": "of",
+          "startMs": 16799.9,
+          "endMs": 16995.9
+        },
+        {
+          "word": "Death.",
+          "startMs": 16995.9,
+          "endMs": 17731.1
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "narration": "When their fuel and water nearly ran out, Peng refused to pay for an expensive military helicopter rescue.",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "WATER & FUEL CRITICALLY LOW",
+      "chapterTitle": null,
+      "startFrame": 429,
+      "durationInFrames": 169,
+      "startMs": 17881.1,
+      "endMs": 24927.4,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 17961.1,
+          "endMs": 18261.7
+        },
+        {
+          "word": "their",
+          "startMs": 18261.7,
+          "endMs": 18637.5
+        },
+        {
+          "word": "fuel",
+          "startMs": 18637.5,
+          "endMs": 18938.1
+        },
+        {
+          "word": "and",
+          "startMs": 18938.1,
+          "endMs": 19163.5
+        },
+        {
+          "word": "water",
+          "startMs": 19163.5,
+          "endMs": 19539.3
+        },
+        {
+          "word": "nearly",
+          "startMs": 19539.3,
+          "endMs": 19990.2
+        },
+        {
+          "word": "ran",
+          "startMs": 19990.2,
+          "endMs": 20215.7
+        },
+        {
+          "word": "out,",
+          "startMs": 20215.7,
+          "endMs": 20531.3
+        },
+        {
+          "word": "Peng",
+          "startMs": 20531.3,
+          "endMs": 20831.9
+        },
+        {
+          "word": "refused",
+          "startMs": 20831.9,
+          "endMs": 21358.0
+        },
+        {
+          "word": "to",
+          "startMs": 21358.0,
+          "endMs": 21508.3
+        },
+        {
+          "word": "pay",
+          "startMs": 21508.3,
+          "endMs": 21733.7
+        },
+        {
+          "word": "for",
+          "startMs": 21733.7,
+          "endMs": 21959.2
+        },
+        {
+          "word": "an",
+          "startMs": 21959.2,
+          "endMs": 22109.5
+        },
+        {
+          "word": "expensive",
+          "startMs": 22109.5,
+          "endMs": 22785.9
+        },
+        {
+          "word": "military",
+          "startMs": 22785.9,
+          "endMs": 23387.1
+        },
+        {
+          "word": "helicopter",
+          "startMs": 23387.1,
+          "endMs": 24138.6
+        },
+        {
+          "word": "rescue.",
+          "startMs": 24138.6,
+          "endMs": 24777.4
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "note",
+      "narration": "The next morning, his team found his jeep empty—and one handwritten line on his map: I have gone east to find water.",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "THE LAST HANDWRITTEN NOTE",
+      "chapterTitle": null,
+      "startFrame": 598,
+      "durationInFrames": 187,
+      "startMs": 24927.4,
+      "endMs": 32694.0,
+      "words": [
+        {
+          "word": "The",
+          "startMs": 25007.4,
+          "endMs": 25242.9
+        },
+        {
+          "word": "next",
+          "startMs": 25242.9,
+          "endMs": 25556.8
+        },
+        {
+          "word": "morning,",
+          "startMs": 25556.8,
+          "endMs": 26200.4
+        },
+        {
+          "word": "his",
+          "startMs": 26200.4,
+          "endMs": 26435.8
+        },
+        {
+          "word": "team",
+          "startMs": 26435.8,
+          "endMs": 26749.7
+        },
+        {
+          "word": "found",
+          "startMs": 26749.7,
+          "endMs": 27142.2
+        },
+        {
+          "word": "his",
+          "startMs": 27142.2,
+          "endMs": 27377.6
+        },
+        {
+          "word": "jeep",
+          "startMs": 27377.6,
+          "endMs": 27691.6
+        },
+        {
+          "word": "empty—and",
+          "startMs": 27691.6,
+          "endMs": 28319.4
+        },
+        {
+          "word": "one",
+          "startMs": 28319.4,
+          "endMs": 28554.9
+        },
+        {
+          "word": "handwritten",
+          "startMs": 28554.9,
+          "endMs": 29418.2
+        },
+        {
+          "word": "line",
+          "startMs": 29418.2,
+          "endMs": 29732.1
+        },
+        {
+          "word": "on",
+          "startMs": 29732.1,
+          "endMs": 29889.1
+        },
+        {
+          "word": "his",
+          "startMs": 29889.1,
+          "endMs": 30124.6
+        },
+        {
+          "word": "map:",
+          "startMs": 30124.6,
+          "endMs": 30454.2
+        },
+        {
+          "word": "I",
+          "startMs": 30454.2,
+          "endMs": 30532.7
+        },
+        {
+          "word": "have",
+          "startMs": 30532.7,
+          "endMs": 30846.6
+        },
+        {
+          "word": "gone",
+          "startMs": 30846.6,
+          "endMs": 31160.6
+        },
+        {
+          "word": "east",
+          "startMs": 31160.6,
+          "endMs": 31474.5
+        },
+        {
+          "word": "to",
+          "startMs": 31474.5,
+          "endMs": 31631.5
+        },
+        {
+          "word": "find",
+          "startMs": 31631.5,
+          "endMs": 31945.4
+        },
+        {
+          "word": "water.",
+          "startMs": 31945.4,
+          "endMs": 32534.0
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "search",
+      "narration": "China launched one of the largest manhunts in history. Dozens of aircraft, helicopters, and over a thousand soldiers combed every mile of salt crust.",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_right",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "4 MASSIVE MILITARY SEARCHES",
+      "chapterTitle": null,
+      "startFrame": 785,
+      "durationInFrames": 250,
+      "startMs": 32694.0,
+      "endMs": 43114.6,
+      "words": [
+        {
+          "word": "China",
+          "startMs": 32774.0,
+          "endMs": 33167.8
+        },
+        {
+          "word": "launched",
+          "startMs": 33167.8,
+          "endMs": 33797.8
+        },
+        {
+          "word": "one",
+          "startMs": 33797.8,
+          "endMs": 34034.0
+        },
+        {
+          "word": "of",
+          "startMs": 34034.0,
+          "endMs": 34191.5
+        },
+        {
+          "word": "the",
+          "startMs": 34191.5,
+          "endMs": 34427.8
+        },
+        {
+          "word": "largest",
+          "startMs": 34427.8,
+          "endMs": 34979.1
+        },
+        {
+          "word": "manhunts",
+          "startMs": 34979.1,
+          "endMs": 35609.1
+        },
+        {
+          "word": "in",
+          "startMs": 35609.1,
+          "endMs": 35766.6
+        },
+        {
+          "word": "history.",
+          "startMs": 35766.6,
+          "endMs": 36514.7
+        },
+        {
+          "word": "Dozens",
+          "startMs": 36514.7,
+          "endMs": 36987.3
+        },
+        {
+          "word": "of",
+          "startMs": 36987.3,
+          "endMs": 37144.8
+        },
+        {
+          "word": "aircraft,",
+          "startMs": 37144.8,
+          "endMs": 37869.3
+        },
+        {
+          "word": "helicopters,",
+          "startMs": 37869.3,
+          "endMs": 38830.1
+        },
+        {
+          "word": "and",
+          "startMs": 38830.1,
+          "endMs": 39066.3
+        },
+        {
+          "word": "over",
+          "startMs": 39066.3,
+          "endMs": 39381.3
+        },
+        {
+          "word": "a",
+          "startMs": 39381.3,
+          "endMs": 39460.1
+        },
+        {
+          "word": "thousand",
+          "startMs": 39460.1,
+          "endMs": 40090.1
+        },
+        {
+          "word": "soldiers",
+          "startMs": 40090.1,
+          "endMs": 40720.1
+        },
+        {
+          "word": "combed",
+          "startMs": 40720.1,
+          "endMs": 41192.7
+        },
+        {
+          "word": "every",
+          "startMs": 41192.7,
+          "endMs": 41586.4
+        },
+        {
+          "word": "mile",
+          "startMs": 41586.4,
+          "endMs": 41901.4
+        },
+        {
+          "word": "of",
+          "startMs": 41901.4,
+          "endMs": 42058.9
+        },
+        {
+          "word": "salt",
+          "startMs": 42058.9,
+          "endMs": 42373.9
+        },
+        {
+          "word": "crust.",
+          "startMs": 42373.9,
+          "endMs": 42964.6
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "narration": "They found six mummified bodies over the next thirty years—and DNA proved none of them were Peng Jiamu.",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "46 YEARS // ZERO TRACE",
+      "chapterTitle": null,
+      "startFrame": 1035,
+      "durationInFrames": 168,
+      "startMs": 43114.6,
+      "endMs": 50140.3,
+      "words": [
+        {
+          "word": "They",
+          "startMs": 43194.6,
+          "endMs": 43508.4
+        },
+        {
+          "word": "found",
+          "startMs": 43508.4,
+          "endMs": 43900.6
+        },
+        {
+          "word": "six",
+          "startMs": 43900.6,
+          "endMs": 44136.0
+        },
+        {
+          "word": "mummified",
+          "startMs": 44136.0,
+          "endMs": 44842.0
+        },
+        {
+          "word": "bodies",
+          "startMs": 44842.0,
+          "endMs": 45312.7
+        },
+        {
+          "word": "over",
+          "startMs": 45312.7,
+          "endMs": 45626.5
+        },
+        {
+          "word": "the",
+          "startMs": 45626.5,
+          "endMs": 45861.8
+        },
+        {
+          "word": "next",
+          "startMs": 45861.8,
+          "endMs": 46175.6
+        },
+        {
+          "word": "thirty",
+          "startMs": 46175.6,
+          "endMs": 46646.3
+        },
+        {
+          "word": "years—and",
+          "startMs": 46646.3,
+          "endMs": 47273.9
+        },
+        {
+          "word": "DNA",
+          "startMs": 47273.9,
+          "endMs": 47509.2
+        },
+        {
+          "word": "proved",
+          "startMs": 47509.2,
+          "endMs": 47979.9
+        },
+        {
+          "word": "none",
+          "startMs": 47979.9,
+          "endMs": 48293.7
+        },
+        {
+          "word": "of",
+          "startMs": 48293.7,
+          "endMs": 48450.6
+        },
+        {
+          "word": "them",
+          "startMs": 48450.6,
+          "endMs": 48764.4
+        },
+        {
+          "word": "were",
+          "startMs": 48764.4,
+          "endMs": 49078.2
+        },
+        {
+          "word": "Peng",
+          "startMs": 49078.2,
+          "endMs": 49392.0
+        },
+        {
+          "word": "Jiamu.",
+          "startMs": 49392.0,
+          "endMs": 49980.3
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "narration": "Even today, every expedition into Xinjiang still cannot explain...",
+      "image": "episodes/04-en-lop-nur-peng-jiamu/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "STATUS // NEVER FOUND",
+      "chapterTitle": null,
+      "startFrame": 1203,
+      "durationInFrames": 119,
+      "startMs": 50140.3,
+      "endMs": 54839.0,
+      "words": [
+        {
+          "word": "Even",
+          "startMs": 50220.3,
+          "endMs": 50530.8
+        },
+        {
+          "word": "today,",
+          "startMs": 50530.8,
+          "endMs": 51012.0
+        },
+        {
+          "word": "every",
+          "startMs": 51012.0,
+          "endMs": 51400.1
+        },
+        {
+          "word": "expedition",
+          "startMs": 51400.1,
+          "endMs": 52176.3
+        },
+        {
+          "word": "into",
+          "startMs": 52176.3,
+          "endMs": 52486.8
+        },
+        {
+          "word": "Xinjiang",
+          "startMs": 52486.8,
+          "endMs": 53107.8
+        },
+        {
+          "word": "still",
+          "startMs": 53107.8,
+          "endMs": 53495.9
+        },
+        {
+          "word": "cannot",
+          "startMs": 53495.9,
+          "endMs": 53961.6
+        },
+        {
+          "word": "explain...",
+          "startMs": 53961.6,
+          "endMs": 54699.0
+        }
+      ]
+    }
+  ]
+}

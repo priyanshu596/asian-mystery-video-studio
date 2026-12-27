@@ -17,7 +17,10 @@ export type CameraMotion =
   | 'drift_left'
   | 'drift_right'
   | 'handheld_dread'
-  | 'vertigo_creeping';
+  | 'vertigo_creeping'
+  | 'punch_zoom'
+  | 'whip_pan_left'
+  | 'whip_pan_right';
 
 export type AtmosphereType = 'fog' | 'rain' | 'snow' | 'dust' | 'none';
 
@@ -30,6 +33,7 @@ export interface TimelineScene {
   cameraMotion: CameraMotion;
   atmosphere: AtmosphereType;
   colorGrade?: string;
+  shockCut?: boolean;
   chyron?: string | null;
   chapterTitle?: string | null;
   startFrame: number;
@@ -42,6 +46,9 @@ export interface TimelineScene {
 export interface EpisodeTimeline {
   id: string;
   slug: string;
+  language?: 'en' | 'hi';
+  viralMode?: boolean;
+  hookBanner?: string;
   title: string;
   subtitle: string;
   country: string;

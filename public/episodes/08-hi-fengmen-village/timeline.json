@@ -1,0 +1,1984 @@
+{
+  "id": "ep08-hi-fengmen-village",
+  "slug": "08-hi-fengmen-village",
+  "language": "hi",
+  "viralMode": true,
+  "hookBanner": "चीन · 'भूतों का दरवाज़ा' गाँव",
+  "title": "चीन का वो गाँव जहाँ कम्पास घूमने लगते हैं",
+  "subtitle": "फेंगमेन घोस्ट विलेज, हेनान, चीन",
+  "country": "China",
+  "region": "Taihang Mountains · Henan",
+  "year": "1981",
+  "coordinates": "35.15° N, 112.91° E",
+  "category": "uncanny_folklore",
+  "closingQuestion": "क्या आप फेंगमेन की उस खाली कुर्सी पर बैठेंगे?",
+  "caseStatus": "ABANDONED",
+  "accentColor": "#C83E2B",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1277,
+  "durationSeconds": 53.21,
+  "audioTrack": "episodes/08-hi-fengmen-village/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "चीन के पहाड़ों",
+      "startMs": 156.3,
+      "endMs": 1048.7,
+      "words": [
+        {
+          "word": "चीन",
+          "startMs": 156.3,
+          "endMs": 438.1
+        },
+        {
+          "word": "के",
+          "startMs": 461.5,
+          "endMs": 614.2
+        },
+        {
+          "word": "पहाड़ों",
+          "startMs": 614.2,
+          "endMs": 1048.7
+        }
+      ]
+    },
+    {
+      "text": "में छिपे इस",
+      "startMs": 1048.7,
+      "endMs": 1823.7,
+      "words": [
+        {
+          "word": "में",
+          "startMs": 1048.7,
+          "endMs": 1189.6
+        },
+        {
+          "word": "छिपे",
+          "startMs": 1213.1,
+          "endMs": 1565.4
+        },
+        {
+          "word": "इस",
+          "startMs": 1624.1,
+          "endMs": 1823.7
+        }
+      ]
+    },
+    {
+      "text": "वीरान गाँव में",
+      "startMs": 1835.4,
+      "endMs": 2727.9,
+      "words": [
+        {
+          "word": "वीरान",
+          "startMs": 1835.4,
+          "endMs": 2269.9
+        },
+        {
+          "word": "गाँव",
+          "startMs": 2269.9,
+          "endMs": 2575.2
+        },
+        {
+          "word": "में",
+          "startMs": 2575.2,
+          "endMs": 2727.9
+        }
+      ]
+    },
+    {
+      "text": "कदम रखते ही",
+      "startMs": 2727.9,
+      "endMs": 3678.9,
+      "words": [
+        {
+          "word": "कदम",
+          "startMs": 2727.9,
+          "endMs": 3115.3
+        },
+        {
+          "word": "रखते",
+          "startMs": 3115.3,
+          "endMs": 3502.9
+        },
+        {
+          "word": "ही",
+          "startMs": 3502.9,
+          "endMs": 3678.9
+        }
+      ]
+    },
+    {
+      "text": "हर कम्पास की",
+      "startMs": 3690.8,
+      "endMs": 4583.1,
+      "words": [
+        {
+          "word": "हर",
+          "startMs": 3690.8,
+          "endMs": 3937.4
+        },
+        {
+          "word": "कम्पास",
+          "startMs": 3949.1,
+          "endMs": 4465.8
+        },
+        {
+          "word": "की",
+          "startMs": 4465.8,
+          "endMs": 4583.1
+        }
+      ]
+    },
+    {
+      "text": "सुई पागलों की",
+      "startMs": 4594.9,
+      "endMs": 5428.5,
+      "words": [
+        {
+          "word": "सुई",
+          "startMs": 4594.9,
+          "endMs": 4841.5
+        },
+        {
+          "word": "पागलों",
+          "startMs": 4876.7,
+          "endMs": 5299.4
+        },
+        {
+          "word": "की",
+          "startMs": 5311.2,
+          "endMs": 5428.5
+        }
+      ]
+    },
+    {
+      "text": "तरह क्यों घूमने",
+      "startMs": 5440.4,
+      "endMs": 6426.7,
+      "words": [
+        {
+          "word": "तरह",
+          "startMs": 5440.4,
+          "endMs": 5780.9
+        },
+        {
+          "word": "क्यों",
+          "startMs": 5792.6,
+          "endMs": 6027.5
+        },
+        {
+          "word": "घूमने",
+          "startMs": 6027.5,
+          "endMs": 6426.7
+        }
+      ]
+    },
+    {
+      "text": "लगती है",
+      "startMs": 6426.7,
+      "endMs": 7072.5,
+      "words": [
+        {
+          "word": "लगती",
+          "startMs": 6426.7,
+          "endMs": 6790.7
+        },
+        {
+          "word": "है",
+          "startMs": 6790.7,
+          "endMs": 7072.5
+        }
+      ]
+    },
+    {
+      "text": "ताइहांग की घनी",
+      "startMs": 7383.3,
+      "endMs": 8280.4,
+      "words": [
+        {
+          "word": "ताइहांग",
+          "startMs": 7383.3,
+          "endMs": 7804.2
+        },
+        {
+          "word": "की",
+          "startMs": 7804.2,
+          "endMs": 7981.4
+        },
+        {
+          "word": "घनी",
+          "startMs": 7981.4,
+          "endMs": 8280.4
+        }
+      ]
+    },
+    {
+      "text": "घाटियों में बसे",
+      "startMs": 8280.4,
+      "endMs": 9244.0,
+      "words": [
+        {
+          "word": "घाटियों",
+          "startMs": 8280.4,
+          "endMs": 8723.5
+        },
+        {
+          "word": "में",
+          "startMs": 8723.5,
+          "endMs": 8889.6
+        },
+        {
+          "word": "बसे",
+          "startMs": 8889.6,
+          "endMs": 9244.0
+        }
+      ]
+    },
+    {
+      "text": "इस गाँव का",
+      "startMs": 9299.4,
+      "endMs": 9908.6,
+      "words": [
+        {
+          "word": "इस",
+          "startMs": 9299.4,
+          "endMs": 9487.7
+        },
+        {
+          "word": "गाँव",
+          "startMs": 9487.7,
+          "endMs": 9764.5
+        },
+        {
+          "word": "का",
+          "startMs": 9764.5,
+          "endMs": 9908.6
+        }
+      ]
+    },
+    {
+      "text": "नाम है फेंगमेन",
+      "startMs": 9908.6,
+      "endMs": 11226.6,
+      "words": [
+        {
+          "word": "नाम",
+          "startMs": 9908.6,
+          "endMs": 10229.7
+        },
+        {
+          "word": "है",
+          "startMs": 10229.7,
+          "endMs": 10451.2
+        },
+        {
+          "word": "फेंगमेन",
+          "startMs": 10683.8,
+          "endMs": 11226.6
+        }
+      ]
+    },
+    {
+      "text": "जिसे लोग चीन",
+      "startMs": 11248.7,
+      "endMs": 12223.4,
+      "words": [
+        {
+          "word": "जिसे",
+          "startMs": 11248.7,
+          "endMs": 11580.9
+        },
+        {
+          "word": "लोग",
+          "startMs": 11625.2,
+          "endMs": 11902.2
+        },
+        {
+          "word": "चीन",
+          "startMs": 11935.4,
+          "endMs": 12223.4
+        }
+      ]
+    },
+    {
+      "text": "का सबसे डरावना",
+      "startMs": 12256.6,
+      "endMs": 13308.8,
+      "words": [
+        {
+          "word": "का",
+          "startMs": 12256.6,
+          "endMs": 12411.7
+        },
+        {
+          "word": "सबसे",
+          "startMs": 12411.7,
+          "endMs": 12799.2
+        },
+        {
+          "word": "डरावना",
+          "startMs": 12821.5,
+          "endMs": 13308.8
+        }
+      ]
+    },
+    {
+      "text": "घोस्ट विलेज कहते",
+      "startMs": 13308.8,
+      "endMs": 14360.9,
+      "words": [
+        {
+          "word": "घोस्ट",
+          "startMs": 13308.8,
+          "endMs": 13641.0
+        },
+        {
+          "word": "विलेज",
+          "startMs": 13641.0,
+          "endMs": 13940.0
+        },
+        {
+          "word": "कहते",
+          "startMs": 13984.4,
+          "endMs": 14360.9
+        }
+      ]
+    },
+    {
+      "text": "हैं",
+      "startMs": 14360.9,
+      "endMs": 15080.8,
+      "words": [
+        {
+          "word": "हैं",
+          "startMs": 14360.9,
+          "endMs": 15080.8
+        }
+      ]
+    },
+    {
+      "text": "1981 में यहाँ",
+      "startMs": 15404.1,
+      "endMs": 17077.7,
+      "words": [
+        {
+          "word": "1981",
+          "startMs": 15404.1,
+          "endMs": 16542.6
+        },
+        {
+          "word": "में",
+          "startMs": 16565.4,
+          "endMs": 16724.8
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 16724.8,
+          "endMs": 17077.7
+        }
+      ]
+    },
+    {
+      "text": "के आखिरी परिवार",
+      "startMs": 17077.7,
+      "endMs": 18238.9,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 17077.7,
+          "endMs": 17237.1
+        },
+        {
+          "word": "आखिरी",
+          "startMs": 17316.8,
+          "endMs": 17738.0
+        },
+        {
+          "word": "परिवार",
+          "startMs": 17738.0,
+          "endMs": 18238.9
+        }
+      ]
+    },
+    {
+      "text": "भी अचानक गाँव",
+      "startMs": 18238.9,
+      "endMs": 19240.7,
+      "words": [
+        {
+          "word": "भी",
+          "startMs": 18238.9,
+          "endMs": 18443.9
+        },
+        {
+          "word": "अचानक",
+          "startMs": 18478.0,
+          "endMs": 18967.5
+        },
+        {
+          "word": "गाँव",
+          "startMs": 18967.5,
+          "endMs": 19240.7
+        }
+      ]
+    },
+    {
+      "text": "छोड़कर चले गए",
+      "startMs": 19274.9,
+      "endMs": 20276.7,
+      "words": [
+        {
+          "word": "छोड़कर",
+          "startMs": 19274.9,
+          "endMs": 19696.1
+        },
+        {
+          "word": "चले",
+          "startMs": 19707.5,
+          "endMs": 19969.4
+        },
+        {
+          "word": "गए",
+          "startMs": 19969.4,
+          "endMs": 20276.7
+        }
+      ]
+    },
+    {
+      "text": "आज यहाँ घुसते",
+      "startMs": 21173.9,
+      "endMs": 22096.0,
+      "words": [
+        {
+          "word": "आज",
+          "startMs": 21173.9,
+          "endMs": 21435.7
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 21435.8,
+          "endMs": 21731.7
+        },
+        {
+          "word": "घुसते",
+          "startMs": 21731.7,
+          "endMs": 22096.0
+        }
+      ]
+    },
+    {
+      "text": "ही फोन सिग्नल",
+      "startMs": 22096.0,
+      "endMs": 23097.9,
+      "words": [
+        {
+          "word": "ही",
+          "startMs": 22096.0,
+          "endMs": 22278.2
+        },
+        {
+          "word": "फोन",
+          "startMs": 22278.2,
+          "endMs": 22596.9
+        },
+        {
+          "word": "सिग्नल",
+          "startMs": 22619.8,
+          "endMs": 23097.9
+        }
+      ]
+    },
+    {
+      "text": "और कम्पास काम",
+      "startMs": 23189.0,
+      "endMs": 24111.1,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 23189.0,
+          "endMs": 23325.6
+        },
+        {
+          "word": "कम्पास",
+          "startMs": 23348.4,
+          "endMs": 23894.8
+        },
+        {
+          "word": "काम",
+          "startMs": 23894.8,
+          "endMs": 24111.1
+        }
+      ]
+    },
+    {
+      "text": "करना बंद कर",
+      "startMs": 24133.9,
+      "endMs": 24885.3,
+      "words": [
+        {
+          "word": "करना",
+          "startMs": 24133.9,
+          "endMs": 24464.0
+        },
+        {
+          "word": "बंद",
+          "startMs": 24464.0,
+          "endMs": 24691.7
+        },
+        {
+          "word": "कर",
+          "startMs": 24714.5,
+          "endMs": 24885.3
+        }
+      ]
+    },
+    {
+      "text": "देते हैं",
+      "startMs": 24885.3,
+      "endMs": 25887.1,
+      "words": [
+        {
+          "word": "देते",
+          "startMs": 24885.3,
+          "endMs": 25215.5
+        },
+        {
+          "word": "हैं",
+          "startMs": 25249.6,
+          "endMs": 25887.1
+        }
+      ]
+    },
+    {
+      "text": "गाँव का हर",
+      "startMs": 26214.4,
+      "endMs": 26950.1,
+      "words": [
+        {
+          "word": "गाँव",
+          "startMs": 26214.4,
+          "endMs": 26558.6
+        },
+        {
+          "word": "का",
+          "startMs": 26558.6,
+          "endMs": 26736.5
+        },
+        {
+          "word": "हर",
+          "startMs": 26736.5,
+          "endMs": 26950.1
+        }
+      ]
+    },
+    {
+      "text": "पत्थर का घर",
+      "startMs": 26962.0,
+      "endMs": 27828.2,
+      "words": [
+        {
+          "word": "पत्थर",
+          "startMs": 26962.0,
+          "endMs": 27377.3
+        },
+        {
+          "word": "का",
+          "startMs": 27377.3,
+          "endMs": 27567.1
+        },
+        {
+          "word": "घर",
+          "startMs": 27590.9,
+          "endMs": 27828.2
+        }
+      ]
+    },
+    {
+      "text": "प्राचीन चीनी फेंगशुई",
+      "startMs": 27828.2,
+      "endMs": 29275.8,
+      "words": [
+        {
+          "word": "प्राचीन",
+          "startMs": 27828.2,
+          "endMs": 28350.3
+        },
+        {
+          "word": "चीनी",
+          "startMs": 28385.9,
+          "endMs": 28706.3
+        },
+        {
+          "word": "फेंगशुई",
+          "startMs": 28730.0,
+          "endMs": 29275.8
+        }
+      ]
+    },
+    {
+      "text": "के नियम तोड़कर",
+      "startMs": 29287.8,
+      "endMs": 30213.3,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 29287.8,
+          "endMs": 29453.9
+        },
+        {
+          "word": "नियम",
+          "startMs": 29453.9,
+          "endMs": 29750.5
+        },
+        {
+          "word": "तोड़कर",
+          "startMs": 29750.5,
+          "endMs": 30213.3
+        }
+      ]
+    },
+    {
+      "text": "उत्तर दिशा की",
+      "startMs": 30320.1,
+      "endMs": 31174.5,
+      "words": [
+        {
+          "word": "उत्तर",
+          "startMs": 30320.1,
+          "endMs": 30640.5
+        },
+        {
+          "word": "दिशा",
+          "startMs": 30640.5,
+          "endMs": 30960.9
+        },
+        {
+          "word": "की",
+          "startMs": 30984.6,
+          "endMs": 31174.5
+        }
+      ]
+    },
+    {
+      "text": "ओर बनाया गया",
+      "startMs": 31221.9,
+      "endMs": 32123.8,
+      "words": [
+        {
+          "word": "ओर",
+          "startMs": 31221.9,
+          "endMs": 31411.8
+        },
+        {
+          "word": "बनाया",
+          "startMs": 31435.5,
+          "endMs": 31850.9
+        },
+        {
+          "word": "गया",
+          "startMs": 31850.9,
+          "endMs": 32123.8
+        }
+      ]
+    },
+    {
+      "text": "था",
+      "startMs": 32123.8,
+      "endMs": 32408.6,
+      "words": [
+        {
+          "word": "था",
+          "startMs": 32123.8,
+          "endMs": 32408.6
+        }
+      ]
+    },
+    {
+      "text": "सालों तक एक",
+      "startMs": 32735.7,
+      "endMs": 33612.6,
+      "words": [
+        {
+          "word": "सालों",
+          "startMs": 32735.7,
+          "endMs": 33114.9
+        },
+        {
+          "word": "तक",
+          "startMs": 33114.9,
+          "endMs": 33340.1
+        },
+        {
+          "word": "एक",
+          "startMs": 33411.1,
+          "endMs": 33612.6
+        }
+      ]
+    },
+    {
+      "text": "सुनसान घर के",
+      "startMs": 33612.6,
+      "endMs": 34619.6,
+      "words": [
+        {
+          "word": "सुनसान",
+          "startMs": 33612.6,
+          "endMs": 34169.4
+        },
+        {
+          "word": "घर",
+          "startMs": 34204.9,
+          "endMs": 34430.0
+        },
+        {
+          "word": "के",
+          "startMs": 34441.9,
+          "endMs": 34619.6
+        }
+      ]
+    },
+    {
+      "text": "बीचों-बीच एक अकेली",
+      "startMs": 34619.6,
+      "endMs": 36136.2,
+      "words": [
+        {
+          "word": "बीचों-बीच",
+          "startMs": 34619.6,
+          "endMs": 35377.9
+        },
+        {
+          "word": "एक",
+          "startMs": 35449.0,
+          "endMs": 35674.1
+        },
+        {
+          "word": "अकेली",
+          "startMs": 35674.1,
+          "endMs": 36136.2
+        }
+      ]
+    },
+    {
+      "text": "पुरानी लकड़ी की",
+      "startMs": 36148.0,
+      "endMs": 37190.7,
+      "words": [
+        {
+          "word": "पुरानी",
+          "startMs": 36148.0,
+          "endMs": 36586.5
+        },
+        {
+          "word": "लकड़ी",
+          "startMs": 36704.9,
+          "endMs": 37048.6
+        },
+        {
+          "word": "की",
+          "startMs": 37060.4,
+          "endMs": 37190.7
+        }
+      ]
+    },
+    {
+      "text": "कुर्सी रखी थी",
+      "startMs": 37226.2,
+      "endMs": 38304.5,
+      "words": [
+        {
+          "word": "कुर्सी",
+          "startMs": 37226.2,
+          "endMs": 37652.8
+        },
+        {
+          "word": "रखी",
+          "startMs": 37652.8,
+          "endMs": 37937.1
+        },
+        {
+          "word": "थी",
+          "startMs": 38008.2,
+          "endMs": 38304.5
+        }
+      ]
+    },
+    {
+      "text": "कहते हैं जो",
+      "startMs": 38399.2,
+      "endMs": 39382.6,
+      "words": [
+        {
+          "word": "कहते",
+          "startMs": 38399.2,
+          "endMs": 38778.3
+        },
+        {
+          "word": "हैं",
+          "startMs": 38778.3,
+          "endMs": 39003.4
+        },
+        {
+          "word": "जो",
+          "startMs": 39193.0,
+          "endMs": 39382.6
+        }
+      ]
+    },
+    {
+      "text": "उस पर बैठा",
+      "startMs": 39406.3,
+      "endMs": 40223.8,
+      "words": [
+        {
+          "word": "उस",
+          "startMs": 39406.3,
+          "endMs": 39595.9
+        },
+        {
+          "word": "पर",
+          "startMs": 39595.9,
+          "endMs": 39785.4
+        },
+        {
+          "word": "बैठा",
+          "startMs": 39785.5,
+          "endMs": 40223.8
+        }
+      ]
+    },
+    {
+      "text": "वह बीमार पड़",
+      "startMs": 40460.8,
+      "endMs": 41313.9,
+      "words": [
+        {
+          "word": "वह",
+          "startMs": 40460.8,
+          "endMs": 40674.0
+        },
+        {
+          "word": "बीमार",
+          "startMs": 40674.0,
+          "endMs": 41124.3
+        },
+        {
+          "word": "पड़",
+          "startMs": 41124.3,
+          "endMs": 41313.9
+        }
+      ]
+    },
+    {
+      "text": "गया",
+      "startMs": 41325.7,
+      "endMs": 41657.5,
+      "words": [
+        {
+          "word": "गया",
+          "startMs": 41325.7,
+          "endMs": 41657.5
+        }
+      ]
+    },
+    {
+      "text": "2002 में एक",
+      "startMs": 41984.4,
+      "endMs": 43310.2,
+      "words": [
+        {
+          "word": "2002",
+          "startMs": 41984.4,
+          "endMs": 42813.0
+        },
+        {
+          "word": "में",
+          "startMs": 42836.7,
+          "endMs": 43026.0
+        },
+        {
+          "word": "एक",
+          "startMs": 43085.3,
+          "endMs": 43310.2
+        }
+      ]
+    },
+    {
+      "text": "ट्रैकिंग टीम ने",
+      "startMs": 43310.2,
+      "endMs": 44268.8,
+      "words": [
+        {
+          "word": "ट्रैकिंग",
+          "startMs": 43310.2,
+          "endMs": 43783.6
+        },
+        {
+          "word": "टीम",
+          "startMs": 43795.4,
+          "endMs": 44079.4
+        },
+        {
+          "word": "ने",
+          "startMs": 44091.4,
+          "endMs": 44268.8
+        }
+      ]
+    },
+    {
+      "text": "यहाँ रात बिताई",
+      "startMs": 44268.8,
+      "endMs": 45393.3,
+      "words": [
+        {
+          "word": "यहाँ",
+          "startMs": 44268.8,
+          "endMs": 44612.2
+        },
+        {
+          "word": "रात",
+          "startMs": 44612.2,
+          "endMs": 44884.3
+        },
+        {
+          "word": "बिताई",
+          "startMs": 44884.4,
+          "endMs": 45393.3
+        }
+      ]
+    },
+    {
+      "text": "और सुबह होने",
+      "startMs": 45559.1,
+      "endMs": 46482.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 45559.1,
+          "endMs": 45748.4
+        },
+        {
+          "word": "सुबह",
+          "startMs": 45783.9,
+          "endMs": 46162.7
+        },
+        {
+          "word": "होने",
+          "startMs": 46162.7,
+          "endMs": 46482.2
+        }
+      ]
+    },
+    {
+      "text": "से पहले ही",
+      "startMs": 46482.2,
+      "endMs": 47227.9,
+      "words": [
+        {
+          "word": "से",
+          "startMs": 46482.2,
+          "endMs": 46659.8
+        },
+        {
+          "word": "पहले",
+          "startMs": 46659.8,
+          "endMs": 47050.5
+        },
+        {
+          "word": "ही",
+          "startMs": 47062.3,
+          "endMs": 47227.9
+        }
+      ]
+    },
+    {
+      "text": "अजीब आवाज़ों से",
+      "startMs": 47239.8,
+      "endMs": 48364.3,
+      "words": [
+        {
+          "word": "अजीब",
+          "startMs": 47239.8,
+          "endMs": 47665.9
+        },
+        {
+          "word": "आवाज़ों",
+          "startMs": 47713.2,
+          "endMs": 48210.4
+        },
+        {
+          "word": "से",
+          "startMs": 48210.4,
+          "endMs": 48364.3
+        }
+      ]
+    },
+    {
+      "text": "डरकर पहाड़ से",
+      "startMs": 48387.9,
+      "endMs": 49323.0,
+      "words": [
+        {
+          "word": "डरकर",
+          "startMs": 48387.9,
+          "endMs": 48743.0
+        },
+        {
+          "word": "पहाड़",
+          "startMs": 48743.0,
+          "endMs": 49133.6
+        },
+        {
+          "word": "से",
+          "startMs": 49145.4,
+          "endMs": 49323.0
+        }
+      ]
+    },
+    {
+      "text": "भाग निकली",
+      "startMs": 49323.0,
+      "endMs": 50056.9,
+      "words": [
+        {
+          "word": "भाग",
+          "startMs": 49323.0,
+          "endMs": 49618.9
+        },
+        {
+          "word": "निकली",
+          "startMs": 49630.7,
+          "endMs": 50056.9
+        }
+      ]
+    },
+    {
+      "text": "और आज भी",
+      "startMs": 50383.2,
+      "endMs": 51182.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 50383.2,
+          "endMs": 50536.0
+        },
+        {
+          "word": "आज",
+          "startMs": 50665.2,
+          "endMs": 50970.8
+        },
+        {
+          "word": "भी",
+          "startMs": 50970.8,
+          "endMs": 51182.2
+        }
+      ]
+    },
+    {
+      "text": "कोई नहीं समझा",
+      "startMs": 51182.2,
+      "endMs": 52192.8,
+      "words": [
+        {
+          "word": "कोई",
+          "startMs": 51182.2,
+          "endMs": 51511.3
+        },
+        {
+          "word": "नहीं",
+          "startMs": 51511.3,
+          "endMs": 51793.2
+        },
+        {
+          "word": "समझा",
+          "startMs": 51793.2,
+          "endMs": 52192.8
+        }
+      ]
+    },
+    {
+      "text": "पाया कि",
+      "startMs": 52204.5,
+      "endMs": 52827.2,
+      "words": [
+        {
+          "word": "पाया",
+          "startMs": 52204.5,
+          "endMs": 52580.5
+        },
+        {
+          "word": "कि",
+          "startMs": 52580.5,
+          "endMs": 52827.2
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "narration": "चीन के पहाड़ों में छिपे इस वीरान गाँव में कदम रखते ही हर कम्पास की सुई पागलों की तरह क्यों घूमने लगती है?",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "फेंगमेन गाँव // हेनान, चीन",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 173,
+      "startMs": 0.0,
+      "endMs": 7212.5,
+      "words": [
+        {
+          "word": "चीन",
+          "startMs": 156.3,
+          "endMs": 438.1
+        },
+        {
+          "word": "के",
+          "startMs": 461.5,
+          "endMs": 614.2
+        },
+        {
+          "word": "पहाड़ों",
+          "startMs": 614.2,
+          "endMs": 1048.7
+        },
+        {
+          "word": "में",
+          "startMs": 1048.7,
+          "endMs": 1189.6
+        },
+        {
+          "word": "छिपे",
+          "startMs": 1213.1,
+          "endMs": 1565.4
+        },
+        {
+          "word": "इस",
+          "startMs": 1624.1,
+          "endMs": 1823.7
+        },
+        {
+          "word": "वीरान",
+          "startMs": 1835.4,
+          "endMs": 2269.9
+        },
+        {
+          "word": "गाँव",
+          "startMs": 2269.9,
+          "endMs": 2575.2
+        },
+        {
+          "word": "में",
+          "startMs": 2575.2,
+          "endMs": 2727.9
+        },
+        {
+          "word": "कदम",
+          "startMs": 2727.9,
+          "endMs": 3115.3
+        },
+        {
+          "word": "रखते",
+          "startMs": 3115.3,
+          "endMs": 3502.9
+        },
+        {
+          "word": "ही",
+          "startMs": 3502.9,
+          "endMs": 3678.9
+        },
+        {
+          "word": "हर",
+          "startMs": 3690.8,
+          "endMs": 3937.4
+        },
+        {
+          "word": "कम्पास",
+          "startMs": 3949.1,
+          "endMs": 4465.8
+        },
+        {
+          "word": "की",
+          "startMs": 4465.8,
+          "endMs": 4583.1
+        },
+        {
+          "word": "सुई",
+          "startMs": 4594.9,
+          "endMs": 4841.5
+        },
+        {
+          "word": "पागलों",
+          "startMs": 4876.7,
+          "endMs": 5299.4
+        },
+        {
+          "word": "की",
+          "startMs": 5311.2,
+          "endMs": 5428.5
+        },
+        {
+          "word": "तरह",
+          "startMs": 5440.4,
+          "endMs": 5780.9
+        },
+        {
+          "word": "क्यों",
+          "startMs": 5792.6,
+          "endMs": 6027.5
+        },
+        {
+          "word": "घूमने",
+          "startMs": 6027.5,
+          "endMs": 6426.7
+        },
+        {
+          "word": "लगती",
+          "startMs": 6426.7,
+          "endMs": 6790.7
+        },
+        {
+          "word": "है",
+          "startMs": 6790.7,
+          "endMs": 7072.5
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "narration": "ताइहांग की घनी घाटियों में बसे इस गाँव का नाम है फेंगमेन—जिसे लोग चीन का सबसे डरावना घोस्ट विलेज कहते हैं।",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "फेंगमेन // भूतों का द्वार",
+      "chapterTitle": null,
+      "startFrame": 173,
+      "durationInFrames": 193,
+      "startMs": 7212.5,
+      "endMs": 15230.8,
+      "words": [
+        {
+          "word": "ताइहांग",
+          "startMs": 7383.3,
+          "endMs": 7804.2
+        },
+        {
+          "word": "की",
+          "startMs": 7804.2,
+          "endMs": 7981.4
+        },
+        {
+          "word": "घनी",
+          "startMs": 7981.4,
+          "endMs": 8280.4
+        },
+        {
+          "word": "घाटियों",
+          "startMs": 8280.4,
+          "endMs": 8723.5
+        },
+        {
+          "word": "में",
+          "startMs": 8723.5,
+          "endMs": 8889.6
+        },
+        {
+          "word": "बसे",
+          "startMs": 8889.6,
+          "endMs": 9244.0
+        },
+        {
+          "word": "इस",
+          "startMs": 9299.4,
+          "endMs": 9487.7
+        },
+        {
+          "word": "गाँव",
+          "startMs": 9487.7,
+          "endMs": 9764.5
+        },
+        {
+          "word": "का",
+          "startMs": 9764.5,
+          "endMs": 9908.6
+        },
+        {
+          "word": "नाम",
+          "startMs": 9908.6,
+          "endMs": 10229.7
+        },
+        {
+          "word": "है",
+          "startMs": 10229.7,
+          "endMs": 10451.2
+        },
+        {
+          "word": "फेंगमेन",
+          "startMs": 10683.8,
+          "endMs": 11226.6
+        },
+        {
+          "word": "जिसे",
+          "startMs": 11248.7,
+          "endMs": 11580.9
+        },
+        {
+          "word": "लोग",
+          "startMs": 11625.2,
+          "endMs": 11902.2
+        },
+        {
+          "word": "चीन",
+          "startMs": 11935.4,
+          "endMs": 12223.4
+        },
+        {
+          "word": "का",
+          "startMs": 12256.6,
+          "endMs": 12411.7
+        },
+        {
+          "word": "सबसे",
+          "startMs": 12411.7,
+          "endMs": 12799.2
+        },
+        {
+          "word": "डरावना",
+          "startMs": 12821.5,
+          "endMs": 13308.8
+        },
+        {
+          "word": "घोस्ट",
+          "startMs": 13308.8,
+          "endMs": 13641.0
+        },
+        {
+          "word": "विलेज",
+          "startMs": 13641.0,
+          "endMs": 13940.0
+        },
+        {
+          "word": "कहते",
+          "startMs": 13984.4,
+          "endMs": 14360.9
+        },
+        {
+          "word": "हैं",
+          "startMs": 14360.9,
+          "endMs": 15080.8
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "anomaly",
+      "narration": "1981 में यहाँ के आखिरी परिवार भी अचानक गाँव छोड़कर चले गए। आज यहाँ घुसते ही फोन सिग्नल और कम्पास काम करना बंद कर देते हैं।",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "कम्पास और GPS फेल",
+      "chapterTitle": null,
+      "startFrame": 366,
+      "durationInFrames": 259,
+      "startMs": 15230.8,
+      "endMs": 26037.1,
+      "words": [
+        {
+          "word": "1981",
+          "startMs": 15404.1,
+          "endMs": 16542.6
+        },
+        {
+          "word": "में",
+          "startMs": 16565.4,
+          "endMs": 16724.8
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 16724.8,
+          "endMs": 17077.7
+        },
+        {
+          "word": "के",
+          "startMs": 17077.7,
+          "endMs": 17237.1
+        },
+        {
+          "word": "आखिरी",
+          "startMs": 17316.8,
+          "endMs": 17738.0
+        },
+        {
+          "word": "परिवार",
+          "startMs": 17738.0,
+          "endMs": 18238.9
+        },
+        {
+          "word": "भी",
+          "startMs": 18238.9,
+          "endMs": 18443.9
+        },
+        {
+          "word": "अचानक",
+          "startMs": 18478.0,
+          "endMs": 18967.5
+        },
+        {
+          "word": "गाँव",
+          "startMs": 18967.5,
+          "endMs": 19240.7
+        },
+        {
+          "word": "छोड़कर",
+          "startMs": 19274.9,
+          "endMs": 19696.1
+        },
+        {
+          "word": "चले",
+          "startMs": 19707.5,
+          "endMs": 19969.4
+        },
+        {
+          "word": "गए",
+          "startMs": 19969.4,
+          "endMs": 20276.7
+        },
+        {
+          "word": "आज",
+          "startMs": 21173.9,
+          "endMs": 21435.7
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 21435.8,
+          "endMs": 21731.7
+        },
+        {
+          "word": "घुसते",
+          "startMs": 21731.7,
+          "endMs": 22096.0
+        },
+        {
+          "word": "ही",
+          "startMs": 22096.0,
+          "endMs": 22278.2
+        },
+        {
+          "word": "फोन",
+          "startMs": 22278.2,
+          "endMs": 22596.9
+        },
+        {
+          "word": "सिग्नल",
+          "startMs": 22619.8,
+          "endMs": 23097.9
+        },
+        {
+          "word": "और",
+          "startMs": 23189.0,
+          "endMs": 23325.6
+        },
+        {
+          "word": "कम्पास",
+          "startMs": 23348.4,
+          "endMs": 23894.8
+        },
+        {
+          "word": "काम",
+          "startMs": 23894.8,
+          "endMs": 24111.1
+        },
+        {
+          "word": "करना",
+          "startMs": 24133.9,
+          "endMs": 24464.0
+        },
+        {
+          "word": "बंद",
+          "startMs": 24464.0,
+          "endMs": 24691.7
+        },
+        {
+          "word": "कर",
+          "startMs": 24714.5,
+          "endMs": 24885.3
+        },
+        {
+          "word": "देते",
+          "startMs": 24885.3,
+          "endMs": 25215.5
+        },
+        {
+          "word": "हैं",
+          "startMs": 25249.6,
+          "endMs": 25887.1
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "architecture",
+      "narration": "गाँव का हर पत्थर का घर प्राचीन चीनी फेंगशुई के नियम तोड़कर उत्तर दिशा की ओर बनाया गया था।",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "प्राचीन फेंगशुई के खिलाफ",
+      "chapterTitle": null,
+      "startFrame": 625,
+      "durationInFrames": 156,
+      "startMs": 26037.1,
+      "endMs": 32558.6,
+      "words": [
+        {
+          "word": "गाँव",
+          "startMs": 26214.4,
+          "endMs": 26558.6
+        },
+        {
+          "word": "का",
+          "startMs": 26558.6,
+          "endMs": 26736.5
+        },
+        {
+          "word": "हर",
+          "startMs": 26736.5,
+          "endMs": 26950.1
+        },
+        {
+          "word": "पत्थर",
+          "startMs": 26962.0,
+          "endMs": 27377.3
+        },
+        {
+          "word": "का",
+          "startMs": 27377.3,
+          "endMs": 27567.1
+        },
+        {
+          "word": "घर",
+          "startMs": 27590.9,
+          "endMs": 27828.2
+        },
+        {
+          "word": "प्राचीन",
+          "startMs": 27828.2,
+          "endMs": 28350.3
+        },
+        {
+          "word": "चीनी",
+          "startMs": 28385.9,
+          "endMs": 28706.3
+        },
+        {
+          "word": "फेंगशुई",
+          "startMs": 28730.0,
+          "endMs": 29275.8
+        },
+        {
+          "word": "के",
+          "startMs": 29287.8,
+          "endMs": 29453.9
+        },
+        {
+          "word": "नियम",
+          "startMs": 29453.9,
+          "endMs": 29750.5
+        },
+        {
+          "word": "तोड़कर",
+          "startMs": 29750.5,
+          "endMs": 30213.3
+        },
+        {
+          "word": "उत्तर",
+          "startMs": 30320.1,
+          "endMs": 30640.5
+        },
+        {
+          "word": "दिशा",
+          "startMs": 30640.5,
+          "endMs": 30960.9
+        },
+        {
+          "word": "की",
+          "startMs": 30984.6,
+          "endMs": 31174.5
+        },
+        {
+          "word": "ओर",
+          "startMs": 31221.9,
+          "endMs": 31411.8
+        },
+        {
+          "word": "बनाया",
+          "startMs": 31435.5,
+          "endMs": 31850.9
+        },
+        {
+          "word": "गया",
+          "startMs": 31850.9,
+          "endMs": 32123.8
+        },
+        {
+          "word": "था",
+          "startMs": 32123.8,
+          "endMs": 32408.6
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "chair",
+      "narration": "सालों तक एक सुनसान घर के बीचों-बीच एक अकेली पुरानी लकड़ी की कुर्सी रखी थी—कहते हैं जो उस पर बैठा, वह बीमार पड़ गया।",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "खाली घर की रहस्यमयी कुर्सी",
+      "chapterTitle": null,
+      "startFrame": 781,
+      "durationInFrames": 222,
+      "startMs": 32558.6,
+      "endMs": 41807.4,
+      "words": [
+        {
+          "word": "सालों",
+          "startMs": 32735.7,
+          "endMs": 33114.9
+        },
+        {
+          "word": "तक",
+          "startMs": 33114.9,
+          "endMs": 33340.1
+        },
+        {
+          "word": "एक",
+          "startMs": 33411.1,
+          "endMs": 33612.6
+        },
+        {
+          "word": "सुनसान",
+          "startMs": 33612.6,
+          "endMs": 34169.4
+        },
+        {
+          "word": "घर",
+          "startMs": 34204.9,
+          "endMs": 34430.0
+        },
+        {
+          "word": "के",
+          "startMs": 34441.9,
+          "endMs": 34619.6
+        },
+        {
+          "word": "बीचों-बीच",
+          "startMs": 34619.6,
+          "endMs": 35377.9
+        },
+        {
+          "word": "एक",
+          "startMs": 35449.0,
+          "endMs": 35674.1
+        },
+        {
+          "word": "अकेली",
+          "startMs": 35674.1,
+          "endMs": 36136.2
+        },
+        {
+          "word": "पुरानी",
+          "startMs": 36148.0,
+          "endMs": 36586.5
+        },
+        {
+          "word": "लकड़ी",
+          "startMs": 36704.9,
+          "endMs": 37048.6
+        },
+        {
+          "word": "की",
+          "startMs": 37060.4,
+          "endMs": 37190.7
+        },
+        {
+          "word": "कुर्सी",
+          "startMs": 37226.2,
+          "endMs": 37652.8
+        },
+        {
+          "word": "रखी",
+          "startMs": 37652.8,
+          "endMs": 37937.1
+        },
+        {
+          "word": "थी",
+          "startMs": 38008.2,
+          "endMs": 38304.5
+        },
+        {
+          "word": "कहते",
+          "startMs": 38399.2,
+          "endMs": 38778.3
+        },
+        {
+          "word": "हैं",
+          "startMs": 38778.3,
+          "endMs": 39003.4
+        },
+        {
+          "word": "जो",
+          "startMs": 39193.0,
+          "endMs": 39382.6
+        },
+        {
+          "word": "उस",
+          "startMs": 39406.3,
+          "endMs": 39595.9
+        },
+        {
+          "word": "पर",
+          "startMs": 39595.9,
+          "endMs": 39785.4
+        },
+        {
+          "word": "बैठा",
+          "startMs": 39785.5,
+          "endMs": 40223.8
+        },
+        {
+          "word": "वह",
+          "startMs": 40460.8,
+          "endMs": 40674.0
+        },
+        {
+          "word": "बीमार",
+          "startMs": 40674.0,
+          "endMs": 41124.3
+        },
+        {
+          "word": "पड़",
+          "startMs": 41124.3,
+          "endMs": 41313.9
+        },
+        {
+          "word": "गया",
+          "startMs": 41325.7,
+          "endMs": 41657.5
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "narration": "2002 में एक ट्रैकिंग टीम ने यहाँ रात बिताई और सुबह होने से पहले ही अजीब आवाज़ों से डरकर पहाड़ से भाग निकली।",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "45 साल से पूरी तरह वीरान",
+      "chapterTitle": null,
+      "startFrame": 1003,
+      "durationInFrames": 202,
+      "startMs": 41807.4,
+      "endMs": 50206.9,
+      "words": [
+        {
+          "word": "2002",
+          "startMs": 41984.4,
+          "endMs": 42813.0
+        },
+        {
+          "word": "में",
+          "startMs": 42836.7,
+          "endMs": 43026.0
+        },
+        {
+          "word": "एक",
+          "startMs": 43085.3,
+          "endMs": 43310.2
+        },
+        {
+          "word": "ट्रैकिंग",
+          "startMs": 43310.2,
+          "endMs": 43783.6
+        },
+        {
+          "word": "टीम",
+          "startMs": 43795.4,
+          "endMs": 44079.4
+        },
+        {
+          "word": "ने",
+          "startMs": 44091.4,
+          "endMs": 44268.8
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 44268.8,
+          "endMs": 44612.2
+        },
+        {
+          "word": "रात",
+          "startMs": 44612.2,
+          "endMs": 44884.3
+        },
+        {
+          "word": "बिताई",
+          "startMs": 44884.4,
+          "endMs": 45393.3
+        },
+        {
+          "word": "और",
+          "startMs": 45559.1,
+          "endMs": 45748.4
+        },
+        {
+          "word": "सुबह",
+          "startMs": 45783.9,
+          "endMs": 46162.7
+        },
+        {
+          "word": "होने",
+          "startMs": 46162.7,
+          "endMs": 46482.2
+        },
+        {
+          "word": "से",
+          "startMs": 46482.2,
+          "endMs": 46659.8
+        },
+        {
+          "word": "पहले",
+          "startMs": 46659.8,
+          "endMs": 47050.5
+        },
+        {
+          "word": "ही",
+          "startMs": 47062.3,
+          "endMs": 47227.9
+        },
+        {
+          "word": "अजीब",
+          "startMs": 47239.8,
+          "endMs": 47665.9
+        },
+        {
+          "word": "आवाज़ों",
+          "startMs": 47713.2,
+          "endMs": 48210.4
+        },
+        {
+          "word": "से",
+          "startMs": 48210.4,
+          "endMs": 48364.3
+        },
+        {
+          "word": "डरकर",
+          "startMs": 48387.9,
+          "endMs": 48743.0
+        },
+        {
+          "word": "पहाड़",
+          "startMs": 48743.0,
+          "endMs": 49133.6
+        },
+        {
+          "word": "से",
+          "startMs": 49145.4,
+          "endMs": 49323.0
+        },
+        {
+          "word": "भाग",
+          "startMs": 49323.0,
+          "endMs": 49618.9
+        },
+        {
+          "word": "निकली",
+          "startMs": 49630.7,
+          "endMs": 50056.9
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "narration": "और आज भी कोई नहीं समझा पाया कि...",
+      "image": "episodes/08-hi-fengmen-village/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "चीन का सबसे रहस्यमयी गाँव",
+      "chapterTitle": null,
+      "startFrame": 1205,
+      "durationInFrames": 72,
+      "startMs": 50206.9,
+      "endMs": 52967.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 50383.2,
+          "endMs": 50536.0
+        },
+        {
+          "word": "आज",
+          "startMs": 50665.2,
+          "endMs": 50970.8
+        },
+        {
+          "word": "भी",
+          "startMs": 50970.8,
+          "endMs": 51182.2
+        },
+        {
+          "word": "कोई",
+          "startMs": 51182.2,
+          "endMs": 51511.3
+        },
+        {
+          "word": "नहीं",
+          "startMs": 51511.3,
+          "endMs": 51793.2
+        },
+        {
+          "word": "समझा",
+          "startMs": 51793.2,
+          "endMs": 52192.8
+        },
+        {
+          "word": "पाया",
+          "startMs": 52204.5,
+          "endMs": 52580.5
+        },
+        {
+          "word": "कि",
+          "startMs": 52580.5,
+          "endMs": 52827.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1930 @@
+{
+  "id": "ep03-en-kuldhara-curse",
+  "slug": "03-en-kuldhara-curse",
+  "language": "en",
+  "viralMode": true,
+  "hookBanner": "INDIA · 1825 · VANISHED OVERNIGHT",
+  "title": "The Village That Emptied in One Night",
+  "subtitle": "Kuldhara Ghost Village, Rajasthan",
+  "country": "India",
+  "region": "Jaisalmer · Rajasthan",
+  "year": "1825",
+  "coordinates": "26.86° N, 70.78° E",
+  "category": "historical_horror",
+  "closingQuestion": "Would you stay one night inside Kuldhara?",
+  "caseStatus": "UNEXPLAINED",
+  "accentColor": "#D95338",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1211,
+  "durationSeconds": 50.46,
+  "audioTrack": "episodes/03-en-kuldhara-curse/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "Why did fifteen",
+      "startMs": 60.0,
+      "endMs": 839.5,
+      "words": [
+        {
+          "word": "Why",
+          "startMs": 60.0,
+          "endMs": 239.9
+        },
+        {
+          "word": "did",
+          "startMs": 239.9,
+          "endMs": 419.8
+        },
+        {
+          "word": "fifteen",
+          "startMs": 419.8,
+          "endMs": 839.5
+        }
+      ]
+    },
+    {
+      "text": "hundred people vanish",
+      "startMs": 839.5,
+      "endMs": 1978.7,
+      "words": [
+        {
+          "word": "hundred",
+          "startMs": 839.5,
+          "endMs": 1259.2
+        },
+        {
+          "word": "people",
+          "startMs": 1259.2,
+          "endMs": 1619.0
+        },
+        {
+          "word": "vanish",
+          "startMs": 1619.0,
+          "endMs": 1978.7
+        }
+      ]
+    },
+    {
+      "text": "from this Indian",
+      "startMs": 1978.7,
+      "endMs": 2818.2,
+      "words": [
+        {
+          "word": "from",
+          "startMs": 1978.7,
+          "endMs": 2218.6
+        },
+        {
+          "word": "this",
+          "startMs": 2218.6,
+          "endMs": 2458.4
+        },
+        {
+          "word": "Indian",
+          "startMs": 2458.4,
+          "endMs": 2818.2
+        }
+      ]
+    },
+    {
+      "text": "village in a",
+      "startMs": 2818.2,
+      "endMs": 3417.8,
+      "words": [
+        {
+          "word": "village",
+          "startMs": 2818.2,
+          "endMs": 3237.9
+        },
+        {
+          "word": "in",
+          "startMs": 3237.9,
+          "endMs": 3357.8
+        },
+        {
+          "word": "a",
+          "startMs": 3357.8,
+          "endMs": 3417.8
+        }
+      ]
+    },
+    {
+      "text": "single night,",
+      "startMs": 3417.8,
+      "endMs": 4149.3,
+      "words": [
+        {
+          "word": "single",
+          "startMs": 3417.8,
+          "endMs": 3777.5
+        },
+        {
+          "word": "night,",
+          "startMs": 3777.5,
+          "endMs": 4149.3
+        }
+      ]
+    },
+    {
+      "text": "leaving warm food",
+      "startMs": 4149.3,
+      "endMs": 5048.7,
+      "words": [
+        {
+          "word": "leaving",
+          "startMs": 4149.3,
+          "endMs": 4569.0
+        },
+        {
+          "word": "warm",
+          "startMs": 4569.0,
+          "endMs": 4808.8
+        },
+        {
+          "word": "food",
+          "startMs": 4808.8,
+          "endMs": 5048.7
+        }
+      ]
+    },
+    {
+      "text": "on their stoves?",
+      "startMs": 5048.7,
+      "endMs": 5978.0,
+      "words": [
+        {
+          "word": "on",
+          "startMs": 5048.7,
+          "endMs": 5168.6
+        },
+        {
+          "word": "their",
+          "startMs": 5168.6,
+          "endMs": 5468.4
+        },
+        {
+          "word": "stoves?",
+          "startMs": 5468.4,
+          "endMs": 5978.0
+        }
+      ]
+    },
+    {
+      "text": "For five centuries,",
+      "startMs": 6198.0,
+      "endMs": 7307.2,
+      "words": [
+        {
+          "word": "For",
+          "startMs": 6198.0,
+          "endMs": 6391.5
+        },
+        {
+          "word": "five",
+          "startMs": 6391.5,
+          "endMs": 6649.4
+        },
+        {
+          "word": "centuries,",
+          "startMs": 6649.4,
+          "endMs": 7307.2
+        }
+      ]
+    },
+    {
+      "text": "Kuldhara was one",
+      "startMs": 7307.2,
+      "endMs": 8210.0,
+      "words": [
+        {
+          "word": "Kuldhara",
+          "startMs": 7307.2,
+          "endMs": 7823.1
+        },
+        {
+          "word": "was",
+          "startMs": 7823.1,
+          "endMs": 8016.6
+        },
+        {
+          "word": "one",
+          "startMs": 8016.6,
+          "endMs": 8210.0
+        }
+      ]
+    },
+    {
+      "text": "of the richest",
+      "startMs": 8210.0,
+      "endMs": 8983.9,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 8210.0,
+          "endMs": 8339.0
+        },
+        {
+          "word": "the",
+          "startMs": 8339.0,
+          "endMs": 8532.5
+        },
+        {
+          "word": "richest",
+          "startMs": 8532.5,
+          "endMs": 8983.9
+        }
+      ]
+    },
+    {
+      "text": "towns in Rajasthan.",
+      "startMs": 8983.9,
+      "endMs": 10176.9,
+      "words": [
+        {
+          "word": "towns",
+          "startMs": 8983.9,
+          "endMs": 9306.3
+        },
+        {
+          "word": "in",
+          "startMs": 9306.3,
+          "endMs": 9435.3
+        },
+        {
+          "word": "Rajasthan.",
+          "startMs": 9435.3,
+          "endMs": 10176.9
+        }
+      ]
+    },
+    {
+      "text": "Then a ruthless",
+      "startMs": 10176.9,
+      "endMs": 11015.3,
+      "words": [
+        {
+          "word": "Then",
+          "startMs": 10176.9,
+          "endMs": 10434.9
+        },
+        {
+          "word": "a",
+          "startMs": 10434.9,
+          "endMs": 10499.4
+        },
+        {
+          "word": "ruthless",
+          "startMs": 10499.4,
+          "endMs": 11015.3
+        }
+      ]
+    },
+    {
+      "text": "minister gave them",
+      "startMs": 11015.3,
+      "endMs": 12047.1,
+      "words": [
+        {
+          "word": "minister",
+          "startMs": 11015.3,
+          "endMs": 11531.2
+        },
+        {
+          "word": "gave",
+          "startMs": 11531.2,
+          "endMs": 11789.1
+        },
+        {
+          "word": "them",
+          "startMs": 11789.1,
+          "endMs": 12047.1
+        }
+      ]
+    },
+    {
+      "text": "until sunrise to",
+      "startMs": 12047.1,
+      "endMs": 12949.9,
+      "words": [
+        {
+          "word": "until",
+          "startMs": 12047.1,
+          "endMs": 12369.5
+        },
+        {
+          "word": "sunrise",
+          "startMs": 12369.5,
+          "endMs": 12820.9
+        },
+        {
+          "word": "to",
+          "startMs": 12820.9,
+          "endMs": 12949.9
+        }
+      ]
+    },
+    {
+      "text": "surrender the village",
+      "startMs": 12949.9,
+      "endMs": 14175.2,
+      "words": [
+        {
+          "word": "surrender",
+          "startMs": 12949.9,
+          "endMs": 13530.3
+        },
+        {
+          "word": "the",
+          "startMs": 13530.3,
+          "endMs": 13723.8
+        },
+        {
+          "word": "village",
+          "startMs": 13723.8,
+          "endMs": 14175.2
+        }
+      ]
+    },
+    {
+      "text": "chief's daughter.",
+      "startMs": 14175.2,
+      "endMs": 15239.3,
+      "words": [
+        {
+          "word": "chief's",
+          "startMs": 14175.2,
+          "endMs": 14562.1
+        },
+        {
+          "word": "daughter.",
+          "startMs": 14562.1,
+          "endMs": 15239.3
+        }
+      ]
+    },
+    {
+      "text": "When his soldiers",
+      "startMs": 15479.3,
+      "endMs": 16495.1,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 15479.3,
+          "endMs": 15750.2
+        },
+        {
+          "word": "his",
+          "startMs": 15750.2,
+          "endMs": 15953.3
+        },
+        {
+          "word": "soldiers",
+          "startMs": 15953.3,
+          "endMs": 16495.1
+        }
+      ]
+    },
+    {
+      "text": "rode in at",
+      "startMs": 16495.1,
+      "endMs": 17036.8,
+      "words": [
+        {
+          "word": "rode",
+          "startMs": 16495.1,
+          "endMs": 16766.0
+        },
+        {
+          "word": "in",
+          "startMs": 16766.0,
+          "endMs": 16901.4
+        },
+        {
+          "word": "at",
+          "startMs": 16901.4,
+          "endMs": 17036.8
+        }
+      ]
+    },
+    {
+      "text": "dawn, every street",
+      "startMs": 17036.8,
+      "endMs": 18133.9,
+      "words": [
+        {
+          "word": "dawn,",
+          "startMs": 17036.8,
+          "endMs": 17389.0
+        },
+        {
+          "word": "every",
+          "startMs": 17389.0,
+          "endMs": 17727.6
+        },
+        {
+          "word": "street",
+          "startMs": 17727.6,
+          "endMs": 18133.9
+        }
+      ]
+    },
+    {
+      "text": "was dead silent.",
+      "startMs": 18133.9,
+      "endMs": 19183.5,
+      "words": [
+        {
+          "word": "was",
+          "startMs": 18133.9,
+          "endMs": 18337.0
+        },
+        {
+          "word": "dead",
+          "startMs": 18337.0,
+          "endMs": 18607.9
+        },
+        {
+          "word": "silent.",
+          "startMs": 18607.9,
+          "endMs": 19183.5
+        }
+      ]
+    },
+    {
+      "text": "Not a single",
+      "startMs": 19183.5,
+      "endMs": 19860.7,
+      "words": [
+        {
+          "word": "Not",
+          "startMs": 19183.5,
+          "endMs": 19386.7
+        },
+        {
+          "word": "a",
+          "startMs": 19386.7,
+          "endMs": 19454.4
+        },
+        {
+          "word": "single",
+          "startMs": 19454.4,
+          "endMs": 19860.7
+        }
+      ]
+    },
+    {
+      "text": "resident remained across",
+      "startMs": 19860.7,
+      "endMs": 21350.5,
+      "words": [
+        {
+          "word": "resident",
+          "startMs": 19860.7,
+          "endMs": 20402.5
+        },
+        {
+          "word": "remained",
+          "startMs": 20402.5,
+          "endMs": 20944.2
+        },
+        {
+          "word": "across",
+          "startMs": 20944.2,
+          "endMs": 21350.5
+        }
+      ]
+    },
+    {
+      "text": "eighty-four neighboring villages.",
+      "startMs": 21350.5,
+      "endMs": 23483.7,
+      "words": [
+        {
+          "word": "eighty-four",
+          "startMs": 21350.5,
+          "endMs": 22027.7
+        },
+        {
+          "word": "neighboring",
+          "startMs": 22027.7,
+          "endMs": 22772.6
+        },
+        {
+          "word": "villages.",
+          "startMs": 22772.6,
+          "endMs": 23483.7
+        }
+      ]
+    },
+    {
+      "text": "Nobody ever saw",
+      "startMs": 23743.7,
+      "endMs": 24535.1,
+      "words": [
+        {
+          "word": "Nobody",
+          "startMs": 23743.7,
+          "endMs": 24108.9
+        },
+        {
+          "word": "ever",
+          "startMs": 24108.9,
+          "endMs": 24352.4
+        },
+        {
+          "word": "saw",
+          "startMs": 24352.4,
+          "endMs": 24535.1
+        }
+      ]
+    },
+    {
+      "text": "where they went.",
+      "startMs": 24535.1,
+      "endMs": 25478.6,
+      "words": [
+        {
+          "word": "where",
+          "startMs": 24535.1,
+          "endMs": 24839.4
+        },
+        {
+          "word": "they",
+          "startMs": 24839.4,
+          "endMs": 25082.9
+        },
+        {
+          "word": "went.",
+          "startMs": 25082.9,
+          "endMs": 25478.6
+        }
+      ]
+    },
+    {
+      "text": "No caravan was",
+      "startMs": 25478.6,
+      "endMs": 26209.1,
+      "words": [
+        {
+          "word": "No",
+          "startMs": 25478.6,
+          "endMs": 25600.3
+        },
+        {
+          "word": "caravan",
+          "startMs": 25600.3,
+          "endMs": 26026.5
+        },
+        {
+          "word": "was",
+          "startMs": 26026.5,
+          "endMs": 26209.1
+        }
+      ]
+    },
+    {
+      "text": "spotted in the",
+      "startMs": 26209.1,
+      "endMs": 26939.6,
+      "words": [
+        {
+          "word": "spotted",
+          "startMs": 26209.1,
+          "endMs": 26635.2
+        },
+        {
+          "word": "in",
+          "startMs": 26635.2,
+          "endMs": 26756.9
+        },
+        {
+          "word": "the",
+          "startMs": 26756.9,
+          "endMs": 26939.6
+        }
+      ]
+    },
+    {
+      "text": "desert, and no",
+      "startMs": 26939.6,
+      "endMs": 27682.2,
+      "words": [
+        {
+          "word": "desert,",
+          "startMs": 26939.6,
+          "endMs": 27377.9
+        },
+        {
+          "word": "and",
+          "startMs": 27377.9,
+          "endMs": 27560.5
+        },
+        {
+          "word": "no",
+          "startMs": 27560.5,
+          "endMs": 27682.2
+        }
+      ]
+    },
+    {
+      "text": "neighboring kingdom recorded",
+      "startMs": 27682.2,
+      "endMs": 29264.9,
+      "words": [
+        {
+          "word": "neighboring",
+          "startMs": 27682.2,
+          "endMs": 28351.8
+        },
+        {
+          "word": "kingdom",
+          "startMs": 28351.8,
+          "endMs": 28778.0
+        },
+        {
+          "word": "recorded",
+          "startMs": 28778.0,
+          "endMs": 29264.9
+        }
+      ]
+    },
+    {
+      "text": "them arriving.",
+      "startMs": 29264.9,
+      "endMs": 30147.6,
+      "words": [
+        {
+          "word": "them",
+          "startMs": 29264.9,
+          "endMs": 29508.4
+        },
+        {
+          "word": "arriving.",
+          "startMs": 29508.4,
+          "endMs": 30147.6
+        }
+      ]
+    },
+    {
+      "text": "Before disappearing,",
+      "startMs": 30387.6,
+      "endMs": 31596.9,
+      "words": [
+        {
+          "word": "Before",
+          "startMs": 30387.6,
+          "endMs": 30765.5
+        },
+        {
+          "word": "disappearing,",
+          "startMs": 30765.5,
+          "endMs": 31596.9
+        }
+      ]
+    },
+    {
+      "text": "the elders cursed",
+      "startMs": 31596.9,
+      "endMs": 32541.7,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 31596.9,
+          "endMs": 31785.9
+        },
+        {
+          "word": "elders",
+          "startMs": 31785.9,
+          "endMs": 32163.8
+        },
+        {
+          "word": "cursed",
+          "startMs": 32163.8,
+          "endMs": 32541.7
+        }
+      ]
+    },
+    {
+      "text": "the sandstone ruins",
+      "startMs": 32541.7,
+      "endMs": 33612.5,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 32541.7,
+          "endMs": 32730.7
+        },
+        {
+          "word": "sandstone",
+          "startMs": 32730.7,
+          "endMs": 33297.6
+        },
+        {
+          "word": "ruins",
+          "startMs": 33297.6,
+          "endMs": 33612.5
+        }
+      ]
+    },
+    {
+      "text": "so no human",
+      "startMs": 33612.5,
+      "endMs": 34179.4,
+      "words": [
+        {
+          "word": "so",
+          "startMs": 33612.5,
+          "endMs": 33738.5
+        },
+        {
+          "word": "no",
+          "startMs": 33738.5,
+          "endMs": 33864.4
+        },
+        {
+          "word": "human",
+          "startMs": 33864.4,
+          "endMs": 34179.4
+        }
+      ]
+    },
+    {
+      "text": "could ever settle",
+      "startMs": 34179.4,
+      "endMs": 35124.2,
+      "words": [
+        {
+          "word": "could",
+          "startMs": 34179.4,
+          "endMs": 34494.3
+        },
+        {
+          "word": "ever",
+          "startMs": 34494.3,
+          "endMs": 34746.2
+        },
+        {
+          "word": "settle",
+          "startMs": 34746.2,
+          "endMs": 35124.2
+        }
+      ]
+    },
+    {
+      "text": "there again.",
+      "startMs": 35124.2,
+      "endMs": 35911.5,
+      "words": [
+        {
+          "word": "there",
+          "startMs": 35124.2,
+          "endMs": 35439.1
+        },
+        {
+          "word": "again.",
+          "startMs": 35439.1,
+          "endMs": 35911.5
+        }
+      ]
+    },
+    {
+      "text": "Two hundred years",
+      "startMs": 36151.5,
+      "endMs": 37109.8,
+      "words": [
+        {
+          "word": "Two",
+          "startMs": 36151.5,
+          "endMs": 36343.2
+        },
+        {
+          "word": "hundred",
+          "startMs": 36343.2,
+          "endMs": 36790.4
+        },
+        {
+          "word": "years",
+          "startMs": 36790.4,
+          "endMs": 37109.8
+        }
+      ]
+    },
+    {
+      "text": "later, guards still",
+      "startMs": 37109.8,
+      "endMs": 38208.6,
+      "words": [
+        {
+          "word": "later,",
+          "startMs": 37109.8,
+          "endMs": 37505.9
+        },
+        {
+          "word": "guards",
+          "startMs": 37505.9,
+          "endMs": 37889.2
+        },
+        {
+          "word": "still",
+          "startMs": 37889.2,
+          "endMs": 38208.6
+        }
+      ]
+    },
+    {
+      "text": "lock the gates",
+      "startMs": 38208.6,
+      "endMs": 38975.2,
+      "words": [
+        {
+          "word": "lock",
+          "startMs": 38208.6,
+          "endMs": 38464.1
+        },
+        {
+          "word": "the",
+          "startMs": 38464.1,
+          "endMs": 38655.8
+        },
+        {
+          "word": "gates",
+          "startMs": 38655.8,
+          "endMs": 38975.2
+        }
+      ]
+    },
+    {
+      "text": "before sunset after",
+      "startMs": 38975.2,
+      "endMs": 40061.3,
+      "words": [
+        {
+          "word": "before",
+          "startMs": 38975.2,
+          "endMs": 39358.5
+        },
+        {
+          "word": "sunset",
+          "startMs": 39358.5,
+          "endMs": 39741.8
+        },
+        {
+          "word": "after",
+          "startMs": 39741.8,
+          "endMs": 40061.3
+        }
+      ]
+    },
+    {
+      "text": "overnight teams found",
+      "startMs": 40061.3,
+      "endMs": 41275.1,
+      "words": [
+        {
+          "word": "overnight",
+          "startMs": 40061.3,
+          "endMs": 40636.2
+        },
+        {
+          "word": "teams",
+          "startMs": 40636.2,
+          "endMs": 40955.7
+        },
+        {
+          "word": "found",
+          "startMs": 40955.7,
+          "endMs": 41275.1
+        }
+      ]
+    },
+    {
+      "text": "handprints on locked",
+      "startMs": 41275.1,
+      "endMs": 42425.0,
+      "words": [
+        {
+          "word": "handprints",
+          "startMs": 41275.1,
+          "endMs": 41913.9
+        },
+        {
+          "word": "on",
+          "startMs": 41913.9,
+          "endMs": 42041.7
+        },
+        {
+          "word": "locked",
+          "startMs": 42041.7,
+          "endMs": 42425.0
+        }
+      ]
+    },
+    {
+      "text": "cars and shadows",
+      "startMs": 42425.0,
+      "endMs": 43319.4,
+      "words": [
+        {
+          "word": "cars",
+          "startMs": 42425.0,
+          "endMs": 42680.6
+        },
+        {
+          "word": "and",
+          "startMs": 42680.6,
+          "endMs": 42872.2
+        },
+        {
+          "word": "shadows",
+          "startMs": 42872.2,
+          "endMs": 43319.4
+        }
+      ]
+    },
+    {
+      "text": "moving across empty",
+      "startMs": 43319.4,
+      "endMs": 44405.5,
+      "words": [
+        {
+          "word": "moving",
+          "startMs": 43319.4,
+          "endMs": 43702.7
+        },
+        {
+          "word": "across",
+          "startMs": 43702.7,
+          "endMs": 44086.0
+        },
+        {
+          "word": "empty",
+          "startMs": 44086.0,
+          "endMs": 44405.5
+        }
+      ]
+    },
+    {
+      "text": "roofs.",
+      "startMs": 44405.5,
+      "endMs": 44884.6,
+      "words": [
+        {
+          "word": "roofs.",
+          "startMs": 44405.5,
+          "endMs": 44884.6
+        }
+      ]
+    },
+    {
+      "text": "And every traveler",
+      "startMs": 45124.6,
+      "endMs": 46298.7,
+      "words": [
+        {
+          "word": "And",
+          "startMs": 45124.6,
+          "endMs": 45344.7
+        },
+        {
+          "word": "every",
+          "startMs": 45344.7,
+          "endMs": 45711.6
+        },
+        {
+          "word": "traveler",
+          "startMs": 45711.6,
+          "endMs": 46298.7
+        }
+      ]
+    },
+    {
+      "text": "who hears the",
+      "startMs": 46298.7,
+      "endMs": 47105.8,
+      "words": [
+        {
+          "word": "who",
+          "startMs": 46298.7,
+          "endMs": 46518.8
+        },
+        {
+          "word": "hears",
+          "startMs": 46518.8,
+          "endMs": 46885.7
+        },
+        {
+          "word": "the",
+          "startMs": 46885.7,
+          "endMs": 47105.8
+        }
+      ]
+    },
+    {
+      "text": "desert wind here",
+      "startMs": 47105.8,
+      "endMs": 48133.1,
+      "words": [
+        {
+          "word": "desert",
+          "startMs": 47105.8,
+          "endMs": 47546.1
+        },
+        {
+          "word": "wind",
+          "startMs": 47546.1,
+          "endMs": 47839.6
+        },
+        {
+          "word": "here",
+          "startMs": 47839.6,
+          "endMs": 48133.1
+        }
+      ]
+    },
+    {
+      "text": "asks the exact",
+      "startMs": 48133.1,
+      "endMs": 49013.7,
+      "words": [
+        {
+          "word": "asks",
+          "startMs": 48133.1,
+          "endMs": 48426.6
+        },
+        {
+          "word": "the",
+          "startMs": 48426.6,
+          "endMs": 48646.8
+        },
+        {
+          "word": "exact",
+          "startMs": 48646.8,
+          "endMs": 49013.7
+        }
+      ]
+    },
+    {
+      "text": "same question...",
+      "startMs": 49013.7,
+      "endMs": 50077.7,
+      "words": [
+        {
+          "word": "same",
+          "startMs": 49013.7,
+          "endMs": 49307.2
+        },
+        {
+          "word": "question...",
+          "startMs": 49307.2,
+          "endMs": 50077.7
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "narration": "Why did fifteen hundred people vanish from this Indian village in a single night, leaving warm food on their stoves?",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "RAJASTHAN // 1825",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 147,
+      "startMs": 0.0,
+      "endMs": 6118.0,
+      "words": [
+        {
+          "word": "Why",
+          "startMs": 60.0,
+          "endMs": 239.9
+        },
+        {
+          "word": "did",
+          "startMs": 239.9,
+          "endMs": 419.8
+        },
+        {
+          "word": "fifteen",
+          "startMs": 419.8,
+          "endMs": 839.5
+        },
+        {
+          "word": "hundred",
+          "startMs": 839.5,
+          "endMs": 1259.2
+        },
+        {
+          "word": "people",
+          "startMs": 1259.2,
+          "endMs": 1619.0
+        },
+        {
+          "word": "vanish",
+          "startMs": 1619.0,
+          "endMs": 1978.7
+        },
+        {
+          "word": "from",
+          "startMs": 1978.7,
+          "endMs": 2218.6
+        },
+        {
+          "word": "this",
+          "startMs": 2218.6,
+          "endMs": 2458.4
+        },
+        {
+          "word": "Indian",
+          "startMs": 2458.4,
+          "endMs": 2818.2
+        },
+        {
+          "word": "village",
+          "startMs": 2818.2,
+          "endMs": 3237.9
+        },
+        {
+          "word": "in",
+          "startMs": 3237.9,
+          "endMs": 3357.8
+        },
+        {
+          "word": "a",
+          "startMs": 3357.8,
+          "endMs": 3417.8
+        },
+        {
+          "word": "single",
+          "startMs": 3417.8,
+          "endMs": 3777.5
+        },
+        {
+          "word": "night,",
+          "startMs": 3777.5,
+          "endMs": 4149.3
+        },
+        {
+          "word": "leaving",
+          "startMs": 4149.3,
+          "endMs": 4569.0
+        },
+        {
+          "word": "warm",
+          "startMs": 4569.0,
+          "endMs": 4808.8
+        },
+        {
+          "word": "food",
+          "startMs": 4808.8,
+          "endMs": 5048.7
+        },
+        {
+          "word": "on",
+          "startMs": 5048.7,
+          "endMs": 5168.6
+        },
+        {
+          "word": "their",
+          "startMs": 5168.6,
+          "endMs": 5468.4
+        },
+        {
+          "word": "stoves?",
+          "startMs": 5468.4,
+          "endMs": 5978.0
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "narration": "For five centuries, Kuldhara was one of the richest towns in Rajasthan. Then a ruthless minister gave them until sunrise to surrender the village chief's daughter.",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "KULDHARA // 84 VILLAGES",
+      "chapterTitle": null,
+      "startFrame": 147,
+      "durationInFrames": 223,
+      "startMs": 6118.0,
+      "endMs": 15399.3,
+      "words": [
+        {
+          "word": "For",
+          "startMs": 6198.0,
+          "endMs": 6391.5
+        },
+        {
+          "word": "five",
+          "startMs": 6391.5,
+          "endMs": 6649.4
+        },
+        {
+          "word": "centuries,",
+          "startMs": 6649.4,
+          "endMs": 7307.2
+        },
+        {
+          "word": "Kuldhara",
+          "startMs": 7307.2,
+          "endMs": 7823.1
+        },
+        {
+          "word": "was",
+          "startMs": 7823.1,
+          "endMs": 8016.6
+        },
+        {
+          "word": "one",
+          "startMs": 8016.6,
+          "endMs": 8210.0
+        },
+        {
+          "word": "of",
+          "startMs": 8210.0,
+          "endMs": 8339.0
+        },
+        {
+          "word": "the",
+          "startMs": 8339.0,
+          "endMs": 8532.5
+        },
+        {
+          "word": "richest",
+          "startMs": 8532.5,
+          "endMs": 8983.9
+        },
+        {
+          "word": "towns",
+          "startMs": 8983.9,
+          "endMs": 9306.3
+        },
+        {
+          "word": "in",
+          "startMs": 9306.3,
+          "endMs": 9435.3
+        },
+        {
+          "word": "Rajasthan.",
+          "startMs": 9435.3,
+          "endMs": 10176.9
+        },
+        {
+          "word": "Then",
+          "startMs": 10176.9,
+          "endMs": 10434.9
+        },
+        {
+          "word": "a",
+          "startMs": 10434.9,
+          "endMs": 10499.4
+        },
+        {
+          "word": "ruthless",
+          "startMs": 10499.4,
+          "endMs": 11015.3
+        },
+        {
+          "word": "minister",
+          "startMs": 11015.3,
+          "endMs": 11531.2
+        },
+        {
+          "word": "gave",
+          "startMs": 11531.2,
+          "endMs": 11789.1
+        },
+        {
+          "word": "them",
+          "startMs": 11789.1,
+          "endMs": 12047.1
+        },
+        {
+          "word": "until",
+          "startMs": 12047.1,
+          "endMs": 12369.5
+        },
+        {
+          "word": "sunrise",
+          "startMs": 12369.5,
+          "endMs": 12820.9
+        },
+        {
+          "word": "to",
+          "startMs": 12820.9,
+          "endMs": 12949.9
+        },
+        {
+          "word": "surrender",
+          "startMs": 12949.9,
+          "endMs": 13530.3
+        },
+        {
+          "word": "the",
+          "startMs": 13530.3,
+          "endMs": 13723.8
+        },
+        {
+          "word": "village",
+          "startMs": 13723.8,
+          "endMs": 14175.2
+        },
+        {
+          "word": "chief's",
+          "startMs": 14175.2,
+          "endMs": 14562.1
+        },
+        {
+          "word": "daughter.",
+          "startMs": 14562.1,
+          "endMs": 15239.3
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "narration": "When his soldiers rode in at dawn, every street was dead silent. Not a single resident remained across eighty-four neighboring villages.",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "MIDNIGHT // SILENT EXODUS",
+      "chapterTitle": null,
+      "startFrame": 370,
+      "durationInFrames": 198,
+      "startMs": 15399.3,
+      "endMs": 23663.7,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 15479.3,
+          "endMs": 15750.2
+        },
+        {
+          "word": "his",
+          "startMs": 15750.2,
+          "endMs": 15953.3
+        },
+        {
+          "word": "soldiers",
+          "startMs": 15953.3,
+          "endMs": 16495.1
+        },
+        {
+          "word": "rode",
+          "startMs": 16495.1,
+          "endMs": 16766.0
+        },
+        {
+          "word": "in",
+          "startMs": 16766.0,
+          "endMs": 16901.4
+        },
+        {
+          "word": "at",
+          "startMs": 16901.4,
+          "endMs": 17036.8
+        },
+        {
+          "word": "dawn,",
+          "startMs": 17036.8,
+          "endMs": 17389.0
+        },
+        {
+          "word": "every",
+          "startMs": 17389.0,
+          "endMs": 17727.6
+        },
+        {
+          "word": "street",
+          "startMs": 17727.6,
+          "endMs": 18133.9
+        },
+        {
+          "word": "was",
+          "startMs": 18133.9,
+          "endMs": 18337.0
+        },
+        {
+          "word": "dead",
+          "startMs": 18337.0,
+          "endMs": 18607.9
+        },
+        {
+          "word": "silent.",
+          "startMs": 18607.9,
+          "endMs": 19183.5
+        },
+        {
+          "word": "Not",
+          "startMs": 19183.5,
+          "endMs": 19386.7
+        },
+        {
+          "word": "a",
+          "startMs": 19386.7,
+          "endMs": 19454.4
+        },
+        {
+          "word": "single",
+          "startMs": 19454.4,
+          "endMs": 19860.7
+        },
+        {
+          "word": "resident",
+          "startMs": 19860.7,
+          "endMs": 20402.5
+        },
+        {
+          "word": "remained",
+          "startMs": 20402.5,
+          "endMs": 20944.2
+        },
+        {
+          "word": "across",
+          "startMs": 20944.2,
+          "endMs": 21350.5
+        },
+        {
+          "word": "eighty-four",
+          "startMs": 21350.5,
+          "endMs": 22027.7
+        },
+        {
+          "word": "neighboring",
+          "startMs": 22027.7,
+          "endMs": 22772.6
+        },
+        {
+          "word": "villages.",
+          "startMs": 22772.6,
+          "endMs": 23483.7
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "clue",
+      "narration": "Nobody ever saw where they went. No caravan was spotted in the desert, and no neighboring kingdom recorded them arriving.",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "NO FOOTPRINTS // NO WITNESSES",
+      "chapterTitle": null,
+      "startFrame": 568,
+      "durationInFrames": 159,
+      "startMs": 23663.7,
+      "endMs": 30307.6,
+      "words": [
+        {
+          "word": "Nobody",
+          "startMs": 23743.7,
+          "endMs": 24108.9
+        },
+        {
+          "word": "ever",
+          "startMs": 24108.9,
+          "endMs": 24352.4
+        },
+        {
+          "word": "saw",
+          "startMs": 24352.4,
+          "endMs": 24535.1
+        },
+        {
+          "word": "where",
+          "startMs": 24535.1,
+          "endMs": 24839.4
+        },
+        {
+          "word": "they",
+          "startMs": 24839.4,
+          "endMs": 25082.9
+        },
+        {
+          "word": "went.",
+          "startMs": 25082.9,
+          "endMs": 25478.6
+        },
+        {
+          "word": "No",
+          "startMs": 25478.6,
+          "endMs": 25600.3
+        },
+        {
+          "word": "caravan",
+          "startMs": 25600.3,
+          "endMs": 26026.5
+        },
+        {
+          "word": "was",
+          "startMs": 26026.5,
+          "endMs": 26209.1
+        },
+        {
+          "word": "spotted",
+          "startMs": 26209.1,
+          "endMs": 26635.2
+        },
+        {
+          "word": "in",
+          "startMs": 26635.2,
+          "endMs": 26756.9
+        },
+        {
+          "word": "the",
+          "startMs": 26756.9,
+          "endMs": 26939.6
+        },
+        {
+          "word": "desert,",
+          "startMs": 26939.6,
+          "endMs": 27377.9
+        },
+        {
+          "word": "and",
+          "startMs": 27377.9,
+          "endMs": 27560.5
+        },
+        {
+          "word": "no",
+          "startMs": 27560.5,
+          "endMs": 27682.2
+        },
+        {
+          "word": "neighboring",
+          "startMs": 27682.2,
+          "endMs": 28351.8
+        },
+        {
+          "word": "kingdom",
+          "startMs": 28351.8,
+          "endMs": 28778.0
+        },
+        {
+          "word": "recorded",
+          "startMs": 28778.0,
+          "endMs": 29264.9
+        },
+        {
+          "word": "them",
+          "startMs": 29264.9,
+          "endMs": 29508.4
+        },
+        {
+          "word": "arriving.",
+          "startMs": 29508.4,
+          "endMs": 30147.6
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "curse",
+      "narration": "Before disappearing, the elders cursed the sandstone ruins so no human could ever settle there again.",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "THE FINAL CURSE",
+      "chapterTitle": null,
+      "startFrame": 727,
+      "durationInFrames": 139,
+      "startMs": 30307.6,
+      "endMs": 36071.5,
+      "words": [
+        {
+          "word": "Before",
+          "startMs": 30387.6,
+          "endMs": 30765.5
+        },
+        {
+          "word": "disappearing,",
+          "startMs": 30765.5,
+          "endMs": 31596.9
+        },
+        {
+          "word": "the",
+          "startMs": 31596.9,
+          "endMs": 31785.9
+        },
+        {
+          "word": "elders",
+          "startMs": 31785.9,
+          "endMs": 32163.8
+        },
+        {
+          "word": "cursed",
+          "startMs": 32163.8,
+          "endMs": 32541.7
+        },
+        {
+          "word": "the",
+          "startMs": 32541.7,
+          "endMs": 32730.7
+        },
+        {
+          "word": "sandstone",
+          "startMs": 32730.7,
+          "endMs": 33297.6
+        },
+        {
+          "word": "ruins",
+          "startMs": 33297.6,
+          "endMs": 33612.5
+        },
+        {
+          "word": "so",
+          "startMs": 33612.5,
+          "endMs": 33738.5
+        },
+        {
+          "word": "no",
+          "startMs": 33738.5,
+          "endMs": 33864.4
+        },
+        {
+          "word": "human",
+          "startMs": 33864.4,
+          "endMs": 34179.4
+        },
+        {
+          "word": "could",
+          "startMs": 34179.4,
+          "endMs": 34494.3
+        },
+        {
+          "word": "ever",
+          "startMs": 34494.3,
+          "endMs": 34746.2
+        },
+        {
+          "word": "settle",
+          "startMs": 34746.2,
+          "endMs": 35124.2
+        },
+        {
+          "word": "there",
+          "startMs": 35124.2,
+          "endMs": 35439.1
+        },
+        {
+          "word": "again.",
+          "startMs": 35439.1,
+          "endMs": 35911.5
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "modern_proof",
+      "narration": "Two hundred years later, guards still lock the gates before sunset after overnight teams found handprints on locked cars and shadows moving across empty roofs.",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "2013 // PARANORMAL STUDY",
+      "chapterTitle": null,
+      "startFrame": 866,
+      "durationInFrames": 215,
+      "startMs": 36071.5,
+      "endMs": 45044.6,
+      "words": [
+        {
+          "word": "Two",
+          "startMs": 36151.5,
+          "endMs": 36343.2
+        },
+        {
+          "word": "hundred",
+          "startMs": 36343.2,
+          "endMs": 36790.4
+        },
+        {
+          "word": "years",
+          "startMs": 36790.4,
+          "endMs": 37109.8
+        },
+        {
+          "word": "later,",
+          "startMs": 37109.8,
+          "endMs": 37505.9
+        },
+        {
+          "word": "guards",
+          "startMs": 37505.9,
+          "endMs": 37889.2
+        },
+        {
+          "word": "still",
+          "startMs": 37889.2,
+          "endMs": 38208.6
+        },
+        {
+          "word": "lock",
+          "startMs": 38208.6,
+          "endMs": 38464.1
+        },
+        {
+          "word": "the",
+          "startMs": 38464.1,
+          "endMs": 38655.8
+        },
+        {
+          "word": "gates",
+          "startMs": 38655.8,
+          "endMs": 38975.2
+        },
+        {
+          "word": "before",
+          "startMs": 38975.2,
+          "endMs": 39358.5
+        },
+        {
+          "word": "sunset",
+          "startMs": 39358.5,
+          "endMs": 39741.8
+        },
+        {
+          "word": "after",
+          "startMs": 39741.8,
+          "endMs": 40061.3
+        },
+        {
+          "word": "overnight",
+          "startMs": 40061.3,
+          "endMs": 40636.2
+        },
+        {
+          "word": "teams",
+          "startMs": 40636.2,
+          "endMs": 40955.7
+        },
+        {
+          "word": "found",
+          "startMs": 40955.7,
+          "endMs": 41275.1
+        },
+        {
+          "word": "handprints",
+          "startMs": 41275.1,
+          "endMs": 41913.9
+        },
+        {
+          "word": "on",
+          "startMs": 41913.9,
+          "endMs": 42041.7
+        },
+        {
+          "word": "locked",
+          "startMs": 42041.7,
+          "endMs": 42425.0
+        },
+        {
+          "word": "cars",
+          "startMs": 42425.0,
+          "endMs": 42680.6
+        },
+        {
+          "word": "and",
+          "startMs": 42680.6,
+          "endMs": 42872.2
+        },
+        {
+          "word": "shadows",
+          "startMs": 42872.2,
+          "endMs": 43319.4
+        },
+        {
+          "word": "moving",
+          "startMs": 43319.4,
+          "endMs": 43702.7
+        },
+        {
+          "word": "across",
+          "startMs": 43702.7,
+          "endMs": 44086.0
+        },
+        {
+          "word": "empty",
+          "startMs": 44086.0,
+          "endMs": 44405.5
+        },
+        {
+          "word": "roofs.",
+          "startMs": 44405.5,
+          "endMs": 44884.6
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "narration": "And every traveler who hears the desert wind here asks the exact same question...",
+      "image": "episodes/03-en-kuldhara-curse/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "STATUS // ABANDONED",
+      "chapterTitle": null,
+      "startFrame": 1081,
+      "durationInFrames": 130,
+      "startMs": 45044.6,
+      "endMs": 50217.7,
+      "words": [
+        {
+          "word": "And",
+          "startMs": 45124.6,
+          "endMs": 45344.7
+        },
+        {
+          "word": "every",
+          "startMs": 45344.7,
+          "endMs": 45711.6
+        },
+        {
+          "word": "traveler",
+          "startMs": 45711.6,
+          "endMs": 46298.7
+        },
+        {
+          "word": "who",
+          "startMs": 46298.7,
+          "endMs": 46518.8
+        },
+        {
+          "word": "hears",
+          "startMs": 46518.8,
+          "endMs": 46885.7
+        },
+        {
+          "word": "the",
+          "startMs": 46885.7,
+          "endMs": 47105.8
+        },
+        {
+          "word": "desert",
+          "startMs": 47105.8,
+          "endMs": 47546.1
+        },
+        {
+          "word": "wind",
+          "startMs": 47546.1,
+          "endMs": 47839.6
+        },
+        {
+          "word": "here",
+          "startMs": 47839.6,
+          "endMs": 48133.1
+        },
+        {
+          "word": "asks",
+          "startMs": 48133.1,
+          "endMs": 48426.6
+        },
+        {
+          "word": "the",
+          "startMs": 48426.6,
+          "endMs": 48646.8
+        },
+        {
+          "word": "exact",
+          "startMs": 48646.8,
+          "endMs": 49013.7
+        },
+        {
+          "word": "same",
+          "startMs": 49013.7,
+          "endMs": 49307.2
+        },
+        {
+          "word": "question...",
+          "startMs": 49307.2,
+          "endMs": 50077.7
+        }
+      ]
+    }
+  ]
+}

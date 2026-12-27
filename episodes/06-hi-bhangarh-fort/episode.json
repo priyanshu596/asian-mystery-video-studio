@@ -1,0 +1,108 @@
+{
+  "id": "ep06-hi-bhangarh-fort",
+  "slug": "06-hi-bhangarh-fort",
+  "language": "hi",
+  "viralMode": true,
+  "hookBanner": "भारत · सूर्यास्त के बाद प्रवेश वर्जित",
+  "title": "भानगढ़ किले में रात को जाना गैर-कानूनी क्यों है?",
+  "subtitle": "भानगढ़ किला, अलवर, राजस्थान",
+  "country": "India",
+  "region": "Alwar · Rajasthan",
+  "year": "1631",
+  "coordinates": "27.10° N, 76.29° E",
+  "category": "uncanny_folklore",
+  "caseStatus": "RESTRICTED",
+  "closingQuestion": "क्या आप सूरज डूबने के बाद भानगढ़ में रुकेंगे?",
+  "accentColor": "#D93829",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 220,
+  "voice": {
+    "provider": "edge",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+5%",
+    "pitch": "-2Hz"
+  },
+  "audio": {
+    "theme": "desert_ruins_india"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "chyron": "भानगढ़ किला // राजस्थान",
+      "narration": "सूरज डूबते ही भारत के इस किले में किसी को भी रुकने की कानूनी इजाज़त क्यों नहीं है?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "dust",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 60,
+      "tailSilenceMs": 140
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "chyron": "ASI का आधिकारिक चेतावनी बोर्ड",
+      "narration": "राजस्थान के अलवर में मौजूद भानगढ़ किले के गेट पर खुद भारत सरकार का बोर्ड लगा है—सूर्यास्त के बाद अंदर जाना सख्त मना है।",
+      "cameraMotion": "drift_right",
+      "atmosphere": "dust",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "chyron": "1631 // एक रात में उजड़ा शहर",
+      "narration": "सोलहवीं सदी में यहाँ दस हज़ार से ज़्यादा लोग रहते थे, लेकिन कहते हैं एक तांत्रिक के श्राप के बाद पूरा किला रातों-रात खाली हो गया।",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "riser_cut",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_04",
+      "beat": "anomaly",
+      "chyron": "बिना छत के खंडहर",
+      "narration": "आज भी भानगढ़ के किसी भी घर पर छत नहीं टिकती। स्थानीय लोगों का दावा है कि जब भी छत बनाई गई, वह अपने आप गिर गई।",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "sfxCue": "heartbeat_pulse",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_05",
+      "beat": "encounters",
+      "chyron": "रात के रहस्यमयी अनुभव",
+      "narration": "रात में आसपास से गुज़रने वालों ने इन खाली महलों से पायल की आवाज़ें और किसी के पीछा करने का एहसास बताया है।",
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "chyron": "शाम 6 बजे ताले बंद",
+      "narration": "इसीलिए शाम ढलते ही सुरक्षा गार्ड सबको बाहर निकालकर किले के बड़े दरवाज़े बंद कर देते हैं।",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "dust",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "chyron": "सवाल आज भी अनसुलझा",
+      "narration": "और हर मुसाफिर इन अंधेरे दरवाज़ों को देखकर यही सोचता है कि...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 140
+    }
+  ]
+}

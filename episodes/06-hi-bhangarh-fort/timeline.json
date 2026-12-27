@@ -1,0 +1,1997 @@
+{
+  "id": "ep06-hi-bhangarh-fort",
+  "slug": "06-hi-bhangarh-fort",
+  "language": "hi",
+  "viralMode": true,
+  "hookBanner": "भारत · सूर्यास्त के बाद प्रवेश वर्जित",
+  "title": "भानगढ़ किले में रात को जाना गैर-कानूनी क्यों है?",
+  "subtitle": "भानगढ़ किला, अलवर, राजस्थान",
+  "country": "India",
+  "region": "Alwar · Rajasthan",
+  "year": "1631",
+  "coordinates": "27.10° N, 76.29° E",
+  "category": "uncanny_folklore",
+  "closingQuestion": "क्या आप सूरज डूबने के बाद भानगढ़ में रुकेंगे?",
+  "caseStatus": "RESTRICTED",
+  "accentColor": "#D93829",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1268,
+  "durationSeconds": 52.83,
+  "audioTrack": "episodes/06-hi-bhangarh-fort/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "सूरज डूबते ही",
+      "startMs": 155.5,
+      "endMs": 1145.9,
+      "words": [
+        {
+          "word": "सूरज",
+          "startMs": 155.5,
+          "endMs": 586.7
+        },
+        {
+          "word": "डूबते",
+          "startMs": 586.7,
+          "endMs": 994.4
+        },
+        {
+          "word": "ही",
+          "startMs": 994.5,
+          "endMs": 1145.9
+        }
+      ]
+    },
+    {
+      "text": "भारत के इस",
+      "startMs": 1145.9,
+      "endMs": 1973.1,
+      "words": [
+        {
+          "word": "भारत",
+          "startMs": 1145.9,
+          "endMs": 1553.7
+        },
+        {
+          "word": "के",
+          "startMs": 1553.7,
+          "endMs": 1728.5
+        },
+        {
+          "word": "इस",
+          "startMs": 1786.8,
+          "endMs": 1973.1
+        }
+      ]
+    },
+    {
+      "text": "किले में किसी",
+      "startMs": 1984.9,
+      "endMs": 2753.8,
+      "words": [
+        {
+          "word": "किले",
+          "startMs": 1984.9,
+          "endMs": 2252.8
+        },
+        {
+          "word": "में",
+          "startMs": 2264.5,
+          "endMs": 2415.9
+        },
+        {
+          "word": "किसी",
+          "startMs": 2415.9,
+          "endMs": 2753.8
+        }
+      ]
+    },
+    {
+      "text": "को भी रुकने",
+      "startMs": 2753.8,
+      "endMs": 3464.6,
+      "words": [
+        {
+          "word": "को",
+          "startMs": 2753.8,
+          "endMs": 2940.2
+        },
+        {
+          "word": "भी",
+          "startMs": 2940.3,
+          "endMs": 3103.3
+        },
+        {
+          "word": "रुकने",
+          "startMs": 3126.6,
+          "endMs": 3464.6
+        }
+      ]
+    },
+    {
+      "text": "की कानूनी इजाज़त",
+      "startMs": 3464.6,
+      "endMs": 4606.4,
+      "words": [
+        {
+          "word": "की",
+          "startMs": 3464.6,
+          "endMs": 3569.4
+        },
+        {
+          "word": "कानूनी",
+          "startMs": 3604.4,
+          "endMs": 4070.4
+        },
+        {
+          "word": "इजाज़त",
+          "startMs": 4140.3,
+          "endMs": 4606.4
+        }
+      ]
+    },
+    {
+      "text": "क्यों नहीं है",
+      "startMs": 4629.7,
+      "endMs": 5387.1,
+      "words": [
+        {
+          "word": "क्यों",
+          "startMs": 4629.7,
+          "endMs": 4816.1
+        },
+        {
+          "word": "नहीं",
+          "startMs": 4816.1,
+          "endMs": 5095.7
+        },
+        {
+          "word": "है",
+          "startMs": 5095.7,
+          "endMs": 5387.1
+        }
+      ]
+    },
+    {
+      "text": "राजस्थान के अलवर",
+      "startMs": 5700.1,
+      "endMs": 6822.8,
+      "words": [
+        {
+          "word": "राजस्थान",
+          "startMs": 5700.1,
+          "endMs": 6335.2
+        },
+        {
+          "word": "के",
+          "startMs": 6369.2,
+          "endMs": 6505.3
+        },
+        {
+          "word": "अलवर",
+          "startMs": 6505.3,
+          "endMs": 6822.8
+        }
+      ]
+    },
+    {
+      "text": "में मौजूद भानगढ़",
+      "startMs": 6822.8,
+      "endMs": 7922.9,
+      "words": [
+        {
+          "word": "में",
+          "startMs": 6822.8,
+          "endMs": 6970.3
+        },
+        {
+          "word": "मौजूद",
+          "startMs": 6970.3,
+          "endMs": 7446.6
+        },
+        {
+          "word": "भानगढ़",
+          "startMs": 7446.6,
+          "endMs": 7922.9
+        }
+      ]
+    },
+    {
+      "text": "किले के गेट",
+      "startMs": 7945.5,
+      "endMs": 8648.6,
+      "words": [
+        {
+          "word": "किले",
+          "startMs": 7945.5,
+          "endMs": 8217.7
+        },
+        {
+          "word": "के",
+          "startMs": 8217.7,
+          "endMs": 8365.0
+        },
+        {
+          "word": "गेट",
+          "startMs": 8365.0,
+          "endMs": 8648.6
+        }
+      ]
+    },
+    {
+      "text": "पर खुद भारत",
+      "startMs": 8648.6,
+      "endMs": 9544.5,
+      "words": [
+        {
+          "word": "पर",
+          "startMs": 8648.6,
+          "endMs": 8875.4
+        },
+        {
+          "word": "खुद",
+          "startMs": 8898.1,
+          "endMs": 9147.6
+        },
+        {
+          "word": "भारत",
+          "startMs": 9158.9,
+          "endMs": 9544.5
+        }
+      ]
+    },
+    {
+      "text": "सरकार का बोर्ड",
+      "startMs": 9544.5,
+      "endMs": 10519.7,
+      "words": [
+        {
+          "word": "सरकार",
+          "startMs": 9544.5,
+          "endMs": 10043.4
+        },
+        {
+          "word": "का",
+          "startMs": 10043.4,
+          "endMs": 10213.6
+        },
+        {
+          "word": "बोर्ड",
+          "startMs": 10213.6,
+          "endMs": 10519.7
+        }
+      ]
+    },
+    {
+      "text": "लगा है सूर्यास्त",
+      "startMs": 10519.7,
+      "endMs": 11812.6,
+      "words": [
+        {
+          "word": "लगा",
+          "startMs": 10519.7,
+          "endMs": 10825.9
+        },
+        {
+          "word": "है",
+          "startMs": 10826.0,
+          "endMs": 11052.8
+        },
+        {
+          "word": "सूर्यास्त",
+          "startMs": 11245.5,
+          "endMs": 11812.6
+        }
+      ]
+    },
+    {
+      "text": "के बाद अंदर",
+      "startMs": 11846.6,
+      "endMs": 12685.8,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 11846.6,
+          "endMs": 11971.4
+        },
+        {
+          "word": "बाद",
+          "startMs": 11971.4,
+          "endMs": 12266.2
+        },
+        {
+          "word": "अंदर",
+          "startMs": 12322.9,
+          "endMs": 12685.8
+        }
+      ]
+    },
+    {
+      "text": "जाना सख्त मना",
+      "startMs": 12685.8,
+      "endMs": 13649.7,
+      "words": [
+        {
+          "word": "जाना",
+          "startMs": 12685.8,
+          "endMs": 13014.7
+        },
+        {
+          "word": "सख्त",
+          "startMs": 13014.7,
+          "endMs": 13332.2
+        },
+        {
+          "word": "मना",
+          "startMs": 13343.5,
+          "endMs": 13649.7
+        }
+      ]
+    },
+    {
+      "text": "है",
+      "startMs": 13955.9,
+      "endMs": 14250.7,
+      "words": [
+        {
+          "word": "है",
+          "startMs": 13955.9,
+          "endMs": 14250.7
+        }
+      ]
+    },
+    {
+      "text": "सोलहवीं सदी में",
+      "startMs": 14578.1,
+      "endMs": 15647.6,
+      "words": [
+        {
+          "word": "सोलहवीं",
+          "startMs": 14578.1,
+          "endMs": 15124.9
+        },
+        {
+          "word": "सदी",
+          "startMs": 15124.9,
+          "endMs": 15469.5
+        },
+        {
+          "word": "में",
+          "startMs": 15469.5,
+          "endMs": 15647.6
+        }
+      ]
+    },
+    {
+      "text": "यहाँ दस हज़ार",
+      "startMs": 15647.6,
+      "endMs": 16646.0,
+      "words": [
+        {
+          "word": "यहाँ",
+          "startMs": 15647.6,
+          "endMs": 15980.5
+        },
+        {
+          "word": "दस",
+          "startMs": 15980.5,
+          "endMs": 16301.4
+        },
+        {
+          "word": "हज़ार",
+          "startMs": 16301.4,
+          "endMs": 16646.0
+        }
+      ]
+    },
+    {
+      "text": "से ज़्यादा लोग",
+      "startMs": 16646.0,
+      "endMs": 17537.2,
+      "words": [
+        {
+          "word": "से",
+          "startMs": 16646.0,
+          "endMs": 16812.3
+        },
+        {
+          "word": "ज़्यादा",
+          "startMs": 16812.3,
+          "endMs": 17252.0
+        },
+        {
+          "word": "लोग",
+          "startMs": 17252.0,
+          "endMs": 17537.2
+        }
+      ]
+    },
+    {
+      "text": "रहते थे लेकिन",
+      "startMs": 17537.2,
+      "endMs": 18856.3,
+      "words": [
+        {
+          "word": "रहते",
+          "startMs": 17537.2,
+          "endMs": 17893.8
+        },
+        {
+          "word": "थे",
+          "startMs": 17905.8,
+          "endMs": 18191.0
+        },
+        {
+          "word": "लेकिन",
+          "startMs": 18499.8,
+          "endMs": 18856.3
+        }
+      ]
+    },
+    {
+      "text": "कहते हैं एक",
+      "startMs": 18915.8,
+      "endMs": 19961.5,
+      "words": [
+        {
+          "word": "कहते",
+          "startMs": 18915.8,
+          "endMs": 19308.0
+        },
+        {
+          "word": "हैं",
+          "startMs": 19319.8,
+          "endMs": 19557.5
+        },
+        {
+          "word": "एक",
+          "startMs": 19759.5,
+          "endMs": 19961.5
+        }
+      ]
+    },
+    {
+      "text": "तांत्रिक के श्राप",
+      "startMs": 19961.5,
+      "endMs": 20983.5,
+      "words": [
+        {
+          "word": "तांत्रिक",
+          "startMs": 19961.5,
+          "endMs": 20448.8
+        },
+        {
+          "word": "के",
+          "startMs": 20448.8,
+          "endMs": 20615.2
+        },
+        {
+          "word": "श्राप",
+          "startMs": 20615.2,
+          "endMs": 20983.5
+        }
+      ]
+    },
+    {
+      "text": "के बाद पूरा",
+      "startMs": 20995.5,
+      "endMs": 21803.5,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 20995.5,
+          "endMs": 21150.0
+        },
+        {
+          "word": "बाद",
+          "startMs": 21150.0,
+          "endMs": 21447.0
+        },
+        {
+          "word": "पूरा",
+          "startMs": 21470.8,
+          "endMs": 21803.5
+        }
+      ]
+    },
+    {
+      "text": "किला रातों-रात खाली",
+      "startMs": 21803.5,
+      "endMs": 23134.5,
+      "words": [
+        {
+          "word": "किला",
+          "startMs": 21803.5,
+          "endMs": 22100.7
+        },
+        {
+          "word": "रातों-रात",
+          "startMs": 22100.7,
+          "endMs": 22754.2
+        },
+        {
+          "word": "खाली",
+          "startMs": 22789.8,
+          "endMs": 23134.5
+        }
+      ]
+    },
+    {
+      "text": "हो गया",
+      "startMs": 23146.5,
+      "endMs": 23598.0,
+      "words": [
+        {
+          "word": "हो",
+          "startMs": 23146.5,
+          "endMs": 23289.0
+        },
+        {
+          "word": "गया",
+          "startMs": 23289.0,
+          "endMs": 23598.0
+        }
+      ]
+    },
+    {
+      "text": "आज भी भानगढ़",
+      "startMs": 23924.7,
+      "endMs": 24927.2,
+      "words": [
+        {
+          "word": "आज",
+          "startMs": 23924.7,
+          "endMs": 24195.9
+        },
+        {
+          "word": "भी",
+          "startMs": 24231.3,
+          "endMs": 24443.6
+        },
+        {
+          "word": "भानगढ़",
+          "startMs": 24443.6,
+          "endMs": 24927.2
+        }
+      ]
+    },
+    {
+      "text": "के किसी भी",
+      "startMs": 24950.7,
+      "endMs": 25611.2,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 24950.7,
+          "endMs": 25092.3
+        },
+        {
+          "word": "किसी",
+          "startMs": 25104.1,
+          "endMs": 25446.1
+        },
+        {
+          "word": "भी",
+          "startMs": 25446.1,
+          "endMs": 25611.2
+        }
+      ]
+    },
+    {
+      "text": "घर पर छत",
+      "startMs": 25611.2,
+      "endMs": 26389.6,
+      "words": [
+        {
+          "word": "घर",
+          "startMs": 25611.2,
+          "endMs": 25870.7
+        },
+        {
+          "word": "पर",
+          "startMs": 25882.5,
+          "endMs": 26094.8
+        },
+        {
+          "word": "छत",
+          "startMs": 26106.6,
+          "endMs": 26389.6
+        }
+      ]
+    },
+    {
+      "text": "नहीं टिकती स्थानीय",
+      "startMs": 26389.6,
+      "endMs": 28569.1,
+      "words": [
+        {
+          "word": "नहीं",
+          "startMs": 26389.6,
+          "endMs": 26672.6
+        },
+        {
+          "word": "टिकती",
+          "startMs": 26672.6,
+          "endMs": 27144.4
+        },
+        {
+          "word": "स्थानीय",
+          "startMs": 28085.5,
+          "endMs": 28569.1
+        }
+      ]
+    },
+    {
+      "text": "लोगों का दावा",
+      "startMs": 28616.2,
+      "endMs": 29477.2,
+      "words": [
+        {
+          "word": "लोगों",
+          "startMs": 28616.2,
+          "endMs": 28946.5
+        },
+        {
+          "word": "का",
+          "startMs": 28946.5,
+          "endMs": 29099.8
+        },
+        {
+          "word": "दावा",
+          "startMs": 29099.8,
+          "endMs": 29477.2
+        }
+      ]
+    },
+    {
+      "text": "है कि जब",
+      "startMs": 29477.2,
+      "endMs": 30338.1,
+      "words": [
+        {
+          "word": "है",
+          "startMs": 29477.2,
+          "endMs": 29736.7
+        },
+        {
+          "word": "कि",
+          "startMs": 29925.4,
+          "endMs": 30043.3
+        },
+        {
+          "word": "जब",
+          "startMs": 30043.3,
+          "endMs": 30338.1
+        }
+      ]
+    },
+    {
+      "text": "भी छत बनाई",
+      "startMs": 30338.1,
+      "endMs": 31151.9,
+      "words": [
+        {
+          "word": "भी",
+          "startMs": 30338.1,
+          "endMs": 30526.9
+        },
+        {
+          "word": "छत",
+          "startMs": 30550.4,
+          "endMs": 30786.3
+        },
+        {
+          "word": "बनाई",
+          "startMs": 30786.3,
+          "endMs": 31151.9
+        }
+      ]
+    },
+    {
+      "text": "गई वह अपने",
+      "startMs": 31152.0,
+      "endMs": 32272.3,
+      "words": [
+        {
+          "word": "गई",
+          "startMs": 31152.0,
+          "endMs": 31458.6
+        },
+        {
+          "word": "वह",
+          "startMs": 31635.5,
+          "endMs": 31824.2
+        },
+        {
+          "word": "अपने",
+          "startMs": 31906.8,
+          "endMs": 32272.3
+        }
+      ]
+    },
+    {
+      "text": "आप गिर गई",
+      "startMs": 32319.5,
+      "endMs": 33074.3,
+      "words": [
+        {
+          "word": "आप",
+          "startMs": 32319.5,
+          "endMs": 32531.8
+        },
+        {
+          "word": "गिर",
+          "startMs": 32531.8,
+          "endMs": 32732.3
+        },
+        {
+          "word": "गई",
+          "startMs": 32732.3,
+          "endMs": 33074.3
+        }
+      ]
+    },
+    {
+      "text": "रात में आसपास",
+      "startMs": 33395.8,
+      "endMs": 34489.2,
+      "words": [
+        {
+          "word": "रात",
+          "startMs": 33395.8,
+          "endMs": 33730.6
+        },
+        {
+          "word": "में",
+          "startMs": 33730.6,
+          "endMs": 33897.8
+        },
+        {
+          "word": "आसपास",
+          "startMs": 33987.2,
+          "endMs": 34489.2
+        }
+      ]
+    },
+    {
+      "text": "से गुज़रने वालों",
+      "startMs": 34489.2,
+      "endMs": 35437.8,
+      "words": [
+        {
+          "word": "से",
+          "startMs": 34489.2,
+          "endMs": 34656.7
+        },
+        {
+          "word": "गुज़रने",
+          "startMs": 34656.7,
+          "endMs": 35114.2
+        },
+        {
+          "word": "वालों",
+          "startMs": 35114.2,
+          "endMs": 35437.8
+        }
+      ]
+    },
+    {
+      "text": "ने इन खाली",
+      "startMs": 35437.8,
+      "endMs": 36196.4,
+      "words": [
+        {
+          "word": "ने",
+          "startMs": 35437.8,
+          "endMs": 35593.9
+        },
+        {
+          "word": "इन",
+          "startMs": 35683.2,
+          "endMs": 35794.8
+        },
+        {
+          "word": "खाली",
+          "startMs": 35839.4,
+          "endMs": 36196.4
+        }
+      ]
+    },
+    {
+      "text": "महलों से पायल",
+      "startMs": 36196.4,
+      "endMs": 37078.1,
+      "words": [
+        {
+          "word": "महलों",
+          "startMs": 36196.4,
+          "endMs": 36553.6
+        },
+        {
+          "word": "से",
+          "startMs": 36553.6,
+          "endMs": 36720.9
+        },
+        {
+          "word": "पायल",
+          "startMs": 36720.9,
+          "endMs": 37078.1
+        }
+      ]
+    },
+    {
+      "text": "की आवाज़ें और",
+      "startMs": 37122.7,
+      "endMs": 38193.8,
+      "words": [
+        {
+          "word": "की",
+          "startMs": 37122.7,
+          "endMs": 37234.2
+        },
+        {
+          "word": "आवाज़ें",
+          "startMs": 37301.2,
+          "endMs": 37847.9
+        },
+        {
+          "word": "और",
+          "startMs": 38004.2,
+          "endMs": 38193.8
+        }
+      ]
+    },
+    {
+      "text": "किसी के पीछा",
+      "startMs": 38249.7,
+      "endMs": 39053.1,
+      "words": [
+        {
+          "word": "किसी",
+          "startMs": 38249.7,
+          "endMs": 38550.8
+        },
+        {
+          "word": "के",
+          "startMs": 38550.8,
+          "endMs": 38729.4
+        },
+        {
+          "word": "पीछा",
+          "startMs": 38729.4,
+          "endMs": 39053.1
+        }
+      ]
+    },
+    {
+      "text": "करने का एहसास",
+      "startMs": 39064.2,
+      "endMs": 40023.8,
+      "words": [
+        {
+          "word": "करने",
+          "startMs": 39064.2,
+          "endMs": 39365.6
+        },
+        {
+          "word": "का",
+          "startMs": 39365.6,
+          "endMs": 39521.7
+        },
+        {
+          "word": "एहसास",
+          "startMs": 39577.6,
+          "endMs": 40023.8
+        }
+      ]
+    },
+    {
+      "text": "बताया है",
+      "startMs": 40023.8,
+      "endMs": 41128.4,
+      "words": [
+        {
+          "word": "बताया",
+          "startMs": 40023.8,
+          "endMs": 40470.2
+        },
+        {
+          "word": "है",
+          "startMs": 40860.7,
+          "endMs": 41128.4
+        }
+      ]
+    },
+    {
+      "text": "इसीलिए शाम ढलते",
+      "startMs": 41448.3,
+      "endMs": 42609.6,
+      "words": [
+        {
+          "word": "इसीलिए",
+          "startMs": 41448.3,
+          "endMs": 41897.5
+        },
+        {
+          "word": "शाम",
+          "startMs": 41897.5,
+          "endMs": 42237.1
+        },
+        {
+          "word": "ढलते",
+          "startMs": 42237.2,
+          "endMs": 42609.6
+        }
+      ]
+    },
+    {
+      "text": "ही सुरक्षा गार्ड",
+      "startMs": 42620.6,
+      "endMs": 43562.7,
+      "words": [
+        {
+          "word": "ही",
+          "startMs": 42620.6,
+          "endMs": 42763.0
+        },
+        {
+          "word": "सुरक्षा",
+          "startMs": 42763.0,
+          "endMs": 43245.1
+        },
+        {
+          "word": "गार्ड",
+          "startMs": 43245.1,
+          "endMs": 43562.7
+        }
+      ]
+    },
+    {
+      "text": "सबको बाहर निकालकर",
+      "startMs": 43584.6,
+      "endMs": 44910.3,
+      "words": [
+        {
+          "word": "सबको",
+          "startMs": 43584.6,
+          "endMs": 43990.0
+        },
+        {
+          "word": "बाहर",
+          "startMs": 43990.0,
+          "endMs": 44362.6
+        },
+        {
+          "word": "निकालकर",
+          "startMs": 44362.6,
+          "endMs": 44910.3
+        }
+      ]
+    },
+    {
+      "text": "किले के बड़े",
+      "startMs": 44921.3,
+      "endMs": 45633.4,
+      "words": [
+        {
+          "word": "किले",
+          "startMs": 44921.3,
+          "endMs": 45195.1
+        },
+        {
+          "word": "के",
+          "startMs": 45195.1,
+          "endMs": 45359.5
+        },
+        {
+          "word": "बड़े",
+          "startMs": 45359.5,
+          "endMs": 45633.4
+        }
+      ]
+    },
+    {
+      "text": "दरवाज़े बंद कर",
+      "startMs": 45633.4,
+      "endMs": 46553.6,
+      "words": [
+        {
+          "word": "दरवाज़े",
+          "startMs": 45633.4,
+          "endMs": 46115.4
+        },
+        {
+          "word": "बंद",
+          "startMs": 46115.4,
+          "endMs": 46356.5
+        },
+        {
+          "word": "कर",
+          "startMs": 46378.4,
+          "endMs": 46553.6
+        }
+      ]
+    },
+    {
+      "text": "देते हैं",
+      "startMs": 46553.6,
+      "endMs": 47572.6,
+      "words": [
+        {
+          "word": "देते",
+          "startMs": 46553.6,
+          "endMs": 46871.4
+        },
+        {
+          "word": "हैं",
+          "startMs": 46893.3,
+          "endMs": 47572.6
+        }
+      ]
+    },
+    {
+      "text": "और हर मुसाफिर",
+      "startMs": 47899.3,
+      "endMs": 48914.3,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 47899.3,
+          "endMs": 48052.7
+        },
+        {
+          "word": "हर",
+          "startMs": 48088.1,
+          "endMs": 48324.2
+        },
+        {
+          "word": "मुसाफिर",
+          "startMs": 48336.0,
+          "endMs": 48914.3
+        }
+      ]
+    },
+    {
+      "text": "इन अंधेरे दरवाज़ों",
+      "startMs": 48997.0,
+      "endMs": 50259.9,
+      "words": [
+        {
+          "word": "इन",
+          "startMs": 48997.0,
+          "endMs": 49115.0
+        },
+        {
+          "word": "अंधेरे",
+          "startMs": 49150.4,
+          "endMs": 49693.3
+        },
+        {
+          "word": "दरवाज़ों",
+          "startMs": 49693.3,
+          "endMs": 50259.9
+        }
+      ]
+    },
+    {
+      "text": "को देखकर यही",
+      "startMs": 50260.0,
+      "endMs": 51263.2,
+      "words": [
+        {
+          "word": "को",
+          "startMs": 50260.0,
+          "endMs": 50425.1
+        },
+        {
+          "word": "देखकर",
+          "startMs": 50425.1,
+          "endMs": 50968.2
+        },
+        {
+          "word": "यही",
+          "startMs": 50968.2,
+          "endMs": 51263.2
+        }
+      ]
+    },
+    {
+      "text": "सोचता है कि",
+      "startMs": 51263.2,
+      "endMs": 52467.2,
+      "words": [
+        {
+          "word": "सोचता",
+          "startMs": 51263.2,
+          "endMs": 51782.5
+        },
+        {
+          "word": "है",
+          "startMs": 51782.6,
+          "endMs": 51995.0
+        },
+        {
+          "word": "कि",
+          "startMs": 52219.3,
+          "endMs": 52467.2
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "narration": "सूरज डूबते ही भारत के इस किले में किसी को भी रुकने की कानूनी इजाज़त क्यों नहीं है?",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "भानगढ़ किला // राजस्थान",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 133,
+      "startMs": 0.0,
+      "endMs": 5527.1,
+      "words": [
+        {
+          "word": "सूरज",
+          "startMs": 155.5,
+          "endMs": 586.7
+        },
+        {
+          "word": "डूबते",
+          "startMs": 586.7,
+          "endMs": 994.4
+        },
+        {
+          "word": "ही",
+          "startMs": 994.5,
+          "endMs": 1145.9
+        },
+        {
+          "word": "भारत",
+          "startMs": 1145.9,
+          "endMs": 1553.7
+        },
+        {
+          "word": "के",
+          "startMs": 1553.7,
+          "endMs": 1728.5
+        },
+        {
+          "word": "इस",
+          "startMs": 1786.8,
+          "endMs": 1973.1
+        },
+        {
+          "word": "किले",
+          "startMs": 1984.9,
+          "endMs": 2252.8
+        },
+        {
+          "word": "में",
+          "startMs": 2264.5,
+          "endMs": 2415.9
+        },
+        {
+          "word": "किसी",
+          "startMs": 2415.9,
+          "endMs": 2753.8
+        },
+        {
+          "word": "को",
+          "startMs": 2753.8,
+          "endMs": 2940.2
+        },
+        {
+          "word": "भी",
+          "startMs": 2940.3,
+          "endMs": 3103.3
+        },
+        {
+          "word": "रुकने",
+          "startMs": 3126.6,
+          "endMs": 3464.6
+        },
+        {
+          "word": "की",
+          "startMs": 3464.6,
+          "endMs": 3569.4
+        },
+        {
+          "word": "कानूनी",
+          "startMs": 3604.4,
+          "endMs": 4070.4
+        },
+        {
+          "word": "इजाज़त",
+          "startMs": 4140.3,
+          "endMs": 4606.4
+        },
+        {
+          "word": "क्यों",
+          "startMs": 4629.7,
+          "endMs": 4816.1
+        },
+        {
+          "word": "नहीं",
+          "startMs": 4816.1,
+          "endMs": 5095.7
+        },
+        {
+          "word": "है",
+          "startMs": 5095.7,
+          "endMs": 5387.1
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "narration": "राजस्थान के अलवर में मौजूद भानगढ़ किले के गेट पर खुद भारत सरकार का बोर्ड लगा है—सूर्यास्त के बाद अंदर जाना सख्त मना है।",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "ASI का आधिकारिक चेतावनी बोर्ड",
+      "chapterTitle": null,
+      "startFrame": 133,
+      "durationInFrames": 213,
+      "startMs": 5527.1,
+      "endMs": 14400.8,
+      "words": [
+        {
+          "word": "राजस्थान",
+          "startMs": 5700.1,
+          "endMs": 6335.2
+        },
+        {
+          "word": "के",
+          "startMs": 6369.2,
+          "endMs": 6505.3
+        },
+        {
+          "word": "अलवर",
+          "startMs": 6505.3,
+          "endMs": 6822.8
+        },
+        {
+          "word": "में",
+          "startMs": 6822.8,
+          "endMs": 6970.3
+        },
+        {
+          "word": "मौजूद",
+          "startMs": 6970.3,
+          "endMs": 7446.6
+        },
+        {
+          "word": "भानगढ़",
+          "startMs": 7446.6,
+          "endMs": 7922.9
+        },
+        {
+          "word": "किले",
+          "startMs": 7945.5,
+          "endMs": 8217.7
+        },
+        {
+          "word": "के",
+          "startMs": 8217.7,
+          "endMs": 8365.0
+        },
+        {
+          "word": "गेट",
+          "startMs": 8365.0,
+          "endMs": 8648.6
+        },
+        {
+          "word": "पर",
+          "startMs": 8648.6,
+          "endMs": 8875.4
+        },
+        {
+          "word": "खुद",
+          "startMs": 8898.1,
+          "endMs": 9147.6
+        },
+        {
+          "word": "भारत",
+          "startMs": 9158.9,
+          "endMs": 9544.5
+        },
+        {
+          "word": "सरकार",
+          "startMs": 9544.5,
+          "endMs": 10043.4
+        },
+        {
+          "word": "का",
+          "startMs": 10043.4,
+          "endMs": 10213.6
+        },
+        {
+          "word": "बोर्ड",
+          "startMs": 10213.6,
+          "endMs": 10519.7
+        },
+        {
+          "word": "लगा",
+          "startMs": 10519.7,
+          "endMs": 10825.9
+        },
+        {
+          "word": "है",
+          "startMs": 10826.0,
+          "endMs": 11052.8
+        },
+        {
+          "word": "सूर्यास्त",
+          "startMs": 11245.5,
+          "endMs": 11812.6
+        },
+        {
+          "word": "के",
+          "startMs": 11846.6,
+          "endMs": 11971.4
+        },
+        {
+          "word": "बाद",
+          "startMs": 11971.4,
+          "endMs": 12266.2
+        },
+        {
+          "word": "अंदर",
+          "startMs": 12322.9,
+          "endMs": 12685.8
+        },
+        {
+          "word": "जाना",
+          "startMs": 12685.8,
+          "endMs": 13014.7
+        },
+        {
+          "word": "सख्त",
+          "startMs": 13014.7,
+          "endMs": 13332.2
+        },
+        {
+          "word": "मना",
+          "startMs": 13343.5,
+          "endMs": 13649.7
+        },
+        {
+          "word": "है",
+          "startMs": 13955.9,
+          "endMs": 14250.7
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "narration": "सोलहवीं सदी में यहाँ दस हज़ार से ज़्यादा लोग रहते थे, लेकिन कहते हैं एक तांत्रिक के श्राप के बाद पूरा किला रातों-रात खाली हो गया।",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "1631 // एक रात में उजड़ा शहर",
+      "chapterTitle": null,
+      "startFrame": 346,
+      "durationInFrames": 224,
+      "startMs": 14400.8,
+      "endMs": 23748.0,
+      "words": [
+        {
+          "word": "सोलहवीं",
+          "startMs": 14578.1,
+          "endMs": 15124.9
+        },
+        {
+          "word": "सदी",
+          "startMs": 15124.9,
+          "endMs": 15469.5
+        },
+        {
+          "word": "में",
+          "startMs": 15469.5,
+          "endMs": 15647.6
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 15647.6,
+          "endMs": 15980.5
+        },
+        {
+          "word": "दस",
+          "startMs": 15980.5,
+          "endMs": 16301.4
+        },
+        {
+          "word": "हज़ार",
+          "startMs": 16301.4,
+          "endMs": 16646.0
+        },
+        {
+          "word": "से",
+          "startMs": 16646.0,
+          "endMs": 16812.3
+        },
+        {
+          "word": "ज़्यादा",
+          "startMs": 16812.3,
+          "endMs": 17252.0
+        },
+        {
+          "word": "लोग",
+          "startMs": 17252.0,
+          "endMs": 17537.2
+        },
+        {
+          "word": "रहते",
+          "startMs": 17537.2,
+          "endMs": 17893.8
+        },
+        {
+          "word": "थे",
+          "startMs": 17905.8,
+          "endMs": 18191.0
+        },
+        {
+          "word": "लेकिन",
+          "startMs": 18499.8,
+          "endMs": 18856.3
+        },
+        {
+          "word": "कहते",
+          "startMs": 18915.8,
+          "endMs": 19308.0
+        },
+        {
+          "word": "हैं",
+          "startMs": 19319.8,
+          "endMs": 19557.5
+        },
+        {
+          "word": "एक",
+          "startMs": 19759.5,
+          "endMs": 19961.5
+        },
+        {
+          "word": "तांत्रिक",
+          "startMs": 19961.5,
+          "endMs": 20448.8
+        },
+        {
+          "word": "के",
+          "startMs": 20448.8,
+          "endMs": 20615.2
+        },
+        {
+          "word": "श्राप",
+          "startMs": 20615.2,
+          "endMs": 20983.5
+        },
+        {
+          "word": "के",
+          "startMs": 20995.5,
+          "endMs": 21150.0
+        },
+        {
+          "word": "बाद",
+          "startMs": 21150.0,
+          "endMs": 21447.0
+        },
+        {
+          "word": "पूरा",
+          "startMs": 21470.8,
+          "endMs": 21803.5
+        },
+        {
+          "word": "किला",
+          "startMs": 21803.5,
+          "endMs": 22100.7
+        },
+        {
+          "word": "रातों-रात",
+          "startMs": 22100.7,
+          "endMs": 22754.2
+        },
+        {
+          "word": "खाली",
+          "startMs": 22789.8,
+          "endMs": 23134.5
+        },
+        {
+          "word": "हो",
+          "startMs": 23146.5,
+          "endMs": 23289.0
+        },
+        {
+          "word": "गया",
+          "startMs": 23289.0,
+          "endMs": 23598.0
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "anomaly",
+      "narration": "आज भी भानगढ़ के किसी भी घर पर छत नहीं टिकती। स्थानीय लोगों का दावा है कि जब भी छत बनाई गई, वह अपने आप गिर गई।",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "बिना छत के खंडहर",
+      "chapterTitle": null,
+      "startFrame": 570,
+      "durationInFrames": 227,
+      "startMs": 23748.0,
+      "endMs": 33224.2,
+      "words": [
+        {
+          "word": "आज",
+          "startMs": 23924.7,
+          "endMs": 24195.9
+        },
+        {
+          "word": "भी",
+          "startMs": 24231.3,
+          "endMs": 24443.6
+        },
+        {
+          "word": "भानगढ़",
+          "startMs": 24443.6,
+          "endMs": 24927.2
+        },
+        {
+          "word": "के",
+          "startMs": 24950.7,
+          "endMs": 25092.3
+        },
+        {
+          "word": "किसी",
+          "startMs": 25104.1,
+          "endMs": 25446.1
+        },
+        {
+          "word": "भी",
+          "startMs": 25446.1,
+          "endMs": 25611.2
+        },
+        {
+          "word": "घर",
+          "startMs": 25611.2,
+          "endMs": 25870.7
+        },
+        {
+          "word": "पर",
+          "startMs": 25882.5,
+          "endMs": 26094.8
+        },
+        {
+          "word": "छत",
+          "startMs": 26106.6,
+          "endMs": 26389.6
+        },
+        {
+          "word": "नहीं",
+          "startMs": 26389.6,
+          "endMs": 26672.6
+        },
+        {
+          "word": "टिकती",
+          "startMs": 26672.6,
+          "endMs": 27144.4
+        },
+        {
+          "word": "स्थानीय",
+          "startMs": 28085.5,
+          "endMs": 28569.1
+        },
+        {
+          "word": "लोगों",
+          "startMs": 28616.2,
+          "endMs": 28946.5
+        },
+        {
+          "word": "का",
+          "startMs": 28946.5,
+          "endMs": 29099.8
+        },
+        {
+          "word": "दावा",
+          "startMs": 29099.8,
+          "endMs": 29477.2
+        },
+        {
+          "word": "है",
+          "startMs": 29477.2,
+          "endMs": 29736.7
+        },
+        {
+          "word": "कि",
+          "startMs": 29925.4,
+          "endMs": 30043.3
+        },
+        {
+          "word": "जब",
+          "startMs": 30043.3,
+          "endMs": 30338.1
+        },
+        {
+          "word": "भी",
+          "startMs": 30338.1,
+          "endMs": 30526.9
+        },
+        {
+          "word": "छत",
+          "startMs": 30550.4,
+          "endMs": 30786.3
+        },
+        {
+          "word": "बनाई",
+          "startMs": 30786.3,
+          "endMs": 31151.9
+        },
+        {
+          "word": "गई",
+          "startMs": 31152.0,
+          "endMs": 31458.6
+        },
+        {
+          "word": "वह",
+          "startMs": 31635.5,
+          "endMs": 31824.2
+        },
+        {
+          "word": "अपने",
+          "startMs": 31906.8,
+          "endMs": 32272.3
+        },
+        {
+          "word": "आप",
+          "startMs": 32319.5,
+          "endMs": 32531.8
+        },
+        {
+          "word": "गिर",
+          "startMs": 32531.8,
+          "endMs": 32732.3
+        },
+        {
+          "word": "गई",
+          "startMs": 32732.3,
+          "endMs": 33074.3
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "encounters",
+      "narration": "रात में आसपास से गुज़रने वालों ने इन खाली महलों से पायल की आवाज़ें और किसी के पीछा करने का एहसास बताया है।",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "रात के रहस्यमयी अनुभव",
+      "chapterTitle": null,
+      "startFrame": 797,
+      "durationInFrames": 194,
+      "startMs": 33224.2,
+      "endMs": 41278.5,
+      "words": [
+        {
+          "word": "रात",
+          "startMs": 33395.8,
+          "endMs": 33730.6
+        },
+        {
+          "word": "में",
+          "startMs": 33730.6,
+          "endMs": 33897.8
+        },
+        {
+          "word": "आसपास",
+          "startMs": 33987.2,
+          "endMs": 34489.2
+        },
+        {
+          "word": "से",
+          "startMs": 34489.2,
+          "endMs": 34656.7
+        },
+        {
+          "word": "गुज़रने",
+          "startMs": 34656.7,
+          "endMs": 35114.2
+        },
+        {
+          "word": "वालों",
+          "startMs": 35114.2,
+          "endMs": 35437.8
+        },
+        {
+          "word": "ने",
+          "startMs": 35437.8,
+          "endMs": 35593.9
+        },
+        {
+          "word": "इन",
+          "startMs": 35683.2,
+          "endMs": 35794.8
+        },
+        {
+          "word": "खाली",
+          "startMs": 35839.4,
+          "endMs": 36196.4
+        },
+        {
+          "word": "महलों",
+          "startMs": 36196.4,
+          "endMs": 36553.6
+        },
+        {
+          "word": "से",
+          "startMs": 36553.6,
+          "endMs": 36720.9
+        },
+        {
+          "word": "पायल",
+          "startMs": 36720.9,
+          "endMs": 37078.1
+        },
+        {
+          "word": "की",
+          "startMs": 37122.7,
+          "endMs": 37234.2
+        },
+        {
+          "word": "आवाज़ें",
+          "startMs": 37301.2,
+          "endMs": 37847.9
+        },
+        {
+          "word": "और",
+          "startMs": 38004.2,
+          "endMs": 38193.8
+        },
+        {
+          "word": "किसी",
+          "startMs": 38249.7,
+          "endMs": 38550.8
+        },
+        {
+          "word": "के",
+          "startMs": 38550.8,
+          "endMs": 38729.4
+        },
+        {
+          "word": "पीछा",
+          "startMs": 38729.4,
+          "endMs": 39053.1
+        },
+        {
+          "word": "करने",
+          "startMs": 39064.2,
+          "endMs": 39365.6
+        },
+        {
+          "word": "का",
+          "startMs": 39365.6,
+          "endMs": 39521.7
+        },
+        {
+          "word": "एहसास",
+          "startMs": 39577.6,
+          "endMs": 40023.8
+        },
+        {
+          "word": "बताया",
+          "startMs": 40023.8,
+          "endMs": 40470.2
+        },
+        {
+          "word": "है",
+          "startMs": 40860.7,
+          "endMs": 41128.4
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "narration": "इसीलिए शाम ढलते ही सुरक्षा गार्ड सबको बाहर निकालकर किले के बड़े दरवाज़े बंद कर देते हैं।",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "शाम 6 बजे ताले बंद",
+      "chapterTitle": null,
+      "startFrame": 991,
+      "durationInFrames": 154,
+      "startMs": 41278.5,
+      "endMs": 47722.5,
+      "words": [
+        {
+          "word": "इसीलिए",
+          "startMs": 41448.3,
+          "endMs": 41897.5
+        },
+        {
+          "word": "शाम",
+          "startMs": 41897.5,
+          "endMs": 42237.1
+        },
+        {
+          "word": "ढलते",
+          "startMs": 42237.2,
+          "endMs": 42609.6
+        },
+        {
+          "word": "ही",
+          "startMs": 42620.6,
+          "endMs": 42763.0
+        },
+        {
+          "word": "सुरक्षा",
+          "startMs": 42763.0,
+          "endMs": 43245.1
+        },
+        {
+          "word": "गार्ड",
+          "startMs": 43245.1,
+          "endMs": 43562.7
+        },
+        {
+          "word": "सबको",
+          "startMs": 43584.6,
+          "endMs": 43990.0
+        },
+        {
+          "word": "बाहर",
+          "startMs": 43990.0,
+          "endMs": 44362.6
+        },
+        {
+          "word": "निकालकर",
+          "startMs": 44362.6,
+          "endMs": 44910.3
+        },
+        {
+          "word": "किले",
+          "startMs": 44921.3,
+          "endMs": 45195.1
+        },
+        {
+          "word": "के",
+          "startMs": 45195.1,
+          "endMs": 45359.5
+        },
+        {
+          "word": "बड़े",
+          "startMs": 45359.5,
+          "endMs": 45633.4
+        },
+        {
+          "word": "दरवाज़े",
+          "startMs": 45633.4,
+          "endMs": 46115.4
+        },
+        {
+          "word": "बंद",
+          "startMs": 46115.4,
+          "endMs": 46356.5
+        },
+        {
+          "word": "कर",
+          "startMs": 46378.4,
+          "endMs": 46553.6
+        },
+        {
+          "word": "देते",
+          "startMs": 46553.6,
+          "endMs": 46871.4
+        },
+        {
+          "word": "हैं",
+          "startMs": 46893.3,
+          "endMs": 47572.6
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "narration": "और हर मुसाफिर इन अंधेरे दरवाज़ों को देखकर यही सोचता है कि...",
+      "image": "episodes/06-hi-bhangarh-fort/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "सवाल आज भी अनसुलझा",
+      "chapterTitle": null,
+      "startFrame": 1145,
+      "durationInFrames": 123,
+      "startMs": 47722.5,
+      "endMs": 52607.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 47899.3,
+          "endMs": 48052.7
+        },
+        {
+          "word": "हर",
+          "startMs": 48088.1,
+          "endMs": 48324.2
+        },
+        {
+          "word": "मुसाफिर",
+          "startMs": 48336.0,
+          "endMs": 48914.3
+        },
+        {
+          "word": "इन",
+          "startMs": 48997.0,
+          "endMs": 49115.0
+        },
+        {
+          "word": "अंधेरे",
+          "startMs": 49150.4,
+          "endMs": 49693.3
+        },
+        {
+          "word": "दरवाज़ों",
+          "startMs": 49693.3,
+          "endMs": 50259.9
+        },
+        {
+          "word": "को",
+          "startMs": 50260.0,
+          "endMs": 50425.1
+        },
+        {
+          "word": "देखकर",
+          "startMs": 50425.1,
+          "endMs": 50968.2
+        },
+        {
+          "word": "यही",
+          "startMs": 50968.2,
+          "endMs": 51263.2
+        },
+        {
+          "word": "सोचता",
+          "startMs": 51263.2,
+          "endMs": 51782.5
+        },
+        {
+          "word": "है",
+          "startMs": 51782.6,
+          "endMs": 51995.0
+        },
+        {
+          "word": "कि",
+          "startMs": 52219.3,
+          "endMs": 52467.2
+        }
+      ]
+    }
+  ]
+}

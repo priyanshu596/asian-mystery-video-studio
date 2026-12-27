@@ -1,0 +1,107 @@
+{
+  "id": "ep05-en-inunaki-tunnel",
+  "slug": "05-en-inunaki-tunnel",
+  "language": "en",
+  "viralMode": true,
+  "hookBanner": "JAPAN · SEALED WITH CONCRETE",
+  "title": "Why Japan Sealed This Tunnel Forever",
+  "subtitle": "The Old Inunaki Tunnel, Fukuoka",
+  "country": "Japan",
+  "region": "Miyawaka · Fukuoka",
+  "year": "1988",
+  "coordinates": "33.69° N, 130.56° E",
+  "category": "uncanny_folklore",
+  "caseStatus": "RESTRICTED",
+  "closingQuestion": "Why won't locals drive past Old Inunaki after dark?",
+  "accentColor": "#D93829",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 220,
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "am_onyx",
+    "kokoroSpeed": 1.02
+  },
+  "audio": {
+    "theme": "urban_noir_china"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "chyron": "FUKUOKA, JAPAN // OLD INUNAKI",
+      "narration": "Why did the Japanese government wall off this mountain tunnel with giant concrete blocks—and ban anyone from going near it?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 60,
+      "tailSilenceMs": 140
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "chyron": "BUILT 1949 // ABANDONED 1975",
+      "narration": "Carved through freezing cedar mountains in 1949, Old Inunaki Tunnel was abandoned after a wider highway opened nearby.",
+      "cameraMotion": "drift_right",
+      "atmosphere": "rain",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "chyron": "DECEMBER 1988 // TRUE CRIME",
+      "narration": "Then in December 1988, a brutal murder inside the dark tunnel turned the mountain road into Japan's most feared location.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "riser_cut",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_04",
+      "beat": "legend",
+      "chyron": "THE ERASED VILLAGE",
+      "narration": "Soon, hikers began reporting static-filled phone calls, car engines dying at the entrance, and rumors of a hidden village erased from Japanese maps.",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "sfxCue": "heartbeat_pulse",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_05",
+      "beat": "barrier",
+      "chyron": "SEALED PERMANENTLY",
+      "narration": "To stop trespassers from disappearing into the pitch-black shaft, officials stacked massive concrete blocks across both mouths of the tunnel.",
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "chyron": "STILL WATCHED AT NIGHT",
+      "narration": "Yet visitors who hike past the rusted guardrails after midnight still claim they hear footsteps echoing from behind the solid concrete wall.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "rain",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "chyron": "ACCESS // FORBIDDEN",
+      "narration": "And anyone who shines a flashlight on those mossy blocks immediately wonders...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 140
+    }
+  ]
+}

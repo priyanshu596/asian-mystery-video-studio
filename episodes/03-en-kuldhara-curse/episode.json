@@ -1,0 +1,106 @@
+{
+  "id": "ep03-en-kuldhara-curse",
+  "slug": "03-en-kuldhara-curse",
+  "language": "en",
+  "viralMode": true,
+  "hookBanner": "INDIA · 1825 · VANISHED OVERNIGHT",
+  "title": "The Village That Emptied in One Night",
+  "subtitle": "Kuldhara Ghost Village, Rajasthan",
+  "country": "India",
+  "region": "Jaisalmer · Rajasthan",
+  "year": "1825",
+  "coordinates": "26.86° N, 70.78° E",
+  "category": "historical_horror",
+  "caseStatus": "UNEXPLAINED",
+  "closingQuestion": "Would you stay one night inside Kuldhara?",
+  "accentColor": "#D95338",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 220,
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "am_onyx",
+    "kokoroSpeed": 1.02
+  },
+  "audio": {
+    "theme": "desert_ruins_india"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "chyron": "RAJASTHAN // 1825",
+      "narration": "Why did fifteen hundred people vanish from this Indian village in a single night, leaving warm food on their stoves?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "dust",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 60,
+      "tailSilenceMs": 140
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "chyron": "KULDHARA // 84 VILLAGES",
+      "narration": "For five centuries, Kuldhara was one of the richest towns in Rajasthan. Then a ruthless minister gave them until sunrise to surrender the village chief's daughter.",
+      "cameraMotion": "drift_right",
+      "atmosphere": "dust",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 160
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "chyron": "MIDNIGHT // SILENT EXODUS",
+      "narration": "When his soldiers rode in at dawn, every street was dead silent. Not a single resident remained across eighty-four neighboring villages.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "riser_cut",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 180
+    },
+    {
+      "id": "scene_04",
+      "beat": "clue",
+      "chyron": "NO FOOTPRINTS // NO WITNESSES",
+      "narration": "Nobody ever saw where they went. No caravan was spotted in the desert, and no neighboring kingdom recorded them arriving.",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 160
+    },
+    {
+      "id": "scene_05",
+      "beat": "curse",
+      "chyron": "THE FINAL CURSE",
+      "narration": "Before disappearing, the elders cursed the sandstone ruins so no human could ever settle there again.",
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "dust",
+      "sfxCue": "heartbeat_pulse",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 160
+    },
+    {
+      "id": "scene_06",
+      "beat": "modern_proof",
+      "chyron": "2013 // PARANORMAL STUDY",
+      "narration": "Two hundred years later, guards still lock the gates before sunset after overnight teams found handprints on locked cars and shadows moving across empty roofs.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 160
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "chyron": "STATUS // ABANDONED",
+      "narration": "And every traveler who hears the desert wind here asks the exact same question...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 140
+    }
+  ]
+}

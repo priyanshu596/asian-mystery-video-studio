@@ -74,11 +74,12 @@ async def _synth_edge_scene(
 ) -> list[WordTiming]:
     # Microsoft's *MultilingualNeural voices reject custom SSML pitch offsets on some endpoints.
     effective_pitch = "+0Hz" if "Multilingual" in voice else pitch
+    fallback_voice = "hi-IN-SwaraNeural" if voice.startswith("hi-") else "en-US-ChristopherNeural"
     attempts = [
         (voice, rate, effective_pitch),
         (voice, rate, "+0Hz"),
         (voice, "+0%", "+0Hz"),
-        ("en-US-ChristopherNeural", rate, "+0Hz"),
+        (fallback_voice, rate, "+0Hz"),
     ]
     last_err: Exception | None = None
     for v, r, p in attempts:

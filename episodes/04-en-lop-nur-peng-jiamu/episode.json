@@ -1,0 +1,107 @@
+{
+  "id": "ep04-en-lop-nur-peng-jiamu",
+  "slug": "04-en-lop-nur-peng-jiamu",
+  "language": "en",
+  "viralMode": true,
+  "hookBanner": "CHINA · 1980 · TOP-SECRET DESERT",
+  "title": "China's Deadest Desert Swallowed a Genius",
+  "subtitle": "The Vanishing of Peng Jiamu",
+  "country": "China",
+  "region": "Lop Nur · Xinjiang",
+  "year": "1980",
+  "coordinates": "40.50° N, 90.50° E",
+  "category": "unsolved",
+  "caseStatus": "UNSOLVED",
+  "closingQuestion": "What really happened to Peng Jiamu in Lop Nur?",
+  "accentColor": "#C83E2B",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 220,
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "kokoroSpeed": 1.02
+  },
+  "audio": {
+    "theme": "desert_ruins_india"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "chyron": "LOP NUR, CHINA // JUNE 17, 1980",
+      "narration": "How did China's most famous scientist vanish without a single footprint in the flattest desert on Earth?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "dust",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 60,
+      "tailSilenceMs": 140
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "chyron": "PENG JIAMU // EXPEDITION LEADER",
+      "narration": "In June 1980, biochemist Peng Jiamu led an expedition deep into Lop Nur—the dried nuclear test basin locals call the Sea of Death.",
+      "cameraMotion": "drift_left",
+      "atmosphere": "dust",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "chyron": "WATER & FUEL CRITICALLY LOW",
+      "narration": "When their fuel and water nearly ran out, Peng refused to pay for an expensive military helicopter rescue.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "dust",
+      "sfxCue": "riser_cut",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_04",
+      "beat": "note",
+      "chyron": "THE LAST HANDWRITTEN NOTE",
+      "narration": "The next morning, his team found his jeep empty—and one handwritten line on his map: I have gone east to find water.",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "dust",
+      "sfxCue": "sub_hit",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 160
+    },
+    {
+      "id": "scene_05",
+      "beat": "search",
+      "chyron": "4 MASSIVE MILITARY SEARCHES",
+      "narration": "China launched one of the largest manhunts in history. Dozens of aircraft, helicopters, and over a thousand soldiers combed every mile of salt crust.",
+      "cameraMotion": "whip_pan_right",
+      "atmosphere": "fog",
+      "sfxCue": "heartbeat_pulse",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "chyron": "46 YEARS // ZERO TRACE",
+      "narration": "They found six mummified bodies over the next thirty years—and DNA proved none of them were Peng Jiamu.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "dust",
+      "sfxCue": "hollow_bell",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 160
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "chyron": "STATUS // NEVER FOUND",
+      "narration": "Even today, every expedition into Xinjiang still cannot explain...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 140
+    }
+  ]
+}

@@ -93,10 +93,12 @@ def build_episode(episode_json: Path) -> Path:
         audio_dir=audio_dir,
     )
 
-    # Add 1.8s haunting end-card tail so the lingering question breathes cleanly
-    outro_ms = float(episode.get("outroHoldMs", 1800))
+    viral_mode = bool(episode.get("viralMode", False))
+    default_outro = 250 if viral_mode else 1800
+    outro_ms = float(episode.get("outroHoldMs", default_outro))
     total_video_ms = total_duration_ms + outro_ms
     total_frames = int(math.ceil((total_video_ms / 1000.0) * FPS))
+    max_words_per_caption = 3 if viral_mode else 4
 
     all_chunks: list[dict] = []
     timeline_scenes: list[dict] = []
@@ -108,7 +110,7 @@ def build_episode(episode_json: Path) -> Path:
             else int(round((timing["endMs"] / 1000.0) * FPS))
         )
         duration_frames = max(1, end_frame - start_frame)
-        chunks = _build_caption_chunks(timing["words"], max_words=4)
+        chunks = _build_caption_chunks(timing["words"], max_words=max_words_per_caption)
         all_chunks.extend(chunks)
 
         img_jpg = repo_root / "public" / f"episodes/{slug}/scenes/{scene['id']}.jpg"
@@ -130,6 +132,7 @@ def build_episode(episode_json: Path) -> Path:
                 "cameraMotion": scene.get("cameraMotion", "slow_push_in"),
                 "atmosphere": scene.get("atmosphere", "fog"),
                 "colorGrade": scene.get("colorGrade", "noir"),
+                "shockCut": bool(scene.get("shockCut", False)),
                 "chyron": scene.get("chyron"),
                 "chapterTitle": scene.get("chapterTitle"),
                 "startFrame": start_frame,
@@ -149,6 +152,9 @@ def build_episode(episode_json: Path) -> Path:
     timeline = {
         "id": episode["id"],
         "slug": slug,
+        "language": episode.get("language", "en"),
+        "viralMode": viral_mode,
+        "hookBanner": episode.get("hookBanner", ""),
         "title": episode["title"],
         "subtitle": episode.get("subtitle", ""),
         "country": episode.get("country", ""),

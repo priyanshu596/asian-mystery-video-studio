@@ -12,5 +12,7 @@ tmp/
 .remotion/
 .models/
 public/episodes/*/audio/*.wav
+episodes/*/output.mp4
+
 
 

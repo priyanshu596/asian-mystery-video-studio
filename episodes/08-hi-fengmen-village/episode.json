@@ -1,0 +1,108 @@
+{
+  "id": "ep08-hi-fengmen-village",
+  "slug": "08-hi-fengmen-village",
+  "language": "hi",
+  "viralMode": true,
+  "hookBanner": "चीन · 'भूतों का दरवाज़ा' गाँव",
+  "title": "चीन का वो गाँव जहाँ कम्पास घूमने लगते हैं",
+  "subtitle": "फेंगमेन घोस्ट विलेज, हेनान, चीन",
+  "country": "China",
+  "region": "Taihang Mountains · Henan",
+  "year": "1981",
+  "coordinates": "35.15° N, 112.91° E",
+  "category": "uncanny_folklore",
+  "caseStatus": "ABANDONED",
+  "closingQuestion": "क्या आप फेंगमेन की उस खाली कुर्सी पर बैठेंगे?",
+  "accentColor": "#C83E2B",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 220,
+  "voice": {
+    "provider": "edge",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+5%",
+    "pitch": "-2Hz"
+  },
+  "audio": {
+    "theme": "urban_noir_china"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "chyron": "फेंगमेन गाँव // हेनान, चीन",
+      "narration": "चीन के पहाड़ों में छिपे इस वीरान गाँव में कदम रखते ही हर कम्पास की सुई पागलों की तरह क्यों घूमने लगती है?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 60,
+      "tailSilenceMs": 140
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "chyron": "फेंगमेन // भूतों का द्वार",
+      "narration": "ताइहांग की घनी घाटियों में बसे इस गाँव का नाम है फेंगमेन—जिसे लोग चीन का सबसे डरावना घोस्ट विलेज कहते हैं।",
+      "cameraMotion": "drift_right",
+      "atmosphere": "fog",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_03",
+      "beat": "anomaly",
+      "chyron": "कम्पास और GPS फेल",
+      "narration": "1981 में यहाँ के आखिरी परिवार भी अचानक गाँव छोड़कर चले गए। आज यहाँ घुसते ही फोन सिग्नल और कम्पास काम करना बंद कर देते हैं।",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "riser_cut",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_04",
+      "beat": "architecture",
+      "chyron": "प्राचीन फेंगशुई के खिलाफ",
+      "narration": "गाँव का हर पत्थर का घर प्राचीन चीनी फेंगशुई के नियम तोड़कर उत्तर दिशा की ओर बनाया गया था।",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "sfxCue": "heartbeat_pulse",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_05",
+      "beat": "chair",
+      "chyron": "खाली घर की रहस्यमयी कुर्सी",
+      "narration": "सालों तक एक सुनसान घर के बीचों-बीच एक अकेली पुरानी लकड़ी की कुर्सी रखी थी—कहते हैं जो उस पर बैठा, वह बीमार पड़ गया।",
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "dust",
+      "sfxCue": "sub_hit",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "chyron": "45 साल से पूरी तरह वीरान",
+      "narration": "2002 में एक ट्रैकिंग टीम ने यहाँ रात बिताई और सुबह होने से पहले ही अजीब आवाज़ों से डरकर पहाड़ से भाग निकली।",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "chyron": "चीन का सबसे रहस्यमयी गाँव",
+      "narration": "और आज भी कोई नहीं समझा पाया कि...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 140
+    }
+  ]
+}

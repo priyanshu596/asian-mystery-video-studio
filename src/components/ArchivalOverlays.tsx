@@ -9,11 +9,13 @@ import {
 import { loadFont as loadSerif } from '@remotion/google-fonts/CormorantGaramond';
 import { loadFont as loadSans } from '@remotion/google-fonts/Inter';
 import { loadFont as loadMono } from '@remotion/google-fonts/IBMPlexMono';
+import { loadFont as loadDevanagari } from '@remotion/google-fonts/NotoSansDevanagari';
 import { EpisodeTimeline, TimelineScene } from '../types';
 
 const { fontFamily: serifFont } = loadSerif();
 const { fontFamily: sansFont } = loadSans();
 const { fontFamily: monoFont } = loadMono();
+const { fontFamily: devanagariFont } = loadDevanagari();
 
 interface ArchivalOverlaysProps {
   timeline: EpisodeTimeline;
@@ -30,46 +32,68 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
   const { fps, durationInFrames, width } = useVideoConfig();
   const currentMs = (frame / fps) * 1000;
   const isVertical = width <= 1080;
+  const isViral = Boolean(timeline.viralMode);
+  const isHindi = timeline.language === 'hi';
 
-  // --- 1. Opening Case Title Card (first 4.2s) ---
-  const titleEndFrame = Math.min(Math.round(fps * 4.4), timeline.scenes[0]?.durationInFrames ?? 120);
-  const titleOpacity = interpolate(
-    frame,
-    [8, 26, Math.max(28, titleEndFrame - 22), titleEndFrame],
-    [0, 1, 1, 0],
-    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
-  );
-  const titleLift = interpolate(frame, [8, 28], [18, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-    easing: Easing.out(Easing.cubic),
-  });
+  const captionFont = isHindi ? `${devanagariFont}, ${sansFont}` : sansFont;
+  const displayFont = isHindi ? `${devanagariFont}, ${serifFont}` : serifFont;
 
-  // --- 2. Archival Case-File Chyron (per scene when specified) ---
+  // --- 1. Opening Title / Viral 2.4s Hook Stamp ---
+  const titleEndFrame = isViral
+    ? Math.round(fps * 2.5)
+    : Math.min(Math.round(fps * 4.4), timeline.scenes[0]?.durationInFrames ?? 120);
+
+  const titleOpacity = isViral
+    ? interpolate(frame, [0, 4, titleEndFrame - 8, titleEndFrame], [1, 1, 1, 0], {
+        extrapolateLeft: 'clamp',
+        extrapolateRight: 'clamp',
+      })
+    : interpolate(
+        frame,
+        [8, 26, Math.max(28, titleEndFrame - 22), titleEndFrame],
+        [0, 1, 1, 0],
+        { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+      );
+
+  const titleLift = isViral
+    ? interpolate(frame, [0, 6], [10, 0], {
+        extrapolateLeft: 'clamp',
+        extrapolateRight: 'clamp',
+        easing: Easing.out(Easing.cubic),
+      })
+    : interpolate(frame, [8, 28], [18, 0], {
+        extrapolateLeft: 'clamp',
+        extrapolateRight: 'clamp',
+        easing: Easing.out(Easing.cubic),
+      });
+
+  // --- 2. Archival Case-File Chyron ---
   const chyronOpacity = activeScene.chyron
     ? interpolate(
         sceneLocalFrame,
-        [6, 20, Math.max(24, activeScene.durationInFrames - 18), activeScene.durationInFrames - 4],
+        [3, 10, Math.max(14, activeScene.durationInFrames - 10), activeScene.durationInFrames - 2],
         [0, 1, 1, 0],
         { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
       )
     : 0;
 
-  // --- 3. Word-Synchronized Prestige Documentary Subtitles ---
+  // --- 3. Word-Synchronized Kinetic Captions ---
   const activeChunk = timeline.captions.find(
-    (c) => currentMs >= c.startMs - 40 && currentMs <= c.endMs + 140
+    (c) => currentMs >= c.startMs - 50 && currentMs <= c.endMs + 120
   );
 
-  // --- 4. Haunting Closing Card (final 2.4s) ---
+  // --- 4. Closing Card (disabled in viralMode for seamless >100% replay loops!) ---
   const outroStart = Math.max(0, durationInFrames - Math.round(fps * 2.5));
-  const outroOpacity = interpolate(
-    frame,
-    [outroStart, outroStart + 24, durationInFrames - 6, durationInFrames],
-    [0, 1, 1, 0.92],
-    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
-  );
+  const outroOpacity = isViral
+    ? 0
+    : interpolate(
+        frame,
+        [outroStart, outroStart + 24, durationInFrames - 6, durationInFrames],
+        [0, 1, 1, 0.92],
+        { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
+      );
 
-  const recPulse = 0.45 + 0.55 * Math.sin((frame / fps) * 4.2);
+  const recPulse = 0.45 + 0.55 * Math.sin((frame / fps) * 4.8);
 
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
@@ -77,18 +101,18 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
       <div
         style={{
           position: 'absolute',
-          top: isVertical ? 88 : 48,
-          left: isVertical ? 56 : 64,
-          right: isVertical ? 56 : 64,
+          top: isVertical ? 84 : 48,
+          left: isVertical ? 52 : 64,
+          right: isVertical ? 52 : 64,
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'center',
           fontFamily: monoFont,
           fontSize: isVertical ? 20 : 18,
           letterSpacing: '0.14em',
-          color: 'rgba(234, 228, 218, 0.78)',
+          color: 'rgba(238, 232, 222, 0.82)',
           textTransform: 'uppercase',
-          textShadow: '0 2px 10px rgba(0,0,0,0.85)',
+          textShadow: '0 2px 10px rgba(0,0,0,0.9)',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
@@ -107,7 +131,7 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
             {timeline.country} // {timeline.year}
           </span>
         </div>
-        <span style={{ opacity: 0.65 }}>{timeline.coordinates}</span>
+        <span style={{ opacity: 0.7 }}>{timeline.coordinates}</span>
       </div>
 
       {/* Scene Documentary Chyron Stamp */}
@@ -115,32 +139,26 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
         <div
           style={{
             position: 'absolute',
-            top: isVertical ? 148 : 98,
-            left: isVertical ? 56 : 64,
+            top: isVertical ? 142 : 98,
+            left: isVertical ? 52 : 64,
             opacity: chyronOpacity,
             display: 'flex',
             alignItems: 'center',
-            gap: 14,
+            gap: 12,
           }}
         >
+          <div style={{ width: 4, height: 28, backgroundColor: timeline.accentColor }} />
           <div
             style={{
-              width: 3,
-              height: 26,
-              backgroundColor: timeline.accentColor,
-            }}
-          />
-          <div
-            style={{
-              fontFamily: monoFont,
+              fontFamily: isHindi ? `${devanagariFont}, ${monoFont}` : monoFont,
               fontSize: isVertical ? 22 : 20,
-              fontWeight: 500,
-              letterSpacing: '0.12em',
-              color: 'rgba(244, 238, 228, 0.92)',
-              textTransform: 'uppercase',
-              backgroundColor: 'rgba(6, 8, 12, 0.56)',
+              fontWeight: 600,
+              letterSpacing: isHindi ? '0.02em' : '0.12em',
+              color: 'rgba(248, 244, 236, 0.95)',
+              textTransform: isHindi ? 'none' : 'uppercase',
+              backgroundColor: 'rgba(6, 8, 12, 0.64)',
               padding: '6px 14px',
-              border: '1px solid rgba(255,255,255,0.12)',
+              border: '1px solid rgba(255,255,255,0.14)',
             }}
           >
             {activeScene.chyron}
@@ -148,14 +166,14 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
         </div>
       )}
 
-      {/* Opening Prestige Documentary Title Overlay */}
+      {/* Opening Hook Banner (viralMode: crisp 2.5s scroll-stopper; documentary mode: prestige title) */}
       {titleOpacity > 0.01 && (
         <div
           style={{
             position: 'absolute',
-            top: isVertical ? '26%' : '28%',
-            left: isVertical ? 64 : 96,
-            right: isVertical ? 64 : 96,
+            top: isViral ? '20%' : isVertical ? '26%' : '28%',
+            left: isVertical ? 54 : 96,
+            right: isVertical ? 54 : 96,
             opacity: titleOpacity,
             transform: `translateY(${titleLift}px)`,
             textAlign: 'center',
@@ -163,84 +181,70 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
         >
           <div
             style={{
-              fontFamily: monoFont,
+              display: 'inline-block',
+              fontFamily: isHindi ? `${devanagariFont}, ${monoFont}` : monoFont,
               fontSize: isVertical ? 22 : 20,
-              letterSpacing: '0.28em',
-              color: timeline.accentColor,
-              textTransform: 'uppercase',
+              fontWeight: 700,
+              letterSpacing: isHindi ? '0.04em' : '0.22em',
+              color: '#FFFFFF',
+              backgroundColor: timeline.accentColor,
+              padding: '6px 18px',
+              textTransform: isHindi ? 'none' : 'uppercase',
               marginBottom: 16,
-              textShadow: '0 2px 14px rgba(0,0,0,0.95)',
+              boxShadow: '0 4px 18px rgba(0,0,0,0.65)',
             }}
           >
-            ARCHIVAL CASE DOSSIER
+            {timeline.hookBanner || 'REAL UNSOLVED CASE'}
           </div>
           <div
             style={{
-              fontFamily: serifFont,
-              fontSize: isVertical ? 88 : 92,
-              fontWeight: 700,
-              lineHeight: 0.98,
-              letterSpacing: '-0.01em',
-              color: '#F5EFE6',
-              textShadow: '0 6px 28px rgba(0,0,0,0.92), 0 2px 6px rgba(0,0,0,0.9)',
+              fontFamily: displayFont,
+              fontSize: isViral ? (isHindi ? 64 : 74) : isVertical ? 88 : 92,
+              fontWeight: 800,
+              lineHeight: isHindi ? 1.18 : 1.0,
+              letterSpacing: isHindi ? '0em' : '-0.01em',
+              color: '#FAF6EE',
+              textShadow:
+                '0 6px 26px rgba(0,0,0,0.96), 0 2px 8px rgba(0,0,0,0.95), 0 0 2px rgba(0,0,0,1)',
             }}
           >
             {timeline.title}
           </div>
-          <div
-            style={{
-              width: 110,
-              height: 2,
-              backgroundColor: timeline.accentColor,
-              margin: '24px auto 20px',
-            }}
-          />
-          <div
-            style={{
-              fontFamily: sansFont,
-              fontSize: isVertical ? 26 : 24,
-              fontWeight: 400,
-              letterSpacing: '0.16em',
-              textTransform: 'uppercase',
-              color: 'rgba(235, 228, 218, 0.86)',
-              textShadow: '0 2px 12px rgba(0,0,0,0.95)',
-            }}
-          >
-            {timeline.region}
-          </div>
         </div>
       )}
 
-      {/* Word-Synchronized Lower-Third Subtitles (Mobile-Safe Area) */}
+      {/* Word-Synchronized Kinetic Subtitles (Viral Bold Mobile+TV Safe Zone) */}
       {activeChunk && outroOpacity < 0.35 && (
         <div
           style={{
             position: 'absolute',
-            bottom: isVertical ? '16.5%' : '11%',
-            left: isVertical ? 56 : 160,
-            right: isVertical ? 56 : 160,
+            bottom: isViral ? '23%' : isVertical ? '16.5%' : '11%',
+            left: isVertical ? 48 : 160,
+            right: isVertical ? 48 : 160,
             display: 'flex',
             justifyContent: 'center',
           }}
         >
           <div
             style={{
-              backgroundColor: 'rgba(5, 7, 11, 0.62)',
-              borderTop: '1px solid rgba(255,255,255,0.10)',
-              borderBottom: '1px solid rgba(255,255,255,0.10)',
-              padding: isVertical ? '16px 26px' : '14px 30px',
+              backgroundColor: isViral ? 'rgba(5, 7, 11, 0.72)' : 'rgba(5, 7, 11, 0.62)',
+              borderTop: isViral ? 'none' : '1px solid rgba(255,255,255,0.10)',
+              borderBottom: isViral ? 'none' : '1px solid rgba(255,255,255,0.10)',
+              borderRadius: isViral ? 12 : 0,
+              padding: isViral ? '14px 26px' : isVertical ? '16px 26px' : '14px 30px',
               textAlign: 'center',
               maxWidth: '100%',
+              boxShadow: isViral ? '0 10px 30px rgba(0,0,0,0.65)' : 'none',
             }}
           >
             <span
               style={{
-                fontFamily: sansFont,
-                fontSize: isVertical ? 44 : 40,
-                fontWeight: 600,
-                lineHeight: 1.28,
-                letterSpacing: '-0.01em',
-                textShadow: '0 3px 14px rgba(0,0,0,0.95)',
+                fontFamily: captionFont,
+                fontSize: isViral ? (isHindi ? 54 : 58) : isVertical ? 44 : 40,
+                fontWeight: isViral ? 800 : 600,
+                lineHeight: isHindi ? 1.38 : 1.24,
+                letterSpacing: isHindi ? '0em' : '-0.015em',
+                textShadow: '0 4px 16px rgba(0,0,0,0.98), 0 2px 4px rgba(0,0,0,0.98)',
               }}
             >
               {activeChunk.words.map((w, idx) => {
@@ -251,15 +255,18 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
                     key={`${w.word}-${idx}`}
                     style={{
                       color: isSpoken
-                        ? '#FFFFFF'
+                        ? isViral
+                          ? '#FFE082'
+                          : '#FFFFFF'
                         : isPast
-                          ? 'rgba(236, 230, 220, 0.88)'
-                          : 'rgba(205, 200, 192, 0.64)',
+                          ? 'rgba(248, 244, 236, 0.96)'
+                          : 'rgba(225, 220, 212, 0.78)',
                       borderBottom: isSpoken
-                        ? `3px solid ${timeline.accentColor}`
-                        : '3px solid transparent',
+                        ? `4px solid ${timeline.accentColor}`
+                        : '4px solid transparent',
+                      transform: isSpoken && isViral ? 'scale(1.03)' : 'scale(1)',
                       paddingBottom: 2,
-                      marginRight: idx < activeChunk.words.length - 1 ? 12 : 0,
+                      marginRight: idx < activeChunk.words.length - 1 ? 18 : 0,
                       display: 'inline-block',
                     }}
                   >
@@ -272,15 +279,15 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
         </div>
       )}
 
-      {/* Subtle Progress Hairline at Very Bottom */}
+      {/* Subtle Progress Hairline */}
       <div
         style={{
           position: 'absolute',
-          bottom: isVertical ? 76 : 36,
-          left: isVertical ? 56 : 64,
-          right: isVertical ? 56 : 64,
-          height: 2,
-          backgroundColor: 'rgba(255, 255, 255, 0.14)',
+          bottom: isVertical ? 74 : 36,
+          left: isVertical ? 52 : 64,
+          right: isVertical ? 52 : 64,
+          height: 3,
+          backgroundColor: 'rgba(255, 255, 255, 0.16)',
         }}
       >
         <div
@@ -292,7 +299,7 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
         />
       </div>
 
-      {/* Closing Unsolved Case Card */}
+      {/* Closing Case Card (documentary mode only; skipped in viralMode for seamless loop!) */}
       {outroOpacity > 0.01 && (
         <AbsoluteFill
           style={{
@@ -322,36 +329,16 @@ export const ArchivalOverlays: React.FC<ArchivalOverlaysProps> = ({
           </div>
           <div
             style={{
-              fontFamily: serifFont,
+              fontFamily: displayFont,
               fontSize: isVertical ? 58 : 60,
               fontWeight: 600,
-              fontStyle: 'italic',
+              fontStyle: isHindi ? 'normal' : 'italic',
               lineHeight: 1.2,
               color: '#F4EFE6',
               textShadow: '0 4px 20px rgba(0,0,0,0.9)',
             }}
           >
             {timeline.closingQuestion}
-          </div>
-          <div
-            style={{
-              width: 84,
-              height: 2,
-              backgroundColor: 'rgba(244, 239, 230, 0.35)',
-              marginTop: 34,
-              marginBottom: 20,
-            }}
-          />
-          <div
-            style={{
-              fontFamily: monoFont,
-              fontSize: 19,
-              letterSpacing: '0.18em',
-              color: 'rgba(224, 218, 208, 0.65)',
-              textTransform: 'uppercase',
-            }}
-          >
-            ASIAN MYSTERY ARCHIVES
           </div>
         </AbsoluteFill>
       )}

@@ -1,0 +1,108 @@
+{
+  "id": "ep07-hi-jatinga-valley",
+  "slug": "07-hi-jatinga-valley",
+  "language": "hi",
+  "viralMode": true,
+  "hookBanner": "असम · अमावस्या की रहस्यमयी रातें",
+  "title": "असम की इस घाटी में पक्षी आसमान से क्यों गिरते हैं?",
+  "subtitle": "जतिंगा घाटी, दीमा हसाओ, असम",
+  "country": "India",
+  "region": "Dima Hasao · Assam",
+  "year": "1905–2026",
+  "coordinates": "25.13° N, 93.03° E",
+  "category": "unsolved",
+  "caseStatus": "UNSOLVED",
+  "closingQuestion": "जतिंगा की धुंध में आखिर ऐसा क्या है?",
+  "accentColor": "#4EA3C8",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 220,
+  "voice": {
+    "provider": "edge",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+5%",
+    "pitch": "-2Hz"
+  },
+  "audio": {
+    "theme": "monsoon_forest"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "chyron": "जतिंगा // असम, भारत",
+      "narration": "असम की इस शांत पहाड़ी घाटी में हर साल अमावस्या की रात सैकड़ों पक्षी अचानक आसमान से क्यों गिरने लगते हैं?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 60,
+      "tailSilenceMs": 140
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "chyron": "सितंबर से नवंबर // शाम 7 से 10",
+      "narration": "यह अजीब घटना सिर्फ़ सितंबर से नवंबर के बीच, घने कोहरे वाली बिना चाँद की रातों में, शाम सात से दस बजे के बीच होती है।",
+      "cameraMotion": "drift_left",
+      "atmosphere": "rain",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "chyron": "केवल 1.5 किलोमीटर की पट्टी",
+      "narration": "सबसे हैरान करने वाली बात यह है कि ये घटना पूरे पहाड़ पर नहीं, बल्कि सिर्फ़ डेढ़ किलोमीटर लंबी एक खास पट्टी में ही होती है।",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "riser_cut",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_04",
+      "beat": "sighting",
+      "chyron": "40 से ज़्यादा प्रजातियाँ",
+      "narration": "घने कोहरे से निकलकर चालीस से ज़्यादा प्रजातियों के पक्षी गाँव की रोशनी की तरफ़ खिंचे चले आते हैं—जैसे उनकी दिशा खो गई हो।",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "sfxCue": "heartbeat_pulse",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_05",
+      "beat": "science",
+      "chyron": "वैज्ञानिक आज भी हैरान",
+      "narration": "वैज्ञानिक मानते हैं कि तेज़ पहाड़ी हवा, घना कोहरा और चुंबकीय बदलाव पक्षियों को भटका देते हैं।",
+      "cameraMotion": "whip_pan_right",
+      "atmosphere": "rain",
+      "sfxCue": "sub_hit",
+      "shockCut": true,
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "chyron": "120 साल पुराना रहस्य",
+      "narration": "लेकिन एक सौ बीस साल बाद भी कोई नहीं जानता कि पक्षी हर साल ठीक उसी एक जगह पर वापस क्यों आते हैं।",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 150
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "chyron": "स्थिति // अनसुलझा",
+      "narration": "और हर मानसून के बाद जतिंगा के लोग फिर वही सवाल पूछते हैं कि...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 80,
+      "tailSilenceMs": 140
+    }
+  ]
+}

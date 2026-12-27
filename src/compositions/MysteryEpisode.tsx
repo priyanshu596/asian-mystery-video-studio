@@ -43,6 +43,7 @@ export const MysteryEpisode: React.FC<MysteryEpisodeProps> = ({ timeline }) => {
             scene={scene}
             isFirst={index === 0}
             isLast={index === timeline.scenes.length - 1}
+            viralMode={Boolean(timeline.viralMode)}
           />
         </Sequence>
       ))}

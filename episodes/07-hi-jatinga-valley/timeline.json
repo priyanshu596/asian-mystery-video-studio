@@ -1,0 +1,2051 @@
+{
+  "id": "ep07-hi-jatinga-valley",
+  "slug": "07-hi-jatinga-valley",
+  "language": "hi",
+  "viralMode": true,
+  "hookBanner": "असम · अमावस्या की रहस्यमयी रातें",
+  "title": "असम की इस घाटी में पक्षी आसमान से क्यों गिरते हैं?",
+  "subtitle": "जतिंगा घाटी, दीमा हसाओ, असम",
+  "country": "India",
+  "region": "Dima Hasao · Assam",
+  "year": "1905–2026",
+  "coordinates": "25.13° N, 93.03° E",
+  "category": "unsolved",
+  "closingQuestion": "जतिंगा की धुंध में आखिर ऐसा क्या है?",
+  "caseStatus": "UNSOLVED",
+  "accentColor": "#4EA3C8",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1290,
+  "durationSeconds": 53.75,
+  "audioTrack": "episodes/07-hi-jatinga-valley/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "असम की इस",
+      "startMs": 150.5,
+      "endMs": 834.9,
+      "words": [
+        {
+          "word": "असम",
+          "startMs": 150.5,
+          "endMs": 437.6
+        },
+        {
+          "word": "की",
+          "startMs": 448.5,
+          "endMs": 614.1
+        },
+        {
+          "word": "इस",
+          "startMs": 625.1,
+          "endMs": 834.9
+        }
+      ]
+    },
+    {
+      "text": "शांत पहाड़ी घाटी",
+      "startMs": 834.9,
+      "endMs": 1916.7,
+      "words": [
+        {
+          "word": "शांत",
+          "startMs": 834.9,
+          "endMs": 1143.9
+        },
+        {
+          "word": "पहाड़ी",
+          "startMs": 1143.9,
+          "endMs": 1563.4
+        },
+        {
+          "word": "घाटी",
+          "startMs": 1574.4,
+          "endMs": 1916.7
+        }
+      ]
+    },
+    {
+      "text": "में हर साल",
+      "startMs": 1960.8,
+      "endMs": 2678.3,
+      "words": [
+        {
+          "word": "में",
+          "startMs": 1960.8,
+          "endMs": 2126.4
+        },
+        {
+          "word": "हर",
+          "startMs": 2126.4,
+          "endMs": 2336.2
+        },
+        {
+          "word": "साल",
+          "startMs": 2358.2,
+          "endMs": 2678.3
+        }
+      ]
+    },
+    {
+      "text": "अमावस्या की रात",
+      "startMs": 2711.4,
+      "endMs": 3749.1,
+      "words": [
+        {
+          "word": "अमावस्या",
+          "startMs": 2711.4,
+          "endMs": 3285.5
+        },
+        {
+          "word": "की",
+          "startMs": 3285.5,
+          "endMs": 3428.9
+        },
+        {
+          "word": "रात",
+          "startMs": 3462.0,
+          "endMs": 3749.1
+        }
+      ]
+    },
+    {
+      "text": "सैकड़ों पक्षी अचानक",
+      "startMs": 3749.1,
+      "endMs": 4985.3,
+      "words": [
+        {
+          "word": "सैकड़ों",
+          "startMs": 3749.1,
+          "endMs": 4146.4
+        },
+        {
+          "word": "पक्षी",
+          "startMs": 4146.4,
+          "endMs": 4499.7
+        },
+        {
+          "word": "अचानक",
+          "startMs": 4521.7,
+          "endMs": 4985.3
+        }
+      ]
+    },
+    {
+      "text": "आसमान से क्यों",
+      "startMs": 5018.5,
+      "endMs": 5912.6,
+      "words": [
+        {
+          "word": "आसमान",
+          "startMs": 5018.5,
+          "endMs": 5504.1
+        },
+        {
+          "word": "से",
+          "startMs": 5515.2,
+          "endMs": 5669.7
+        },
+        {
+          "word": "क्यों",
+          "startMs": 5669.7,
+          "endMs": 5912.6
+        }
+      ]
+    },
+    {
+      "text": "गिरने लगते हैं",
+      "startMs": 5912.6,
+      "endMs": 7281.4,
+      "words": [
+        {
+          "word": "गिरने",
+          "startMs": 5912.6,
+          "endMs": 6232.7
+        },
+        {
+          "word": "लगते",
+          "startMs": 6232.7,
+          "endMs": 6574.9
+        },
+        {
+          "word": "हैं",
+          "startMs": 6574.9,
+          "endMs": 7281.4
+        }
+      ]
+    },
+    {
+      "text": "यह अजीब घटना",
+      "startMs": 7598.0,
+      "endMs": 8740.6,
+      "words": [
+        {
+          "word": "यह",
+          "startMs": 7598.0,
+          "endMs": 7821.8
+        },
+        {
+          "word": "अजीब",
+          "startMs": 7821.8,
+          "endMs": 8316.5
+        },
+        {
+          "word": "घटना",
+          "startMs": 8316.5,
+          "endMs": 8740.6
+        }
+      ]
+    },
+    {
+      "text": "सिर्फ़ सितंबर से",
+      "startMs": 8740.6,
+      "endMs": 9812.4,
+      "words": [
+        {
+          "word": "सिर्फ़",
+          "startMs": 8740.6,
+          "endMs": 9082.1
+        },
+        {
+          "word": "सितंबर",
+          "startMs": 9105.7,
+          "endMs": 9623.9
+        },
+        {
+          "word": "से",
+          "startMs": 9623.9,
+          "endMs": 9812.4
+        }
+      ]
+    },
+    {
+      "text": "नवंबर के बीच",
+      "startMs": 9812.4,
+      "endMs": 10813.6,
+      "words": [
+        {
+          "word": "नवंबर",
+          "startMs": 9812.4,
+          "endMs": 10283.6
+        },
+        {
+          "word": "के",
+          "startMs": 10283.6,
+          "endMs": 10460.3
+        },
+        {
+          "word": "बीच",
+          "startMs": 10460.3,
+          "endMs": 10813.6
+        }
+      ]
+    },
+    {
+      "text": "घने कोहरे वाली",
+      "startMs": 11061.0,
+      "endMs": 12097.5,
+      "words": [
+        {
+          "word": "घने",
+          "startMs": 11061.0,
+          "endMs": 11379.0
+        },
+        {
+          "word": "कोहरे",
+          "startMs": 11379.0,
+          "endMs": 11767.7
+        },
+        {
+          "word": "वाली",
+          "startMs": 11779.5,
+          "endMs": 12097.5
+        }
+      ]
+    },
+    {
+      "text": "बिना चाँद की",
+      "startMs": 12121.0,
+      "endMs": 12898.4,
+      "words": [
+        {
+          "word": "बिना",
+          "startMs": 12121.0,
+          "endMs": 12403.7
+        },
+        {
+          "word": "चाँद",
+          "startMs": 12427.3,
+          "endMs": 12745.4
+        },
+        {
+          "word": "की",
+          "startMs": 12768.9,
+          "endMs": 12898.4
+        }
+      ]
+    },
+    {
+      "text": "रातों में शाम",
+      "startMs": 12922.1,
+      "endMs": 14005.7,
+      "words": [
+        {
+          "word": "रातों",
+          "startMs": 12922.1,
+          "endMs": 13263.6
+        },
+        {
+          "word": "में",
+          "startMs": 13263.6,
+          "endMs": 13475.6
+        },
+        {
+          "word": "शाम",
+          "startMs": 13675.9,
+          "endMs": 14005.7
+        }
+      ]
+    },
+    {
+      "text": "सात से दस",
+      "startMs": 14005.7,
+      "endMs": 14759.5,
+      "words": [
+        {
+          "word": "सात",
+          "startMs": 14005.7,
+          "endMs": 14323.7
+        },
+        {
+          "word": "से",
+          "startMs": 14323.7,
+          "endMs": 14500.4
+        },
+        {
+          "word": "दस",
+          "startMs": 14500.4,
+          "endMs": 14759.5
+        }
+      ]
+    },
+    {
+      "text": "बजे के बीच",
+      "startMs": 14759.5,
+      "endMs": 15466.3,
+      "words": [
+        {
+          "word": "बजे",
+          "startMs": 14759.5,
+          "endMs": 15030.4
+        },
+        {
+          "word": "के",
+          "startMs": 15030.4,
+          "endMs": 15195.4
+        },
+        {
+          "word": "बीच",
+          "startMs": 15195.4,
+          "endMs": 15466.3
+        }
+      ]
+    },
+    {
+      "text": "होती है",
+      "startMs": 15478.0,
+      "endMs": 16137.7,
+      "words": [
+        {
+          "word": "होती",
+          "startMs": 15478.0,
+          "endMs": 15843.2
+        },
+        {
+          "word": "है",
+          "startMs": 15843.2,
+          "endMs": 16137.7
+        }
+      ]
+    },
+    {
+      "text": "सबसे हैरान करने",
+      "startMs": 16465.0,
+      "endMs": 17763.4,
+      "words": [
+        {
+          "word": "सबसे",
+          "startMs": 16465.0,
+          "endMs": 17033.0
+        },
+        {
+          "word": "हैरान",
+          "startMs": 17044.6,
+          "endMs": 17462.0
+        },
+        {
+          "word": "करने",
+          "startMs": 17473.6,
+          "endMs": 17763.4
+        }
+      ]
+    },
+    {
+      "text": "वाली बात यह",
+      "startMs": 17775.0,
+      "endMs": 18540.2,
+      "words": [
+        {
+          "word": "वाली",
+          "startMs": 17775.0,
+          "endMs": 18041.7
+        },
+        {
+          "word": "बात",
+          "startMs": 18053.3,
+          "endMs": 18343.2
+        },
+        {
+          "word": "यह",
+          "startMs": 18354.8,
+          "endMs": 18540.2
+        }
+      ]
+    },
+    {
+      "text": "है कि ये",
+      "startMs": 18551.9,
+      "endMs": 19166.3,
+      "words": [
+        {
+          "word": "है",
+          "startMs": 18551.9,
+          "endMs": 18830.1
+        },
+        {
+          "word": "कि",
+          "startMs": 18841.7,
+          "endMs": 19027.1
+        },
+        {
+          "word": "ये",
+          "startMs": 19038.8,
+          "endMs": 19166.3
+        }
+      ]
+    },
+    {
+      "text": "घटना पूरे पहाड़",
+      "startMs": 19177.9,
+      "endMs": 20302.5,
+      "words": [
+        {
+          "word": "घटना",
+          "startMs": 19177.9,
+          "endMs": 19595.3
+        },
+        {
+          "word": "पूरे",
+          "startMs": 19606.8,
+          "endMs": 19966.2
+        },
+        {
+          "word": "पहाड़",
+          "startMs": 19977.8,
+          "endMs": 20302.5
+        }
+      ]
+    },
+    {
+      "text": "पर नहीं बल्कि",
+      "startMs": 20314.1,
+      "endMs": 21693.6,
+      "words": [
+        {
+          "word": "पर",
+          "startMs": 20314.1,
+          "endMs": 20453.1
+        },
+        {
+          "word": "नहीं",
+          "startMs": 20464.7,
+          "endMs": 21044.5
+        },
+        {
+          "word": "बल्कि",
+          "startMs": 21276.3,
+          "endMs": 21693.6
+        }
+      ]
+    },
+    {
+      "text": "सिर्फ़ डेढ़ किलोमीटर",
+      "startMs": 21705.3,
+      "endMs": 22945.7,
+      "words": [
+        {
+          "word": "सिर्फ़",
+          "startMs": 21705.3,
+          "endMs": 22064.7
+        },
+        {
+          "word": "डेढ़",
+          "startMs": 22076.3,
+          "endMs": 22412.5
+        },
+        {
+          "word": "किलोमीटर",
+          "startMs": 22424.0,
+          "endMs": 22945.7
+        }
+      ]
+    },
+    {
+      "text": "लंबी एक खास",
+      "startMs": 22957.4,
+      "endMs": 23966.0,
+      "words": [
+        {
+          "word": "लंबी",
+          "startMs": 22957.4,
+          "endMs": 23374.7
+        },
+        {
+          "word": "एक",
+          "startMs": 23386.3,
+          "endMs": 23583.4
+        },
+        {
+          "word": "खास",
+          "startMs": 23595.0,
+          "endMs": 23966.0
+        }
+      ]
+    },
+    {
+      "text": "पट्टी में ही",
+      "startMs": 23977.6,
+      "endMs": 24545.7,
+      "words": [
+        {
+          "word": "पट्टी",
+          "startMs": 23977.6,
+          "endMs": 24290.6
+        },
+        {
+          "word": "में",
+          "startMs": 24302.2,
+          "endMs": 24395.0
+        },
+        {
+          "word": "ही",
+          "startMs": 24406.6,
+          "endMs": 24545.7
+        }
+      ]
+    },
+    {
+      "text": "होती है",
+      "startMs": 24557.3,
+      "endMs": 25160.2,
+      "words": [
+        {
+          "word": "होती",
+          "startMs": 24557.3,
+          "endMs": 24905.1
+        },
+        {
+          "word": "है",
+          "startMs": 24916.7,
+          "endMs": 25160.2
+        }
+      ]
+    },
+    {
+      "text": "घने कोहरे से",
+      "startMs": 25486.5,
+      "endMs": 26390.9,
+      "words": [
+        {
+          "word": "घने",
+          "startMs": 25486.5,
+          "endMs": 25838.9
+        },
+        {
+          "word": "कोहरे",
+          "startMs": 25838.9,
+          "endMs": 26226.4
+        },
+        {
+          "word": "से",
+          "startMs": 26226.4,
+          "endMs": 26390.9
+        }
+      ]
+    },
+    {
+      "text": "निकलकर चालीस से",
+      "startMs": 26390.9,
+      "endMs": 27765.0,
+      "words": [
+        {
+          "word": "निकलकर",
+          "startMs": 26390.9,
+          "endMs": 26942.9
+        },
+        {
+          "word": "चालीस",
+          "startMs": 27095.6,
+          "endMs": 27588.9
+        },
+        {
+          "word": "से",
+          "startMs": 27588.9,
+          "endMs": 27765.0
+        }
+      ]
+    },
+    {
+      "text": "ज़्यादा प्रजातियों के",
+      "startMs": 27765.0,
+      "endMs": 28927.8,
+      "words": [
+        {
+          "word": "ज़्यादा",
+          "startMs": 27765.0,
+          "endMs": 28187.8
+        },
+        {
+          "word": "प्रजातियों",
+          "startMs": 28199.6,
+          "endMs": 28763.3
+        },
+        {
+          "word": "के",
+          "startMs": 28763.3,
+          "endMs": 28927.8
+        }
+      ]
+    },
+    {
+      "text": "पक्षी गाँव की",
+      "startMs": 28927.8,
+      "endMs": 29773.5,
+      "words": [
+        {
+          "word": "पक्षी",
+          "startMs": 28927.8,
+          "endMs": 29315.4
+        },
+        {
+          "word": "गाँव",
+          "startMs": 29315.4,
+          "endMs": 29644.2
+        },
+        {
+          "word": "की",
+          "startMs": 29644.2,
+          "endMs": 29773.5
+        }
+      ]
+    },
+    {
+      "text": "रोशनी की तरफ़",
+      "startMs": 29797.0,
+      "endMs": 30689.6,
+      "words": [
+        {
+          "word": "रोशनी",
+          "startMs": 29797.0,
+          "endMs": 30208.0
+        },
+        {
+          "word": "की",
+          "startMs": 30208.0,
+          "endMs": 30313.7
+        },
+        {
+          "word": "तरफ़",
+          "startMs": 30349.0,
+          "endMs": 30689.6
+        }
+      ]
+    },
+    {
+      "text": "खिंचे चले आते",
+      "startMs": 30724.7,
+      "endMs": 31746.6,
+      "words": [
+        {
+          "word": "खिंचे",
+          "startMs": 30724.7,
+          "endMs": 31100.6
+        },
+        {
+          "word": "चले",
+          "startMs": 31124.1,
+          "endMs": 31406.0
+        },
+        {
+          "word": "आते",
+          "startMs": 31417.7,
+          "endMs": 31746.6
+        }
+      ]
+    },
+    {
+      "text": "हैं जैसे उनकी",
+      "startMs": 31758.4,
+      "endMs": 32968.1,
+      "words": [
+        {
+          "word": "हैं",
+          "startMs": 31758.4,
+          "endMs": 32016.8
+        },
+        {
+          "word": "जैसे",
+          "startMs": 32192.9,
+          "endMs": 32592.2
+        },
+        {
+          "word": "उनकी",
+          "startMs": 32650.9,
+          "endMs": 32968.1
+        }
+      ]
+    },
+    {
+      "text": "दिशा खो गई",
+      "startMs": 32979.9,
+      "endMs": 33778.5,
+      "words": [
+        {
+          "word": "दिशा",
+          "startMs": 32979.9,
+          "endMs": 33332.2
+        },
+        {
+          "word": "खो",
+          "startMs": 33332.2,
+          "endMs": 33531.9
+        },
+        {
+          "word": "गई",
+          "startMs": 33531.9,
+          "endMs": 33778.5
+        }
+      ]
+    },
+    {
+      "text": "हो",
+      "startMs": 33778.5,
+      "endMs": 34060.4,
+      "words": [
+        {
+          "word": "हो",
+          "startMs": 33778.5,
+          "endMs": 34060.4
+        }
+      ]
+    },
+    {
+      "text": "वैज्ञानिक मानते हैं",
+      "startMs": 34379.4,
+      "endMs": 35563.2,
+      "words": [
+        {
+          "word": "वैज्ञानिक",
+          "startMs": 34379.4,
+          "endMs": 34955.1
+        },
+        {
+          "word": "मानते",
+          "startMs": 34955.1,
+          "endMs": 35356.8
+        },
+        {
+          "word": "हैं",
+          "startMs": 35356.8,
+          "endMs": 35563.2
+        }
+      ]
+    },
+    {
+      "text": "कि तेज़ पहाड़ी",
+      "startMs": 35563.2,
+      "endMs": 36432.0,
+      "words": [
+        {
+          "word": "कि",
+          "startMs": 35563.2,
+          "endMs": 35682.7
+        },
+        {
+          "word": "तेज़",
+          "startMs": 35726.1,
+          "endMs": 36019.3
+        },
+        {
+          "word": "पहाड़ी",
+          "startMs": 36019.3,
+          "endMs": 36432.0
+        }
+      ]
+    },
+    {
+      "text": "हवा घना कोहरा",
+      "startMs": 36432.0,
+      "endMs": 37691.8,
+      "words": [
+        {
+          "word": "हवा",
+          "startMs": 36432.0,
+          "endMs": 36757.8
+        },
+        {
+          "word": "घना",
+          "startMs": 36953.2,
+          "endMs": 37257.4
+        },
+        {
+          "word": "कोहरा",
+          "startMs": 37257.4,
+          "endMs": 37691.8
+        }
+      ]
+    },
+    {
+      "text": "और चुंबकीय बदलाव",
+      "startMs": 37811.2,
+      "endMs": 38951.5,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 37811.2,
+          "endMs": 37952.4
+        },
+        {
+          "word": "चुंबकीय",
+          "startMs": 37974.1,
+          "endMs": 38495.4
+        },
+        {
+          "word": "बदलाव",
+          "startMs": 38495.4,
+          "endMs": 38951.5
+        }
+      ]
+    },
+    {
+      "text": "पक्षियों को भटका",
+      "startMs": 38951.5,
+      "endMs": 39896.3,
+      "words": [
+        {
+          "word": "पक्षियों",
+          "startMs": 38951.5,
+          "endMs": 39385.9
+        },
+        {
+          "word": "को",
+          "startMs": 39385.9,
+          "endMs": 39548.9
+        },
+        {
+          "word": "भटका",
+          "startMs": 39548.9,
+          "endMs": 39896.3
+        }
+      ]
+    },
+    {
+      "text": "देते हैं",
+      "startMs": 39896.3,
+      "endMs": 40906.4,
+      "words": [
+        {
+          "word": "देते",
+          "startMs": 39896.3,
+          "endMs": 40211.3
+        },
+        {
+          "word": "हैं",
+          "startMs": 40222.2,
+          "endMs": 40906.4
+        }
+      ]
+    },
+    {
+      "text": "लेकिन एक सौ",
+      "startMs": 41227.0,
+      "endMs": 42133.6,
+      "words": [
+        {
+          "word": "लेकिन",
+          "startMs": 41227.0,
+          "endMs": 41625.1
+        },
+        {
+          "word": "एक",
+          "startMs": 41724.5,
+          "endMs": 41912.5
+        },
+        {
+          "word": "सौ",
+          "startMs": 41912.5,
+          "endMs": 42133.6
+        }
+      ]
+    },
+    {
+      "text": "बीस साल बाद",
+      "startMs": 42133.6,
+      "endMs": 43051.2,
+      "words": [
+        {
+          "word": "बीस",
+          "startMs": 42133.6,
+          "endMs": 42454.2
+        },
+        {
+          "word": "साल",
+          "startMs": 42454.2,
+          "endMs": 42741.7
+        },
+        {
+          "word": "बाद",
+          "startMs": 42741.7,
+          "endMs": 43051.2
+        }
+      ]
+    },
+    {
+      "text": "भी कोई नहीं",
+      "startMs": 43051.2,
+      "endMs": 43847.1,
+      "words": [
+        {
+          "word": "भी",
+          "startMs": 43051.2,
+          "endMs": 43272.3
+        },
+        {
+          "word": "कोई",
+          "startMs": 43294.4,
+          "endMs": 43592.9
+        },
+        {
+          "word": "नहीं",
+          "startMs": 43592.9,
+          "endMs": 43847.1
+        }
+      ]
+    },
+    {
+      "text": "जानता कि पक्षी",
+      "startMs": 43847.1,
+      "endMs": 44864.3,
+      "words": [
+        {
+          "word": "जानता",
+          "startMs": 43847.1,
+          "endMs": 44322.6
+        },
+        {
+          "word": "कि",
+          "startMs": 44333.7,
+          "endMs": 44466.4
+        },
+        {
+          "word": "पक्षी",
+          "startMs": 44488.4,
+          "endMs": 44864.3
+        }
+      ]
+    },
+    {
+      "text": "हर साल ठीक",
+      "startMs": 44864.3,
+      "endMs": 45759.8,
+      "words": [
+        {
+          "word": "हर",
+          "startMs": 44864.3,
+          "endMs": 45085.4
+        },
+        {
+          "word": "साल",
+          "startMs": 45096.4,
+          "endMs": 45428.1
+        },
+        {
+          "word": "ठीक",
+          "startMs": 45450.2,
+          "endMs": 45759.8
+        }
+      ]
+    },
+    {
+      "text": "उसी एक जगह",
+      "startMs": 45759.8,
+      "endMs": 46688.3,
+      "words": [
+        {
+          "word": "उसी",
+          "startMs": 45759.8,
+          "endMs": 46080.4
+        },
+        {
+          "word": "एक",
+          "startMs": 46135.6,
+          "endMs": 46345.7
+        },
+        {
+          "word": "जगह",
+          "startMs": 46356.7,
+          "endMs": 46688.3
+        }
+      ]
+    },
+    {
+      "text": "पर वापस क्यों",
+      "startMs": 46710.5,
+      "endMs": 47473.3,
+      "words": [
+        {
+          "word": "पर",
+          "startMs": 46710.5,
+          "endMs": 46887.3
+        },
+        {
+          "word": "वापस",
+          "startMs": 46887.4,
+          "endMs": 47296.4
+        },
+        {
+          "word": "क्यों",
+          "startMs": 47318.5,
+          "endMs": 47473.3
+        }
+      ]
+    },
+    {
+      "text": "आते हैं",
+      "startMs": 47473.3,
+      "endMs": 48545.7,
+      "words": [
+        {
+          "word": "आते",
+          "startMs": 47473.3,
+          "endMs": 47827.1
+        },
+        {
+          "word": "हैं",
+          "startMs": 47838.2,
+          "endMs": 48545.7
+        }
+      ]
+    },
+    {
+      "text": "और हर मानसून",
+      "startMs": 48872.0,
+      "endMs": 49847.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 48872.0,
+          "endMs": 49036.6
+        },
+        {
+          "word": "हर",
+          "startMs": 49071.8,
+          "endMs": 49318.5
+        },
+        {
+          "word": "मानसून",
+          "startMs": 49318.5,
+          "endMs": 49847.2
+        }
+      ]
+    },
+    {
+      "text": "के बाद जतिंगा",
+      "startMs": 49882.5,
+      "endMs": 50987.0,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 49882.5,
+          "endMs": 50035.2
+        },
+        {
+          "word": "बाद",
+          "startMs": 50035.2,
+          "endMs": 50364.2
+        },
+        {
+          "word": "जतिंगा",
+          "startMs": 50446.5,
+          "endMs": 50987.0
+        }
+      ]
+    },
+    {
+      "text": "के लोग फिर",
+      "startMs": 50987.0,
+      "endMs": 51727.2,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 50987.0,
+          "endMs": 51151.4
+        },
+        {
+          "word": "लोग",
+          "startMs": 51198.5,
+          "endMs": 51480.4
+        },
+        {
+          "word": "फिर",
+          "startMs": 51492.2,
+          "endMs": 51727.2
+        }
+      ]
+    },
+    {
+      "text": "वही सवाल पूछते",
+      "startMs": 51727.2,
+      "endMs": 52878.5,
+      "words": [
+        {
+          "word": "वही",
+          "startMs": 51727.2,
+          "endMs": 52009.1
+        },
+        {
+          "word": "सवाल",
+          "startMs": 52009.1,
+          "endMs": 52408.7
+        },
+        {
+          "word": "पूछते",
+          "startMs": 52408.7,
+          "endMs": 52878.5
+        }
+      ]
+    },
+    {
+      "text": "हैं कि",
+      "startMs": 52878.5,
+      "endMs": 53372.0,
+      "words": [
+        {
+          "word": "हैं",
+          "startMs": 52878.5,
+          "endMs": 53090.0
+        },
+        {
+          "word": "कि",
+          "startMs": 53090.0,
+          "endMs": 53372.0
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "hook",
+      "narration": "असम की इस शांत पहाड़ी घाटी में हर साल अमावस्या की रात सैकड़ों पक्षी अचानक आसमान से क्यों गिरने लगते हैं?",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "जतिंगा // असम, भारत",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 178,
+      "startMs": 0.0,
+      "endMs": 7421.4,
+      "words": [
+        {
+          "word": "असम",
+          "startMs": 150.5,
+          "endMs": 437.6
+        },
+        {
+          "word": "की",
+          "startMs": 448.5,
+          "endMs": 614.1
+        },
+        {
+          "word": "इस",
+          "startMs": 625.1,
+          "endMs": 834.9
+        },
+        {
+          "word": "शांत",
+          "startMs": 834.9,
+          "endMs": 1143.9
+        },
+        {
+          "word": "पहाड़ी",
+          "startMs": 1143.9,
+          "endMs": 1563.4
+        },
+        {
+          "word": "घाटी",
+          "startMs": 1574.4,
+          "endMs": 1916.7
+        },
+        {
+          "word": "में",
+          "startMs": 1960.8,
+          "endMs": 2126.4
+        },
+        {
+          "word": "हर",
+          "startMs": 2126.4,
+          "endMs": 2336.2
+        },
+        {
+          "word": "साल",
+          "startMs": 2358.2,
+          "endMs": 2678.3
+        },
+        {
+          "word": "अमावस्या",
+          "startMs": 2711.4,
+          "endMs": 3285.5
+        },
+        {
+          "word": "की",
+          "startMs": 3285.5,
+          "endMs": 3428.9
+        },
+        {
+          "word": "रात",
+          "startMs": 3462.0,
+          "endMs": 3749.1
+        },
+        {
+          "word": "सैकड़ों",
+          "startMs": 3749.1,
+          "endMs": 4146.4
+        },
+        {
+          "word": "पक्षी",
+          "startMs": 4146.4,
+          "endMs": 4499.7
+        },
+        {
+          "word": "अचानक",
+          "startMs": 4521.7,
+          "endMs": 4985.3
+        },
+        {
+          "word": "आसमान",
+          "startMs": 5018.5,
+          "endMs": 5504.1
+        },
+        {
+          "word": "से",
+          "startMs": 5515.2,
+          "endMs": 5669.7
+        },
+        {
+          "word": "क्यों",
+          "startMs": 5669.7,
+          "endMs": 5912.6
+        },
+        {
+          "word": "गिरने",
+          "startMs": 5912.6,
+          "endMs": 6232.7
+        },
+        {
+          "word": "लगते",
+          "startMs": 6232.7,
+          "endMs": 6574.9
+        },
+        {
+          "word": "हैं",
+          "startMs": 6574.9,
+          "endMs": 7281.4
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "anchor",
+      "narration": "यह अजीब घटना सिर्फ़ सितंबर से नवंबर के बीच, घने कोहरे वाली बिना चाँद की रातों में, शाम सात से दस बजे के बीच होती है।",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_left",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "सितंबर से नवंबर // शाम 7 से 10",
+      "chapterTitle": null,
+      "startFrame": 178,
+      "durationInFrames": 213,
+      "startMs": 7421.4,
+      "endMs": 16287.6,
+      "words": [
+        {
+          "word": "यह",
+          "startMs": 7598.0,
+          "endMs": 7821.8
+        },
+        {
+          "word": "अजीब",
+          "startMs": 7821.8,
+          "endMs": 8316.5
+        },
+        {
+          "word": "घटना",
+          "startMs": 8316.5,
+          "endMs": 8740.6
+        },
+        {
+          "word": "सिर्फ़",
+          "startMs": 8740.6,
+          "endMs": 9082.1
+        },
+        {
+          "word": "सितंबर",
+          "startMs": 9105.7,
+          "endMs": 9623.9
+        },
+        {
+          "word": "से",
+          "startMs": 9623.9,
+          "endMs": 9812.4
+        },
+        {
+          "word": "नवंबर",
+          "startMs": 9812.4,
+          "endMs": 10283.6
+        },
+        {
+          "word": "के",
+          "startMs": 10283.6,
+          "endMs": 10460.3
+        },
+        {
+          "word": "बीच",
+          "startMs": 10460.3,
+          "endMs": 10813.6
+        },
+        {
+          "word": "घने",
+          "startMs": 11061.0,
+          "endMs": 11379.0
+        },
+        {
+          "word": "कोहरे",
+          "startMs": 11379.0,
+          "endMs": 11767.7
+        },
+        {
+          "word": "वाली",
+          "startMs": 11779.5,
+          "endMs": 12097.5
+        },
+        {
+          "word": "बिना",
+          "startMs": 12121.0,
+          "endMs": 12403.7
+        },
+        {
+          "word": "चाँद",
+          "startMs": 12427.3,
+          "endMs": 12745.4
+        },
+        {
+          "word": "की",
+          "startMs": 12768.9,
+          "endMs": 12898.4
+        },
+        {
+          "word": "रातों",
+          "startMs": 12922.1,
+          "endMs": 13263.6
+        },
+        {
+          "word": "में",
+          "startMs": 13263.6,
+          "endMs": 13475.6
+        },
+        {
+          "word": "शाम",
+          "startMs": 13675.9,
+          "endMs": 14005.7
+        },
+        {
+          "word": "सात",
+          "startMs": 14005.7,
+          "endMs": 14323.7
+        },
+        {
+          "word": "से",
+          "startMs": 14323.7,
+          "endMs": 14500.4
+        },
+        {
+          "word": "दस",
+          "startMs": 14500.4,
+          "endMs": 14759.5
+        },
+        {
+          "word": "बजे",
+          "startMs": 14759.5,
+          "endMs": 15030.4
+        },
+        {
+          "word": "के",
+          "startMs": 15030.4,
+          "endMs": 15195.4
+        },
+        {
+          "word": "बीच",
+          "startMs": 15195.4,
+          "endMs": 15466.3
+        },
+        {
+          "word": "होती",
+          "startMs": 15478.0,
+          "endMs": 15843.2
+        },
+        {
+          "word": "है",
+          "startMs": 15843.2,
+          "endMs": 16137.7
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "turn",
+      "narration": "सबसे हैरान करने वाली बात यह है कि ये घटना पूरे पहाड़ पर नहीं, बल्कि सिर्फ़ डेढ़ किलोमीटर लंबी एक खास पट्टी में ही होती है।",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "केवल 1.5 किलोमीटर की पट्टी",
+      "chapterTitle": null,
+      "startFrame": 391,
+      "durationInFrames": 216,
+      "startMs": 16287.6,
+      "endMs": 25310.2,
+      "words": [
+        {
+          "word": "सबसे",
+          "startMs": 16465.0,
+          "endMs": 17033.0
+        },
+        {
+          "word": "हैरान",
+          "startMs": 17044.6,
+          "endMs": 17462.0
+        },
+        {
+          "word": "करने",
+          "startMs": 17473.6,
+          "endMs": 17763.4
+        },
+        {
+          "word": "वाली",
+          "startMs": 17775.0,
+          "endMs": 18041.7
+        },
+        {
+          "word": "बात",
+          "startMs": 18053.3,
+          "endMs": 18343.2
+        },
+        {
+          "word": "यह",
+          "startMs": 18354.8,
+          "endMs": 18540.2
+        },
+        {
+          "word": "है",
+          "startMs": 18551.9,
+          "endMs": 18830.1
+        },
+        {
+          "word": "कि",
+          "startMs": 18841.7,
+          "endMs": 19027.1
+        },
+        {
+          "word": "ये",
+          "startMs": 19038.8,
+          "endMs": 19166.3
+        },
+        {
+          "word": "घटना",
+          "startMs": 19177.9,
+          "endMs": 19595.3
+        },
+        {
+          "word": "पूरे",
+          "startMs": 19606.8,
+          "endMs": 19966.2
+        },
+        {
+          "word": "पहाड़",
+          "startMs": 19977.8,
+          "endMs": 20302.5
+        },
+        {
+          "word": "पर",
+          "startMs": 20314.1,
+          "endMs": 20453.1
+        },
+        {
+          "word": "नहीं",
+          "startMs": 20464.7,
+          "endMs": 21044.5
+        },
+        {
+          "word": "बल्कि",
+          "startMs": 21276.3,
+          "endMs": 21693.6
+        },
+        {
+          "word": "सिर्फ़",
+          "startMs": 21705.3,
+          "endMs": 22064.7
+        },
+        {
+          "word": "डेढ़",
+          "startMs": 22076.3,
+          "endMs": 22412.5
+        },
+        {
+          "word": "किलोमीटर",
+          "startMs": 22424.0,
+          "endMs": 22945.7
+        },
+        {
+          "word": "लंबी",
+          "startMs": 22957.4,
+          "endMs": 23374.7
+        },
+        {
+          "word": "एक",
+          "startMs": 23386.3,
+          "endMs": 23583.4
+        },
+        {
+          "word": "खास",
+          "startMs": 23595.0,
+          "endMs": 23966.0
+        },
+        {
+          "word": "पट्टी",
+          "startMs": 23977.6,
+          "endMs": 24290.6
+        },
+        {
+          "word": "में",
+          "startMs": 24302.2,
+          "endMs": 24395.0
+        },
+        {
+          "word": "ही",
+          "startMs": 24406.6,
+          "endMs": 24545.7
+        },
+        {
+          "word": "होती",
+          "startMs": 24557.3,
+          "endMs": 24905.1
+        },
+        {
+          "word": "है",
+          "startMs": 24916.7,
+          "endMs": 25160.2
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "sighting",
+      "narration": "घने कोहरे से निकलकर चालीस से ज़्यादा प्रजातियों के पक्षी गाँव की रोशनी की तरफ़ खिंचे चले आते हैं—जैसे उनकी दिशा खो गई हो।",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "40 से ज़्यादा प्रजातियाँ",
+      "chapterTitle": null,
+      "startFrame": 607,
+      "durationInFrames": 214,
+      "startMs": 25310.2,
+      "endMs": 34210.4,
+      "words": [
+        {
+          "word": "घने",
+          "startMs": 25486.5,
+          "endMs": 25838.9
+        },
+        {
+          "word": "कोहरे",
+          "startMs": 25838.9,
+          "endMs": 26226.4
+        },
+        {
+          "word": "से",
+          "startMs": 26226.4,
+          "endMs": 26390.9
+        },
+        {
+          "word": "निकलकर",
+          "startMs": 26390.9,
+          "endMs": 26942.9
+        },
+        {
+          "word": "चालीस",
+          "startMs": 27095.6,
+          "endMs": 27588.9
+        },
+        {
+          "word": "से",
+          "startMs": 27588.9,
+          "endMs": 27765.0
+        },
+        {
+          "word": "ज़्यादा",
+          "startMs": 27765.0,
+          "endMs": 28187.8
+        },
+        {
+          "word": "प्रजातियों",
+          "startMs": 28199.6,
+          "endMs": 28763.3
+        },
+        {
+          "word": "के",
+          "startMs": 28763.3,
+          "endMs": 28927.8
+        },
+        {
+          "word": "पक्षी",
+          "startMs": 28927.8,
+          "endMs": 29315.4
+        },
+        {
+          "word": "गाँव",
+          "startMs": 29315.4,
+          "endMs": 29644.2
+        },
+        {
+          "word": "की",
+          "startMs": 29644.2,
+          "endMs": 29773.5
+        },
+        {
+          "word": "रोशनी",
+          "startMs": 29797.0,
+          "endMs": 30208.0
+        },
+        {
+          "word": "की",
+          "startMs": 30208.0,
+          "endMs": 30313.7
+        },
+        {
+          "word": "तरफ़",
+          "startMs": 30349.0,
+          "endMs": 30689.6
+        },
+        {
+          "word": "खिंचे",
+          "startMs": 30724.7,
+          "endMs": 31100.6
+        },
+        {
+          "word": "चले",
+          "startMs": 31124.1,
+          "endMs": 31406.0
+        },
+        {
+          "word": "आते",
+          "startMs": 31417.7,
+          "endMs": 31746.6
+        },
+        {
+          "word": "हैं",
+          "startMs": 31758.4,
+          "endMs": 32016.8
+        },
+        {
+          "word": "जैसे",
+          "startMs": 32192.9,
+          "endMs": 32592.2
+        },
+        {
+          "word": "उनकी",
+          "startMs": 32650.9,
+          "endMs": 32968.1
+        },
+        {
+          "word": "दिशा",
+          "startMs": 32979.9,
+          "endMs": 33332.2
+        },
+        {
+          "word": "खो",
+          "startMs": 33332.2,
+          "endMs": 33531.9
+        },
+        {
+          "word": "गई",
+          "startMs": 33531.9,
+          "endMs": 33778.5
+        },
+        {
+          "word": "हो",
+          "startMs": 33778.5,
+          "endMs": 34060.4
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "science",
+      "narration": "वैज्ञानिक मानते हैं कि तेज़ पहाड़ी हवा, घना कोहरा और चुंबकीय बदलाव पक्षियों को भटका देते हैं।",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_right",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "chyron": "वैज्ञानिक आज भी हैरान",
+      "chapterTitle": null,
+      "startFrame": 821,
+      "durationInFrames": 164,
+      "startMs": 34210.4,
+      "endMs": 41056.4,
+      "words": [
+        {
+          "word": "वैज्ञानिक",
+          "startMs": 34379.4,
+          "endMs": 34955.1
+        },
+        {
+          "word": "मानते",
+          "startMs": 34955.1,
+          "endMs": 35356.8
+        },
+        {
+          "word": "हैं",
+          "startMs": 35356.8,
+          "endMs": 35563.2
+        },
+        {
+          "word": "कि",
+          "startMs": 35563.2,
+          "endMs": 35682.7
+        },
+        {
+          "word": "तेज़",
+          "startMs": 35726.1,
+          "endMs": 36019.3
+        },
+        {
+          "word": "पहाड़ी",
+          "startMs": 36019.3,
+          "endMs": 36432.0
+        },
+        {
+          "word": "हवा",
+          "startMs": 36432.0,
+          "endMs": 36757.8
+        },
+        {
+          "word": "घना",
+          "startMs": 36953.2,
+          "endMs": 37257.4
+        },
+        {
+          "word": "कोहरा",
+          "startMs": 37257.4,
+          "endMs": 37691.8
+        },
+        {
+          "word": "और",
+          "startMs": 37811.2,
+          "endMs": 37952.4
+        },
+        {
+          "word": "चुंबकीय",
+          "startMs": 37974.1,
+          "endMs": 38495.4
+        },
+        {
+          "word": "बदलाव",
+          "startMs": 38495.4,
+          "endMs": 38951.5
+        },
+        {
+          "word": "पक्षियों",
+          "startMs": 38951.5,
+          "endMs": 39385.9
+        },
+        {
+          "word": "को",
+          "startMs": 39385.9,
+          "endMs": 39548.9
+        },
+        {
+          "word": "भटका",
+          "startMs": 39548.9,
+          "endMs": 39896.3
+        },
+        {
+          "word": "देते",
+          "startMs": 39896.3,
+          "endMs": 40211.3
+        },
+        {
+          "word": "हैं",
+          "startMs": 40222.2,
+          "endMs": 40906.4
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "payoff",
+      "narration": "लेकिन एक सौ बीस साल बाद भी कोई नहीं जानता कि पक्षी हर साल ठीक उसी एक जगह पर वापस क्यों आते हैं।",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "120 साल पुराना रहस्य",
+      "chapterTitle": null,
+      "startFrame": 985,
+      "durationInFrames": 184,
+      "startMs": 41056.4,
+      "endMs": 48695.7,
+      "words": [
+        {
+          "word": "लेकिन",
+          "startMs": 41227.0,
+          "endMs": 41625.1
+        },
+        {
+          "word": "एक",
+          "startMs": 41724.5,
+          "endMs": 41912.5
+        },
+        {
+          "word": "सौ",
+          "startMs": 41912.5,
+          "endMs": 42133.6
+        },
+        {
+          "word": "बीस",
+          "startMs": 42133.6,
+          "endMs": 42454.2
+        },
+        {
+          "word": "साल",
+          "startMs": 42454.2,
+          "endMs": 42741.7
+        },
+        {
+          "word": "बाद",
+          "startMs": 42741.7,
+          "endMs": 43051.2
+        },
+        {
+          "word": "भी",
+          "startMs": 43051.2,
+          "endMs": 43272.3
+        },
+        {
+          "word": "कोई",
+          "startMs": 43294.4,
+          "endMs": 43592.9
+        },
+        {
+          "word": "नहीं",
+          "startMs": 43592.9,
+          "endMs": 43847.1
+        },
+        {
+          "word": "जानता",
+          "startMs": 43847.1,
+          "endMs": 44322.6
+        },
+        {
+          "word": "कि",
+          "startMs": 44333.7,
+          "endMs": 44466.4
+        },
+        {
+          "word": "पक्षी",
+          "startMs": 44488.4,
+          "endMs": 44864.3
+        },
+        {
+          "word": "हर",
+          "startMs": 44864.3,
+          "endMs": 45085.4
+        },
+        {
+          "word": "साल",
+          "startMs": 45096.4,
+          "endMs": 45428.1
+        },
+        {
+          "word": "ठीक",
+          "startMs": 45450.2,
+          "endMs": 45759.8
+        },
+        {
+          "word": "उसी",
+          "startMs": 45759.8,
+          "endMs": 46080.4
+        },
+        {
+          "word": "एक",
+          "startMs": 46135.6,
+          "endMs": 46345.7
+        },
+        {
+          "word": "जगह",
+          "startMs": 46356.7,
+          "endMs": 46688.3
+        },
+        {
+          "word": "पर",
+          "startMs": 46710.5,
+          "endMs": 46887.3
+        },
+        {
+          "word": "वापस",
+          "startMs": 46887.4,
+          "endMs": 47296.4
+        },
+        {
+          "word": "क्यों",
+          "startMs": 47318.5,
+          "endMs": 47473.3
+        },
+        {
+          "word": "आते",
+          "startMs": 47473.3,
+          "endMs": 47827.1
+        },
+        {
+          "word": "हैं",
+          "startMs": 47838.2,
+          "endMs": 48545.7
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "loop_payoff",
+      "narration": "और हर मानसून के बाद जतिंगा के लोग फिर वही सवाल पूछते हैं कि...",
+      "image": "episodes/07-hi-jatinga-valley/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "chyron": "स्थिति // अनसुलझा",
+      "chapterTitle": null,
+      "startFrame": 1169,
+      "durationInFrames": 121,
+      "startMs": 48695.7,
+      "endMs": 53512.0,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 48872.0,
+          "endMs": 49036.6
+        },
+        {
+          "word": "हर",
+          "startMs": 49071.8,
+          "endMs": 49318.5
+        },
+        {
+          "word": "मानसून",
+          "startMs": 49318.5,
+          "endMs": 49847.2
+        },
+        {
+          "word": "के",
+          "startMs": 49882.5,
+          "endMs": 50035.2
+        },
+        {
+          "word": "बाद",
+          "startMs": 50035.2,
+          "endMs": 50364.2
+        },
+        {
+          "word": "जतिंगा",
+          "startMs": 50446.5,
+          "endMs": 50987.0
+        },
+        {
+          "word": "के",
+          "startMs": 50987.0,
+          "endMs": 51151.4
+        },
+        {
+          "word": "लोग",
+          "startMs": 51198.5,
+          "endMs": 51480.4
+        },
+        {
+          "word": "फिर",
+          "startMs": 51492.2,
+          "endMs": 51727.2
+        },
+        {
+          "word": "वही",
+          "startMs": 51727.2,
+          "endMs": 52009.1
+        },
+        {
+          "word": "सवाल",
+          "startMs": 52009.1,
+          "endMs": 52408.7
+        },
+        {
+          "word": "पूछते",
+          "startMs": 52408.7,
+          "endMs": 52878.5
+        },
+        {
+          "word": "हैं",
+          "startMs": 52878.5,
+          "endMs": 53090.0
+        },
+        {
+          "word": "कि",
+          "startMs": 53090.0,
+          "endMs": 53372.0
+        }
+      ]
+    }
+  ]
+}

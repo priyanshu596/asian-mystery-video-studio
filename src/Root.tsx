@@ -16,11 +16,11 @@ const FALLBACK_TIMELINE: EpisodeTimeline = {
   closingQuestion: 'What really happened?',
   caseStatus: 'UNSOLVED',
   accentColor: '#c83e2b',
-  fps: 30,
+  fps: 24,
   width: 1080,
   height: 1920,
-  durationInFrames: 1800,
-  durationSeconds: 60,
+  durationInFrames: 1080,
+  durationSeconds: 45,
   audioTrack: 'episodes/01-beijing-bus-375/audio/final_mix.mp3',
   captions: [],
   scenes: [
@@ -28,13 +28,13 @@ const FALLBACK_TIMELINE: EpisodeTimeline = {
       id: 'scene_01',
       beat: 'cold_open',
       narration: '',
-      image: 'episodes/01-beijing-bus-375/scenes/scene_01.png',
+      image: 'episodes/01-beijing-bus-375/scenes/scene_01.jpg',
       cameraMotion: 'slow_push_in',
       atmosphere: 'fog',
       startFrame: 0,
-      durationInFrames: 1800,
+      durationInFrames: 1080,
       startMs: 0,
-      endMs: 60000,
+      endMs: 45000,
       words: [],
     },
   ],
@@ -58,29 +58,33 @@ async function loadTimelineMetadata(slug: string): Promise<{
   };
 }
 
+const EPISODE_COMPOSITIONS: Array<{ id: string; slug: string }> = [
+  { id: 'Bus375Beijing', slug: '01-beijing-bus-375' },
+  { id: 'RoopkundSkeletonLake', slug: '02-roopkund-skeleton-lake' },
+  { id: 'KuldharaCurseEN', slug: '03-en-kuldhara-curse' },
+  { id: 'LopNurPengJiamuEN', slug: '04-en-lop-nur-peng-jiamu' },
+  { id: 'InunakiTunnelEN', slug: '05-en-inunaki-tunnel' },
+  { id: 'BhangarhFortHI', slug: '06-hi-bhangarh-fort' },
+  { id: 'JatingaValleyHI', slug: '07-hi-jatinga-valley' },
+  { id: 'FengmenVillageHI', slug: '08-hi-fengmen-village' },
+];
+
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <Composition
-        id="Bus375Beijing"
-        component={MysteryEpisode}
-        durationInFrames={1800}
-        fps={30}
-        width={1080}
-        height={1920}
-        defaultProps={{ timeline: FALLBACK_TIMELINE }}
-        calculateMetadata={() => loadTimelineMetadata('01-beijing-bus-375')}
-      />
-      <Composition
-        id="RoopkundSkeletonLake"
-        component={MysteryEpisode}
-        durationInFrames={1800}
-        fps={30}
-        width={1080}
-        height={1920}
-        defaultProps={{ timeline: FALLBACK_TIMELINE }}
-        calculateMetadata={() => loadTimelineMetadata('02-roopkund-skeleton-lake')}
-      />
+      {EPISODE_COMPOSITIONS.map((ep) => (
+        <Composition
+          key={ep.id}
+          id={ep.id}
+          component={MysteryEpisode}
+          durationInFrames={1080}
+          fps={24}
+          width={1080}
+          height={1920}
+          defaultProps={{ timeline: FALLBACK_TIMELINE }}
+          calculateMetadata={() => loadTimelineMetadata(ep.slug)}
+        />
+      ))}
     </>
   );
 };
