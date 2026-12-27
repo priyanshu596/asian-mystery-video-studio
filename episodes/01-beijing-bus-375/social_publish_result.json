@@ -1,0 +1,70 @@
+{
+  "initial": {
+    "success": true,
+    "message": "Upload queued successfully in the durable worker.",
+    "request_id": "8103f054e7964dfd81b315b31790bed5",
+    "total_platforms": 1,
+    "job_id": "db38d169bf264d09897053968941df3d"
+  },
+  "final": {
+    "status": "completed",
+    "completed": 1,
+    "total": 1,
+    "results": [
+      {
+        "user_email": "priyanshu.bcrecgenai2@gmail.com",
+        "profile_username": "default",
+        "platform": "youtube",
+        "media_type": "video",
+        "upload_timestamp": {
+          "$date": "2026-12-27T15:57:20.494Z"
+        },
+        "success": true,
+        "platform_post_id": "w__yBLTVNRo",
+        "post_url": "https://www.youtube.com/watch?v=w__yBLTVNRo",
+        "error_message": null,
+        "error_signature": null,
+        "error_code": null,
+        "failure_stage": null,
+        "media_size_bytes": 22404452,
+        "post_title": "The Last Bus 375 in Beijing Never Arrived (1995) #Shorts",
+        "post_caption": "On November 14, 1995, the last Bus 375 left Yuanmingyuan station into freezing Beijing fog \u2014 and vanished off the map.\n\nOnly two passengers got off alive after an elderly woman noticed something impossible beneath the antique Qing-dynasty robes of three silent riders who boarded past the city gates.\n\nTwo days later, search crews found the bus abandoned inside a dry reservoir over 100 km off its route.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\nCASE FILE 01 // BEIJING, CHINA (1995)\nCoordinates: 39.9912\u00b0 N, 116.1885\u00b0 E\nStatus: UNEXPLAINED\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\nWhat do you think really happened on Route 375? Subscribe for more real unsolved mysteries & eerie folklore from China, India, and across Asia.\n\n#Shorts #AsianMystery #BeijingBus375 #ChinaMystery #UnsolvedMystery #HorrorStories #CreepyDocumentary #UrbanLegend",
+        "is_async": true,
+        "dashboard": false,
+        "source": "api",
+        "client": "python_generic",
+        "client_version": null,
+        "video_was_transcoded": false,
+        "changes": [],
+        "prevalidation_metadata": {
+          "width": 1080,
+          "height": 1920,
+          "fps": 24.0,
+          "duration": 94.958333,
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "video_codec": "h264",
+          "audio_codec": "aac"
+        },
+        "target_linkedin_page_id": null,
+        "thumbnail_set": false,
+        "thumbnail_pending": true,
+        "subtitles": [
+          {
+            "language": "en",
+            "success": true,
+            "caption_id": "AUieDaY0UZbqLhXsdv19jQF6tiY7qUb5a_V9gQAmOsr0"
+          }
+        ],
+        "request_id": "8103f054e7964dfd81b315b31790bed5",
+        "request_id_logs": "8103f054e7964dfd81b315b31790bed5",
+        "job_id": "db38d169bf264d09897053968941df3d",
+        "request_total_platforms": 1
+      }
+    ],
+    "external_id": null,
+    "last_update": {
+      "$date": "2026-12-27T15:57:20.494Z"
+    },
+    "request_id": "8103f054e7964dfd81b315b31790bed5"
+  }
+}

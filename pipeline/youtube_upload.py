@@ -97,15 +97,26 @@ def verify_channel(access_token: str) -> dict[str, Any]:
 
 
 def load_episode_publish_payload(ep_dir: Path, privacy_override: str | None = None) -> tuple[Path, dict[str, Any]]:
-    """Load video path and YouTube snippet/status payload from youtube.json + episode.json."""
+    """Load video path and YouTube snippet/status payload from social.json, youtube.json, or episode.json."""
     video_path = ep_dir / "output.mp4"
     if not video_path.exists():
         raise FileNotFoundError(f"Rendered video not found: {video_path}")
 
+    social_meta_path = ep_dir / "social.json"
     yt_meta_path = ep_dir / "youtube.json"
     ep_meta_path = ep_dir / "episode.json"
 
-    if yt_meta_path.exists():
+    if social_meta_path.exists():
+        sm = json.loads(social_meta_path.read_text(encoding="utf-8"))
+        meta = {
+            "title": sm["youtubeTitle"],
+            "description": sm["youtubeDescription"],
+            "tags": sm.get("tags", []),
+            "categoryId": str(sm.get("youtubeCategoryId", "24")),
+            "privacyStatus": sm.get("youtubePrivacy", "public"),
+            "defaultLanguage": "en",
+        }
+    elif yt_meta_path.exists():
         meta = json.loads(yt_meta_path.read_text(encoding="utf-8"))
     elif ep_meta_path.exists():
         ep = json.loads(ep_meta_path.read_text(encoding="utf-8"))
@@ -124,7 +135,7 @@ def load_episode_publish_payload(ep_dir: Path, privacy_override: str | None = No
             "defaultLanguage": "en",
         }
     else:
-        raise FileNotFoundError(f"Neither youtube.json nor episode.json found in {ep_dir}")
+        raise FileNotFoundError(f"Neither social.json, youtube.json nor episode.json found in {ep_dir}")
 
     privacy = privacy_override or meta.get("privacyStatus", "unlisted")
     if privacy not in {"public", "unlisted", "private"}:
@@ -144,6 +155,28 @@ def load_episode_publish_payload(ep_dir: Path, privacy_override: str | None = No
         },
     }
     return video_path, payload
+
+
+def post_first_comment(video_id: str, comment_text: str, access_token: str) -> str | None:
+    """Post an engagement-boosting top-level first comment via YouTube Data API v3 (50 quota units)."""
+    resp = requests.post(
+        "https://www.googleapis.com/youtube/v3/commentThreads",
+        params={"part": "snippet"},
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+        },
+        json={
+            "snippet": {
+                "videoId": video_id,
+                "topLevelComment": {"snippet": {"textOriginal": comment_text}},
+            }
+        },
+        timeout=30,
+    )
+    if resp.status_code in (200, 201):
+        return resp.json().get("id")
+    return None
 
 
 def upload_video_resumable(
