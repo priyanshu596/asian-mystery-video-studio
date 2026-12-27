@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+out/
+dist/
+build/
+*.log
+tmp/
+.remotion/
+.models/
+public/episodes/*/audio/*.wav
+
+

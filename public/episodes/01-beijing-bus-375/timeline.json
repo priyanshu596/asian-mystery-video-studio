@@ -1,0 +1,2444 @@
+{
+  "id": "ep01-beijing-bus-375",
+  "slug": "01-beijing-bus-375",
+  "title": "The Midnight Bus 375",
+  "subtitle": "Beijing's Most Haunting Urban Mystery",
+  "country": "China",
+  "region": "Beijing · Fragrant Hills Route",
+  "year": "1995",
+  "coordinates": "39.9912° N, 116.1885° E",
+  "category": "uncanny_folklore",
+  "closingQuestion": "Who really boarded Route 375 that night?",
+  "caseStatus": "UNEXPLAINED",
+  "accentColor": "#C83E2B",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2279,
+  "durationSeconds": 94.93,
+  "audioTrack": "episodes/01-beijing-bus-375/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "On the freezing night",
+      "startMs": 631.4,
+      "endMs": 1839.9,
+      "words": [
+        {
+          "word": "On",
+          "startMs": 631.4,
+          "endMs": 726.5
+        },
+        {
+          "word": "the",
+          "startMs": 726.5,
+          "endMs": 808.0
+        },
+        {
+          "word": "freezing",
+          "startMs": 821.6,
+          "endMs": 1405.5
+        },
+        {
+          "word": "night",
+          "startMs": 1405.5,
+          "endMs": 1839.9
+        }
+      ]
+    },
+    {
+      "text": "of November 14th, 1995 the last",
+      "startMs": 1962.1,
+      "endMs": 6185.1,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 1962.1,
+          "endMs": 2084.4
+        },
+        {
+          "word": "November 14th, 1995",
+          "startMs": 2097.9,
+          "endMs": 5248.2
+        },
+        {
+          "word": "the",
+          "startMs": 5655.5,
+          "endMs": 5764.2
+        },
+        {
+          "word": "last",
+          "startMs": 5764.2,
+          "endMs": 6185.1
+        }
+      ]
+    },
+    {
+      "text": "Bus 375 left Yuanmingyuan",
+      "startMs": 6198.7,
+      "endMs": 9050.1,
+      "words": [
+        {
+          "word": "Bus",
+          "startMs": 6198.7,
+          "endMs": 6511.0
+        },
+        {
+          "word": "375",
+          "startMs": 6606.1,
+          "endMs": 7800.9
+        },
+        {
+          "word": "left",
+          "startMs": 8140.4,
+          "endMs": 8412.0
+        },
+        {
+          "word": "Yuanmingyuan",
+          "startMs": 8425.5,
+          "endMs": 9050.1
+        }
+      ]
+    },
+    {
+      "text": "station into a wall",
+      "startMs": 9063.7,
+      "endMs": 10747.5,
+      "words": [
+        {
+          "word": "station",
+          "startMs": 9063.7,
+          "endMs": 9674.9
+        },
+        {
+          "word": "into",
+          "startMs": 9892.0,
+          "endMs": 10136.5
+        },
+        {
+          "word": "a",
+          "startMs": 10136.5,
+          "endMs": 10231.5
+        },
+        {
+          "word": "wall",
+          "startMs": 10231.5,
+          "endMs": 10747.5
+        }
+      ]
+    },
+    {
+      "text": "of Beijing fog It",
+      "startMs": 10801.9,
+      "endMs": 12431.3,
+      "words": [
+        {
+          "word": "of",
+          "startMs": 10801.9,
+          "endMs": 10910.5
+        },
+        {
+          "word": "Beijing",
+          "startMs": 10924.0,
+          "endMs": 11385.7
+        },
+        {
+          "word": "fog",
+          "startMs": 11399.3,
+          "endMs": 11901.7
+        },
+        {
+          "word": "It",
+          "startMs": 12349.8,
+          "endMs": 12431.3
+        }
+      ]
+    },
+    {
+      "text": "never reached its final",
+      "startMs": 12444.8,
+      "endMs": 13666.9,
+      "words": [
+        {
+          "word": "never",
+          "startMs": 12444.8,
+          "endMs": 12825.0
+        },
+        {
+          "word": "reached",
+          "startMs": 12838.6,
+          "endMs": 13232.4
+        },
+        {
+          "word": "its",
+          "startMs": 13232.4,
+          "endMs": 13341.0
+        },
+        {
+          "word": "final",
+          "startMs": 13341.0,
+          "endMs": 13666.9
+        }
+      ]
+    },
+    {
+      "text": "stop",
+      "startMs": 13666.9,
+      "endMs": 14196.5,
+      "words": [
+        {
+          "word": "stop",
+          "startMs": 13666.9,
+          "endMs": 14196.5
+        }
+      ]
+    },
+    {
+      "text": "Inside sat only a",
+      "startMs": 15104.5,
+      "endMs": 16522.0,
+      "words": [
+        {
+          "word": "Inside",
+          "startMs": 15104.5,
+          "endMs": 15658.0
+        },
+        {
+          "word": "sat",
+          "startMs": 15658.1,
+          "endMs": 15995.5
+        },
+        {
+          "word": "only",
+          "startMs": 16117.0,
+          "endMs": 16481.5
+        },
+        {
+          "word": "a",
+          "startMs": 16481.6,
+          "endMs": 16522.0
+        }
+      ]
+    },
+    {
+      "text": "driver a young ticket",
+      "startMs": 16522.0,
+      "endMs": 18479.5,
+      "words": [
+        {
+          "word": "driver",
+          "startMs": 16522.0,
+          "endMs": 17129.5
+        },
+        {
+          "word": "a",
+          "startMs": 17561.5,
+          "endMs": 17575.1
+        },
+        {
+          "word": "young",
+          "startMs": 17710.1,
+          "endMs": 18142.0
+        },
+        {
+          "word": "ticket",
+          "startMs": 18155.5,
+          "endMs": 18479.5
+        }
+      ]
+    },
+    {
+      "text": "conductor an elderly woman",
+      "startMs": 18493.1,
+      "endMs": 20572.1,
+      "words": [
+        {
+          "word": "conductor",
+          "startMs": 18493.1,
+          "endMs": 19100.7
+        },
+        {
+          "word": "an",
+          "startMs": 19559.6,
+          "endMs": 19708.1
+        },
+        {
+          "word": "elderly",
+          "startMs": 19721.6,
+          "endMs": 20153.6
+        },
+        {
+          "word": "woman",
+          "startMs": 20167.1,
+          "endMs": 20572.1
+        }
+      ]
+    },
+    {
+      "text": "and a college student",
+      "startMs": 20828.7,
+      "endMs": 21800.6,
+      "words": [
+        {
+          "word": "and",
+          "startMs": 20828.7,
+          "endMs": 20896.1
+        },
+        {
+          "word": "a",
+          "startMs": 20909.7,
+          "endMs": 20977.1
+        },
+        {
+          "word": "college",
+          "startMs": 20977.1,
+          "endMs": 21449.7
+        },
+        {
+          "word": "student",
+          "startMs": 21463.2,
+          "endMs": 21800.6
+        }
+      ]
+    },
+    {
+      "text": "heading home toward Fragrant",
+      "startMs": 21800.6,
+      "endMs": 23177.7,
+      "words": [
+        {
+          "word": "heading",
+          "startMs": 21800.6,
+          "endMs": 22057.2
+        },
+        {
+          "word": "home",
+          "startMs": 22070.7,
+          "endMs": 22435.2
+        },
+        {
+          "word": "toward",
+          "startMs": 22435.2,
+          "endMs": 22718.6
+        },
+        {
+          "word": "Fragrant",
+          "startMs": 22732.2,
+          "endMs": 23177.7
+        }
+      ]
+    },
+    {
+      "text": "Hills",
+      "startMs": 23177.7,
+      "endMs": 23731.3,
+      "words": [
+        {
+          "word": "Hills",
+          "startMs": 23177.7,
+          "endMs": 23731.3
+        }
+      ]
+    },
+    {
+      "text": "Two miles past the",
+      "startMs": 24619.7,
+      "endMs": 25583.0,
+      "words": [
+        {
+          "word": "Two",
+          "startMs": 24619.7,
+          "endMs": 24796.1
+        },
+        {
+          "word": "miles",
+          "startMs": 24796.1,
+          "endMs": 25135.3
+        },
+        {
+          "word": "past",
+          "startMs": 25135.3,
+          "endMs": 25501.6
+        },
+        {
+          "word": "the",
+          "startMs": 25515.2,
+          "endMs": 25583.0
+        }
+      ]
+    },
+    {
+      "text": "city gates the driver",
+      "startMs": 25583.1,
+      "endMs": 27211.1,
+      "words": [
+        {
+          "word": "city",
+          "startMs": 25583.1,
+          "endMs": 25868.0
+        },
+        {
+          "word": "gates",
+          "startMs": 25868.0,
+          "endMs": 26424.3
+        },
+        {
+          "word": "the",
+          "startMs": 26668.4,
+          "endMs": 26777.0
+        },
+        {
+          "word": "driver",
+          "startMs": 26777.0,
+          "endMs": 27211.1
+        }
+      ]
+    },
+    {
+      "text": "slowed for three dark",
+      "startMs": 27211.1,
+      "endMs": 28595.1,
+      "words": [
+        {
+          "word": "slowed",
+          "startMs": 27211.1,
+          "endMs": 27591.0
+        },
+        {
+          "word": "for",
+          "startMs": 27604.6,
+          "endMs": 27808.1
+        },
+        {
+          "word": "three",
+          "startMs": 27808.1,
+          "endMs": 28310.1
+        },
+        {
+          "word": "dark",
+          "startMs": 28310.1,
+          "endMs": 28595.1
+        }
+      ]
+    },
+    {
+      "text": "silhouettes waving from the",
+      "startMs": 28595.1,
+      "endMs": 30101.0,
+      "words": [
+        {
+          "word": "silhouettes",
+          "startMs": 28595.1,
+          "endMs": 29327.7
+        },
+        {
+          "word": "waving",
+          "startMs": 29449.8,
+          "endMs": 29897.5
+        },
+        {
+          "word": "from",
+          "startMs": 29911.1,
+          "endMs": 30033.2
+        },
+        {
+          "word": "the",
+          "startMs": 30033.2,
+          "endMs": 30101.0
+        }
+      ]
+    },
+    {
+      "text": "roadside Two men stepped",
+      "startMs": 30114.6,
+      "endMs": 32068.4,
+      "words": [
+        {
+          "word": "roadside",
+          "startMs": 30114.6,
+          "endMs": 30779.4
+        },
+        {
+          "word": "Two",
+          "startMs": 31227.1,
+          "endMs": 31390.0
+        },
+        {
+          "word": "men",
+          "startMs": 31390.0,
+          "endMs": 31647.7
+        },
+        {
+          "word": "stepped",
+          "startMs": 31661.3,
+          "endMs": 32068.4
+        }
+      ]
+    },
+    {
+      "text": "aboard carrying a third",
+      "startMs": 32081.9,
+      "endMs": 33777.9,
+      "words": [
+        {
+          "word": "aboard",
+          "startMs": 32081.9,
+          "endMs": 32529.7
+        },
+        {
+          "word": "carrying",
+          "startMs": 32936.7,
+          "endMs": 33316.5
+        },
+        {
+          "word": "a",
+          "startMs": 33316.5,
+          "endMs": 33357.3
+        },
+        {
+          "word": "third",
+          "startMs": 33357.3,
+          "endMs": 33777.9
+        }
+      ]
+    },
+    {
+      "text": "between them",
+      "startMs": 33791.4,
+      "endMs": 34456.2,
+      "words": [
+        {
+          "word": "between",
+          "startMs": 33791.4,
+          "endMs": 34225.5
+        },
+        {
+          "word": "them",
+          "startMs": 34239.1,
+          "endMs": 34456.2
+        }
+      ]
+    },
+    {
+      "text": "They wore heavy Qing-dynasty",
+      "startMs": 35404.4,
+      "endMs": 37636.4,
+      "words": [
+        {
+          "word": "They",
+          "startMs": 35404.4,
+          "endMs": 35553.3
+        },
+        {
+          "word": "wore",
+          "startMs": 35566.8,
+          "endMs": 35904.9
+        },
+        {
+          "word": "heavy",
+          "startMs": 35904.9,
+          "endMs": 36324.3
+        },
+        {
+          "word": "Qing-dynasty",
+          "startMs": 36337.8,
+          "endMs": 37636.4
+        }
+      ]
+    },
+    {
+      "text": "funeral robes None of",
+      "startMs": 37852.8,
+      "endMs": 39422.0,
+      "words": [
+        {
+          "word": "funeral",
+          "startMs": 37852.8,
+          "endMs": 38299.2
+        },
+        {
+          "word": "robes",
+          "startMs": 38312.8,
+          "endMs": 38867.4
+        },
+        {
+          "word": "None",
+          "startMs": 39273.2,
+          "endMs": 39381.3
+        },
+        {
+          "word": "of",
+          "startMs": 39381.3,
+          "endMs": 39422.0
+        }
+      ]
+    },
+    {
+      "text": "them spoke None of",
+      "startMs": 39435.5,
+      "endMs": 40639.4,
+      "words": [
+        {
+          "word": "them",
+          "startMs": 39435.5,
+          "endMs": 39530.3
+        },
+        {
+          "word": "spoke",
+          "startMs": 39543.7,
+          "endMs": 40071.3
+        },
+        {
+          "word": "None",
+          "startMs": 40490.6,
+          "endMs": 40598.9
+        },
+        {
+          "word": "of",
+          "startMs": 40598.9,
+          "endMs": 40639.4
+        }
+      ]
+    },
+    {
+      "text": "them paid And when",
+      "startMs": 40639.4,
+      "endMs": 41870.3,
+      "words": [
+        {
+          "word": "them",
+          "startMs": 40639.4,
+          "endMs": 40734.2
+        },
+        {
+          "word": "paid",
+          "startMs": 40747.6,
+          "endMs": 41126.4
+        },
+        {
+          "word": "And",
+          "startMs": 41559.3,
+          "endMs": 41654.0
+        },
+        {
+          "word": "when",
+          "startMs": 41654.0,
+          "endMs": 41870.3
+        }
+      ]
+    },
+    {
+      "text": "cold wind blew through",
+      "startMs": 41870.3,
+      "endMs": 43669.5,
+      "words": [
+        {
+          "word": "cold",
+          "startMs": 41870.3,
+          "endMs": 42303.2
+        },
+        {
+          "word": "wind",
+          "startMs": 42303.2,
+          "endMs": 42722.6
+        },
+        {
+          "word": "blew",
+          "startMs": 42830.8,
+          "endMs": 43371.9
+        },
+        {
+          "word": "through",
+          "startMs": 43466.6,
+          "endMs": 43669.5
+        }
+      ]
+    },
+    {
+      "text": "a cracked window the",
+      "startMs": 43669.5,
+      "endMs": 45292.8,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 43669.5,
+          "endMs": 43723.6
+        },
+        {
+          "word": "cracked",
+          "startMs": 43737.1,
+          "endMs": 44156.5
+        },
+        {
+          "word": "window",
+          "startMs": 44156.5,
+          "endMs": 44738.2
+        },
+        {
+          "word": "the",
+          "startMs": 45157.5,
+          "endMs": 45292.8
+        }
+      ]
+    },
+    {
+      "text": "old woman looked down",
+      "startMs": 45387.5,
+      "endMs": 46794.3,
+      "words": [
+        {
+          "word": "old",
+          "startMs": 45387.5,
+          "endMs": 45658.0
+        },
+        {
+          "word": "woman",
+          "startMs": 45671.5,
+          "endMs": 46050.3
+        },
+        {
+          "word": "looked",
+          "startMs": 46050.3,
+          "endMs": 46307.3
+        },
+        {
+          "word": "down",
+          "startMs": 46307.3,
+          "endMs": 46794.3
+        }
+      ]
+    },
+    {
+      "text": "and froze",
+      "startMs": 47091.8,
+      "endMs": 47971.2,
+      "words": [
+        {
+          "word": "and",
+          "startMs": 47091.8,
+          "endMs": 47186.6
+        },
+        {
+          "word": "froze",
+          "startMs": 47200.1,
+          "endMs": 47971.2
+        }
+      ]
+    },
+    {
+      "text": "Suddenly she grabbed the",
+      "startMs": 48959.7,
+      "endMs": 50586.5,
+      "words": [
+        {
+          "word": "Suddenly",
+          "startMs": 48959.7,
+          "endMs": 49569.7
+        },
+        {
+          "word": "she",
+          "startMs": 49935.7,
+          "endMs": 50125.5
+        },
+        {
+          "word": "grabbed",
+          "startMs": 50125.5,
+          "endMs": 50505.0
+        },
+        {
+          "word": "the",
+          "startMs": 50505.0,
+          "endMs": 50586.5
+        }
+      ]
+    },
+    {
+      "text": "student by his collar",
+      "startMs": 50599.9,
+      "endMs": 51942.0,
+      "words": [
+        {
+          "word": "student",
+          "startMs": 50599.9,
+          "endMs": 51155.8
+        },
+        {
+          "word": "by",
+          "startMs": 51169.3,
+          "endMs": 51332.0
+        },
+        {
+          "word": "his",
+          "startMs": 51332.0,
+          "endMs": 51454.0
+        },
+        {
+          "word": "collar",
+          "startMs": 51467.6,
+          "endMs": 51942.0
+        }
+      ]
+    },
+    {
+      "text": "accused him of stealing",
+      "startMs": 52375.8,
+      "endMs": 53406.1,
+      "words": [
+        {
+          "word": "accused",
+          "startMs": 52375.8,
+          "endMs": 52796.0
+        },
+        {
+          "word": "him",
+          "startMs": 52796.0,
+          "endMs": 52904.5
+        },
+        {
+          "word": "of",
+          "startMs": 52918.1,
+          "endMs": 52999.4
+        },
+        {
+          "word": "stealing",
+          "startMs": 52999.4,
+          "endMs": 53406.1
+        }
+      ]
+    },
+    {
+      "text": "her wallet and dragged",
+      "startMs": 53406.1,
+      "endMs": 54951.5,
+      "words": [
+        {
+          "word": "her",
+          "startMs": 53406.1,
+          "endMs": 53555.2
+        },
+        {
+          "word": "wallet",
+          "startMs": 53555.2,
+          "endMs": 53975.5
+        },
+        {
+          "word": "and",
+          "startMs": 54436.3,
+          "endMs": 54477.0
+        },
+        {
+          "word": "dragged",
+          "startMs": 54490.6,
+          "endMs": 54951.5
+        }
+      ]
+    },
+    {
+      "text": "him off the bus",
+      "startMs": 54951.5,
+      "endMs": 55954.7,
+      "words": [
+        {
+          "word": "him",
+          "startMs": 54951.5,
+          "endMs": 55046.3
+        },
+        {
+          "word": "off",
+          "startMs": 55046.3,
+          "endMs": 55236.2
+        },
+        {
+          "word": "the",
+          "startMs": 55249.7,
+          "endMs": 55344.7
+        },
+        {
+          "word": "bus",
+          "startMs": 55344.7,
+          "endMs": 55954.7
+        }
+      ]
+    },
+    {
+      "text": "As the doors hissed",
+      "startMs": 56361.4,
+      "endMs": 57188.3,
+      "words": [
+        {
+          "word": "As",
+          "startMs": 56361.4,
+          "endMs": 56469.8
+        },
+        {
+          "word": "the",
+          "startMs": 56483.4,
+          "endMs": 56578.3
+        },
+        {
+          "word": "doors",
+          "startMs": 56578.3,
+          "endMs": 56903.6
+        },
+        {
+          "word": "hissed",
+          "startMs": 56903.6,
+          "endMs": 57188.3
+        }
+      ]
+    },
+    {
+      "text": "shut she whispered I",
+      "startMs": 57188.3,
+      "endMs": 59547.0,
+      "words": [
+        {
+          "word": "shut",
+          "startMs": 57188.3,
+          "endMs": 57676.3
+        },
+        {
+          "word": "she",
+          "startMs": 58110.1,
+          "endMs": 58326.9
+        },
+        {
+          "word": "whispered",
+          "startMs": 58327.0,
+          "endMs": 58937.0
+        },
+        {
+          "word": "I",
+          "startMs": 59506.3,
+          "endMs": 59547.0
+        }
+      ]
+    },
+    {
+      "text": "just saved your life",
+      "startMs": 59547.0,
+      "endMs": 60807.8,
+      "words": [
+        {
+          "word": "just",
+          "startMs": 59547.0,
+          "endMs": 59750.4
+        },
+        {
+          "word": "saved",
+          "startMs": 59750.4,
+          "endMs": 60197.8
+        },
+        {
+          "word": "your",
+          "startMs": 60211.3,
+          "endMs": 60319.8
+        },
+        {
+          "word": "life",
+          "startMs": 60319.8,
+          "endMs": 60807.8
+        }
+      ]
+    },
+    {
+      "text": "Those three had no",
+      "startMs": 61241.6,
+      "endMs": 62190.5,
+      "words": [
+        {
+          "word": "Those",
+          "startMs": 61241.6,
+          "endMs": 61444.8
+        },
+        {
+          "word": "three",
+          "startMs": 61458.5,
+          "endMs": 61743.1
+        },
+        {
+          "word": "had",
+          "startMs": 61743.1,
+          "endMs": 61932.9
+        },
+        {
+          "word": "no",
+          "startMs": 61932.9,
+          "endMs": 62190.5
+        }
+      ]
+    },
+    {
+      "text": "feet",
+      "startMs": 62190.5,
+      "endMs": 62692.1,
+      "words": [
+        {
+          "word": "feet",
+          "startMs": 62190.5,
+          "endMs": 62692.1
+        }
+      ]
+    },
+    {
+      "text": "The next morning Bus",
+      "startMs": 63800.5,
+      "endMs": 65155.4,
+      "words": [
+        {
+          "word": "The",
+          "startMs": 63800.5,
+          "endMs": 63854.6
+        },
+        {
+          "word": "next",
+          "startMs": 63868.2,
+          "endMs": 64112.1
+        },
+        {
+          "word": "morning",
+          "startMs": 64112.1,
+          "endMs": 64532.2
+        },
+        {
+          "word": "Bus",
+          "startMs": 64803.1,
+          "endMs": 65155.4
+        }
+      ]
+    },
+    {
+      "text": "375 was reported missing",
+      "startMs": 65169.0,
+      "endMs": 67580.8,
+      "words": [
+        {
+          "word": "375",
+          "startMs": 65169.0,
+          "endMs": 66320.7
+        },
+        {
+          "word": "was",
+          "startMs": 66550.9,
+          "endMs": 66727.2
+        },
+        {
+          "word": "reported",
+          "startMs": 66727.2,
+          "endMs": 67160.6
+        },
+        {
+          "word": "missing",
+          "startMs": 67160.6,
+          "endMs": 67580.8
+        }
+      ]
+    },
+    {
+      "text": "Two days later search",
+      "startMs": 68014.3,
+      "endMs": 69531.8,
+      "words": [
+        {
+          "word": "Two",
+          "startMs": 68014.3,
+          "endMs": 68176.9
+        },
+        {
+          "word": "days",
+          "startMs": 68176.9,
+          "endMs": 68461.4
+        },
+        {
+          "word": "later",
+          "startMs": 68475.0,
+          "endMs": 68840.8
+        },
+        {
+          "word": "search",
+          "startMs": 69247.3,
+          "endMs": 69531.8
+        }
+      ]
+    },
+    {
+      "text": "crews found it abandoned",
+      "startMs": 69531.8,
+      "endMs": 70846.1,
+      "words": [
+        {
+          "word": "crews",
+          "startMs": 69531.8,
+          "endMs": 69897.6
+        },
+        {
+          "word": "found",
+          "startMs": 69911.2,
+          "endMs": 70155.1
+        },
+        {
+          "word": "it",
+          "startMs": 70155.1,
+          "endMs": 70209.3
+        },
+        {
+          "word": "abandoned",
+          "startMs": 70209.3,
+          "endMs": 70846.1
+        }
+      ]
+    },
+    {
+      "text": "inside a dry reservoir",
+      "startMs": 70940.9,
+      "endMs": 73108.9,
+      "words": [
+        {
+          "word": "inside",
+          "startMs": 70940.9,
+          "endMs": 71672.6
+        },
+        {
+          "word": "a",
+          "startMs": 71740.4,
+          "endMs": 71794.5
+        },
+        {
+          "word": "dry",
+          "startMs": 71808.1,
+          "endMs": 72241.7
+        },
+        {
+          "word": "reservoir",
+          "startMs": 72241.7,
+          "endMs": 73108.9
+        }
+      ]
+    },
+    {
+      "text": "over one hundred kilometers",
+      "startMs": 73325.6,
+      "endMs": 74978.6,
+      "words": [
+        {
+          "word": "over",
+          "startMs": 73325.6,
+          "endMs": 73650.8
+        },
+        {
+          "word": "one",
+          "startMs": 73650.8,
+          "endMs": 73962.4
+        },
+        {
+          "word": "hundred",
+          "startMs": 73976.0,
+          "endMs": 74382.4
+        },
+        {
+          "word": "kilometers",
+          "startMs": 74382.4,
+          "endMs": 74978.6
+        }
+      ]
+    },
+    {
+      "text": "off its route",
+      "startMs": 74978.6,
+      "endMs": 75750.9,
+      "words": [
+        {
+          "word": "off",
+          "startMs": 74978.6,
+          "endMs": 75195.4
+        },
+        {
+          "word": "its",
+          "startMs": 75195.4,
+          "endMs": 75330.9
+        },
+        {
+          "word": "route",
+          "startMs": 75330.9,
+          "endMs": 75750.9
+        }
+      ]
+    },
+    {
+      "text": "Inside lay three bodies",
+      "startMs": 76685.6,
+      "endMs": 79026.0,
+      "words": [
+        {
+          "word": "Inside",
+          "startMs": 76685.6,
+          "endMs": 77213.2
+        },
+        {
+          "word": "lay",
+          "startMs": 77213.2,
+          "endMs": 77632.6
+        },
+        {
+          "word": "three",
+          "startMs": 77727.3,
+          "endMs": 78254.9
+        },
+        {
+          "word": "bodies",
+          "startMs": 78268.4,
+          "endMs": 79026.0
+        }
+      ]
+    },
+    {
+      "text": "decomposed beyond belief and",
+      "startMs": 79255.9,
+      "endMs": 81555.8,
+      "words": [
+        {
+          "word": "decomposed",
+          "startMs": 79255.9,
+          "endMs": 80040.6
+        },
+        {
+          "word": "beyond",
+          "startMs": 80040.6,
+          "endMs": 80460.0
+        },
+        {
+          "word": "belief",
+          "startMs": 80460.0,
+          "endMs": 81082.3
+        },
+        {
+          "word": "and",
+          "startMs": 81501.7,
+          "endMs": 81555.8
+        }
+      ]
+    },
+    {
+      "text": "the fuel tank held",
+      "startMs": 81555.8,
+      "endMs": 82583.9,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 81555.8,
+          "endMs": 81623.4
+        },
+        {
+          "word": "fuel",
+          "startMs": 81623.4,
+          "endMs": 81921.0
+        },
+        {
+          "word": "tank",
+          "startMs": 81934.5,
+          "endMs": 82286.3
+        },
+        {
+          "word": "held",
+          "startMs": 82286.3,
+          "endMs": 82583.9
+        }
+      ]
+    },
+    {
+      "text": "no gasoline only blood",
+      "startMs": 82583.9,
+      "endMs": 84910.8,
+      "words": [
+        {
+          "word": "no",
+          "startMs": 82583.9,
+          "endMs": 82922.2
+        },
+        {
+          "word": "gasoline",
+          "startMs": 82935.7,
+          "endMs": 83733.8
+        },
+        {
+          "word": "only",
+          "startMs": 84193.8,
+          "endMs": 84437.4
+        },
+        {
+          "word": "blood",
+          "startMs": 84450.8,
+          "endMs": 84910.8
+        }
+      ]
+    },
+    {
+      "text": "Years later Beijing quietly",
+      "startMs": 85330.2,
+      "endMs": 87535.3,
+      "words": [
+        {
+          "word": "Years",
+          "startMs": 85330.2,
+          "endMs": 85668.3
+        },
+        {
+          "word": "later",
+          "startMs": 85681.9,
+          "endMs": 86114.8
+        },
+        {
+          "word": "Beijing",
+          "startMs": 86398.9,
+          "endMs": 86940.0
+        },
+        {
+          "word": "quietly",
+          "startMs": 86953.6,
+          "endMs": 87535.3
+        }
+      ]
+    },
+    {
+      "text": "retired the old Route",
+      "startMs": 87548.8,
+      "endMs": 89118.1,
+      "words": [
+        {
+          "word": "retired",
+          "startMs": 87548.8,
+          "endMs": 88157.6
+        },
+        {
+          "word": "the",
+          "startMs": 88157.6,
+          "endMs": 88279.3
+        },
+        {
+          "word": "old",
+          "startMs": 88374.0,
+          "endMs": 88698.7
+        },
+        {
+          "word": "Route",
+          "startMs": 88712.2,
+          "endMs": 89118.1
+        }
+      ]
+    },
+    {
+      "text": "375 number forever",
+      "startMs": 89280.5,
+      "endMs": 91756.1,
+      "words": [
+        {
+          "word": "375",
+          "startMs": 89280.5,
+          "endMs": 90728.0
+        },
+        {
+          "word": "number",
+          "startMs": 90728.0,
+          "endMs": 91052.7
+        },
+        {
+          "word": "forever",
+          "startMs": 91066.1,
+          "endMs": 91756.1
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "cold_open",
+      "narration": "On the freezing night of November 14th, 1995, the last Bus 375 left Yuanmingyuan station into a wall of Beijing fog. It never reached its final stop.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "chyron": "NOV 14, 1995 // 23:40 // YUANMINGYUAN",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 353,
+      "startMs": 0.0,
+      "endMs": 14716.5,
+      "words": [
+        {
+          "word": "On",
+          "startMs": 631.4,
+          "endMs": 726.5
+        },
+        {
+          "word": "the",
+          "startMs": 726.5,
+          "endMs": 808.0
+        },
+        {
+          "word": "freezing",
+          "startMs": 821.6,
+          "endMs": 1405.5
+        },
+        {
+          "word": "night",
+          "startMs": 1405.5,
+          "endMs": 1839.9
+        },
+        {
+          "word": "of",
+          "startMs": 1962.1,
+          "endMs": 2084.4
+        },
+        {
+          "word": "November 14th, 1995",
+          "startMs": 2097.9,
+          "endMs": 5248.2
+        },
+        {
+          "word": "the",
+          "startMs": 5655.5,
+          "endMs": 5764.2
+        },
+        {
+          "word": "last",
+          "startMs": 5764.2,
+          "endMs": 6185.1
+        },
+        {
+          "word": "Bus",
+          "startMs": 6198.7,
+          "endMs": 6511.0
+        },
+        {
+          "word": "375",
+          "startMs": 6606.1,
+          "endMs": 7800.9
+        },
+        {
+          "word": "left",
+          "startMs": 8140.4,
+          "endMs": 8412.0
+        },
+        {
+          "word": "Yuanmingyuan",
+          "startMs": 8425.5,
+          "endMs": 9050.1
+        },
+        {
+          "word": "station",
+          "startMs": 9063.7,
+          "endMs": 9674.9
+        },
+        {
+          "word": "into",
+          "startMs": 9892.0,
+          "endMs": 10136.5
+        },
+        {
+          "word": "a",
+          "startMs": 10136.5,
+          "endMs": 10231.5
+        },
+        {
+          "word": "wall",
+          "startMs": 10231.5,
+          "endMs": 10747.5
+        },
+        {
+          "word": "of",
+          "startMs": 10801.9,
+          "endMs": 10910.5
+        },
+        {
+          "word": "Beijing",
+          "startMs": 10924.0,
+          "endMs": 11385.7
+        },
+        {
+          "word": "fog",
+          "startMs": 11399.3,
+          "endMs": 11901.7
+        },
+        {
+          "word": "It",
+          "startMs": 12349.8,
+          "endMs": 12431.3
+        },
+        {
+          "word": "never",
+          "startMs": 12444.8,
+          "endMs": 12825.0
+        },
+        {
+          "word": "reached",
+          "startMs": 12838.6,
+          "endMs": 13232.4
+        },
+        {
+          "word": "its",
+          "startMs": 13232.4,
+          "endMs": 13341.0
+        },
+        {
+          "word": "final",
+          "startMs": 13341.0,
+          "endMs": 13666.9
+        },
+        {
+          "word": "stop",
+          "startMs": 13666.9,
+          "endMs": 14196.5
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "real_world_anchor",
+      "narration": "Inside sat only a driver, a young ticket conductor, an elderly woman, and a college student heading home toward Fragrant Hills.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "chyron": "ROUTE 375 // FRAGRANT HILLS",
+      "chapterTitle": null,
+      "startFrame": 353,
+      "durationInFrames": 228,
+      "startMs": 14716.5,
+      "endMs": 24211.2,
+      "words": [
+        {
+          "word": "Inside",
+          "startMs": 15104.5,
+          "endMs": 15658.0
+        },
+        {
+          "word": "sat",
+          "startMs": 15658.1,
+          "endMs": 15995.5
+        },
+        {
+          "word": "only",
+          "startMs": 16117.0,
+          "endMs": 16481.5
+        },
+        {
+          "word": "a",
+          "startMs": 16481.6,
+          "endMs": 16522.0
+        },
+        {
+          "word": "driver",
+          "startMs": 16522.0,
+          "endMs": 17129.5
+        },
+        {
+          "word": "a",
+          "startMs": 17561.5,
+          "endMs": 17575.1
+        },
+        {
+          "word": "young",
+          "startMs": 17710.1,
+          "endMs": 18142.0
+        },
+        {
+          "word": "ticket",
+          "startMs": 18155.5,
+          "endMs": 18479.5
+        },
+        {
+          "word": "conductor",
+          "startMs": 18493.1,
+          "endMs": 19100.7
+        },
+        {
+          "word": "an",
+          "startMs": 19559.6,
+          "endMs": 19708.1
+        },
+        {
+          "word": "elderly",
+          "startMs": 19721.6,
+          "endMs": 20153.6
+        },
+        {
+          "word": "woman",
+          "startMs": 20167.1,
+          "endMs": 20572.1
+        },
+        {
+          "word": "and",
+          "startMs": 20828.7,
+          "endMs": 20896.1
+        },
+        {
+          "word": "a",
+          "startMs": 20909.7,
+          "endMs": 20977.1
+        },
+        {
+          "word": "college",
+          "startMs": 20977.1,
+          "endMs": 21449.7
+        },
+        {
+          "word": "student",
+          "startMs": 21463.2,
+          "endMs": 21800.6
+        },
+        {
+          "word": "heading",
+          "startMs": 21800.6,
+          "endMs": 22057.2
+        },
+        {
+          "word": "home",
+          "startMs": 22070.7,
+          "endMs": 22435.2
+        },
+        {
+          "word": "toward",
+          "startMs": 22435.2,
+          "endMs": 22718.6
+        },
+        {
+          "word": "Fragrant",
+          "startMs": 22732.2,
+          "endMs": 23177.7
+        },
+        {
+          "word": "Hills",
+          "startMs": 23177.7,
+          "endMs": 23731.3
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "uncanny_turn",
+      "narration": "Two miles past the city gates, the driver slowed for three dark silhouettes waving from the roadside. Two men stepped aboard, carrying a third between them.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "chyron": "00:05 // TWO MILES PAST CITY GATES",
+      "chapterTitle": null,
+      "startFrame": 581,
+      "durationInFrames": 259,
+      "startMs": 24211.2,
+      "endMs": 34996.2,
+      "words": [
+        {
+          "word": "Two",
+          "startMs": 24619.7,
+          "endMs": 24796.1
+        },
+        {
+          "word": "miles",
+          "startMs": 24796.1,
+          "endMs": 25135.3
+        },
+        {
+          "word": "past",
+          "startMs": 25135.3,
+          "endMs": 25501.6
+        },
+        {
+          "word": "the",
+          "startMs": 25515.2,
+          "endMs": 25583.0
+        },
+        {
+          "word": "city",
+          "startMs": 25583.1,
+          "endMs": 25868.0
+        },
+        {
+          "word": "gates",
+          "startMs": 25868.0,
+          "endMs": 26424.3
+        },
+        {
+          "word": "the",
+          "startMs": 26668.4,
+          "endMs": 26777.0
+        },
+        {
+          "word": "driver",
+          "startMs": 26777.0,
+          "endMs": 27211.1
+        },
+        {
+          "word": "slowed",
+          "startMs": 27211.1,
+          "endMs": 27591.0
+        },
+        {
+          "word": "for",
+          "startMs": 27604.6,
+          "endMs": 27808.1
+        },
+        {
+          "word": "three",
+          "startMs": 27808.1,
+          "endMs": 28310.1
+        },
+        {
+          "word": "dark",
+          "startMs": 28310.1,
+          "endMs": 28595.1
+        },
+        {
+          "word": "silhouettes",
+          "startMs": 28595.1,
+          "endMs": 29327.7
+        },
+        {
+          "word": "waving",
+          "startMs": 29449.8,
+          "endMs": 29897.5
+        },
+        {
+          "word": "from",
+          "startMs": 29911.1,
+          "endMs": 30033.2
+        },
+        {
+          "word": "the",
+          "startMs": 30033.2,
+          "endMs": 30101.0
+        },
+        {
+          "word": "roadside",
+          "startMs": 30114.6,
+          "endMs": 30779.4
+        },
+        {
+          "word": "Two",
+          "startMs": 31227.1,
+          "endMs": 31390.0
+        },
+        {
+          "word": "men",
+          "startMs": 31390.0,
+          "endMs": 31647.7
+        },
+        {
+          "word": "stepped",
+          "startMs": 31661.3,
+          "endMs": 32068.4
+        },
+        {
+          "word": "aboard",
+          "startMs": 32081.9,
+          "endMs": 32529.7
+        },
+        {
+          "word": "carrying",
+          "startMs": 32936.7,
+          "endMs": 33316.5
+        },
+        {
+          "word": "a",
+          "startMs": 33316.5,
+          "endMs": 33357.3
+        },
+        {
+          "word": "third",
+          "startMs": 33357.3,
+          "endMs": 33777.9
+        },
+        {
+          "word": "between",
+          "startMs": 33791.4,
+          "endMs": 34225.5
+        },
+        {
+          "word": "them",
+          "startMs": 34239.1,
+          "endMs": 34456.2
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "chilling_detail",
+      "narration": "They wore heavy Qing-dynasty funeral robes. None of them spoke. None of them paid. And when cold wind blew through a cracked window, the old woman looked down, and froze.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "crimson_dread",
+      "chyron": "REAR BENCH // WITNESS ACCOUNT",
+      "chapterTitle": null,
+      "startFrame": 840,
+      "durationInFrames": 326,
+      "startMs": 34996.2,
+      "endMs": 48591.2,
+      "words": [
+        {
+          "word": "They",
+          "startMs": 35404.4,
+          "endMs": 35553.3
+        },
+        {
+          "word": "wore",
+          "startMs": 35566.8,
+          "endMs": 35904.9
+        },
+        {
+          "word": "heavy",
+          "startMs": 35904.9,
+          "endMs": 36324.3
+        },
+        {
+          "word": "Qing-dynasty",
+          "startMs": 36337.8,
+          "endMs": 37636.4
+        },
+        {
+          "word": "funeral",
+          "startMs": 37852.8,
+          "endMs": 38299.2
+        },
+        {
+          "word": "robes",
+          "startMs": 38312.8,
+          "endMs": 38867.4
+        },
+        {
+          "word": "None",
+          "startMs": 39273.2,
+          "endMs": 39381.3
+        },
+        {
+          "word": "of",
+          "startMs": 39381.3,
+          "endMs": 39422.0
+        },
+        {
+          "word": "them",
+          "startMs": 39435.5,
+          "endMs": 39530.3
+        },
+        {
+          "word": "spoke",
+          "startMs": 39543.7,
+          "endMs": 40071.3
+        },
+        {
+          "word": "None",
+          "startMs": 40490.6,
+          "endMs": 40598.9
+        },
+        {
+          "word": "of",
+          "startMs": 40598.9,
+          "endMs": 40639.4
+        },
+        {
+          "word": "them",
+          "startMs": 40639.4,
+          "endMs": 40734.2
+        },
+        {
+          "word": "paid",
+          "startMs": 40747.6,
+          "endMs": 41126.4
+        },
+        {
+          "word": "And",
+          "startMs": 41559.3,
+          "endMs": 41654.0
+        },
+        {
+          "word": "when",
+          "startMs": 41654.0,
+          "endMs": 41870.3
+        },
+        {
+          "word": "cold",
+          "startMs": 41870.3,
+          "endMs": 42303.2
+        },
+        {
+          "word": "wind",
+          "startMs": 42303.2,
+          "endMs": 42722.6
+        },
+        {
+          "word": "blew",
+          "startMs": 42830.8,
+          "endMs": 43371.9
+        },
+        {
+          "word": "through",
+          "startMs": 43466.6,
+          "endMs": 43669.5
+        },
+        {
+          "word": "a",
+          "startMs": 43669.5,
+          "endMs": 43723.6
+        },
+        {
+          "word": "cracked",
+          "startMs": 43737.1,
+          "endMs": 44156.5
+        },
+        {
+          "word": "window",
+          "startMs": 44156.5,
+          "endMs": 44738.2
+        },
+        {
+          "word": "the",
+          "startMs": 45157.5,
+          "endMs": 45292.8
+        },
+        {
+          "word": "old",
+          "startMs": 45387.5,
+          "endMs": 45658.0
+        },
+        {
+          "word": "woman",
+          "startMs": 45671.5,
+          "endMs": 46050.3
+        },
+        {
+          "word": "looked",
+          "startMs": 46050.3,
+          "endMs": 46307.3
+        },
+        {
+          "word": "down",
+          "startMs": 46307.3,
+          "endMs": 46794.3
+        },
+        {
+          "word": "and",
+          "startMs": 47091.8,
+          "endMs": 47186.6
+        },
+        {
+          "word": "froze",
+          "startMs": 47200.1,
+          "endMs": 47971.2
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "the_escape",
+      "narration": "Suddenly, she grabbed the student by his collar, accused him of stealing her wallet, and dragged him off the bus. As the doors hissed shut, she whispered: I just saved your life. Those three had no feet.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "chyron": "00:18 // TWO STOPS LATER",
+      "chapterTitle": null,
+      "startFrame": 1166,
+      "durationInFrames": 355,
+      "startMs": 48591.2,
+      "endMs": 63372.1,
+      "words": [
+        {
+          "word": "Suddenly",
+          "startMs": 48959.7,
+          "endMs": 49569.7
+        },
+        {
+          "word": "she",
+          "startMs": 49935.7,
+          "endMs": 50125.5
+        },
+        {
+          "word": "grabbed",
+          "startMs": 50125.5,
+          "endMs": 50505.0
+        },
+        {
+          "word": "the",
+          "startMs": 50505.0,
+          "endMs": 50586.5
+        },
+        {
+          "word": "student",
+          "startMs": 50599.9,
+          "endMs": 51155.8
+        },
+        {
+          "word": "by",
+          "startMs": 51169.3,
+          "endMs": 51332.0
+        },
+        {
+          "word": "his",
+          "startMs": 51332.0,
+          "endMs": 51454.0
+        },
+        {
+          "word": "collar",
+          "startMs": 51467.6,
+          "endMs": 51942.0
+        },
+        {
+          "word": "accused",
+          "startMs": 52375.8,
+          "endMs": 52796.0
+        },
+        {
+          "word": "him",
+          "startMs": 52796.0,
+          "endMs": 52904.5
+        },
+        {
+          "word": "of",
+          "startMs": 52918.1,
+          "endMs": 52999.4
+        },
+        {
+          "word": "stealing",
+          "startMs": 52999.4,
+          "endMs": 53406.1
+        },
+        {
+          "word": "her",
+          "startMs": 53406.1,
+          "endMs": 53555.2
+        },
+        {
+          "word": "wallet",
+          "startMs": 53555.2,
+          "endMs": 53975.5
+        },
+        {
+          "word": "and",
+          "startMs": 54436.3,
+          "endMs": 54477.0
+        },
+        {
+          "word": "dragged",
+          "startMs": 54490.6,
+          "endMs": 54951.5
+        },
+        {
+          "word": "him",
+          "startMs": 54951.5,
+          "endMs": 55046.3
+        },
+        {
+          "word": "off",
+          "startMs": 55046.3,
+          "endMs": 55236.2
+        },
+        {
+          "word": "the",
+          "startMs": 55249.7,
+          "endMs": 55344.7
+        },
+        {
+          "word": "bus",
+          "startMs": 55344.7,
+          "endMs": 55954.7
+        },
+        {
+          "word": "As",
+          "startMs": 56361.4,
+          "endMs": 56469.8
+        },
+        {
+          "word": "the",
+          "startMs": 56483.4,
+          "endMs": 56578.3
+        },
+        {
+          "word": "doors",
+          "startMs": 56578.3,
+          "endMs": 56903.6
+        },
+        {
+          "word": "hissed",
+          "startMs": 56903.6,
+          "endMs": 57188.3
+        },
+        {
+          "word": "shut",
+          "startMs": 57188.3,
+          "endMs": 57676.3
+        },
+        {
+          "word": "she",
+          "startMs": 58110.1,
+          "endMs": 58326.9
+        },
+        {
+          "word": "whispered",
+          "startMs": 58327.0,
+          "endMs": 58937.0
+        },
+        {
+          "word": "I",
+          "startMs": 59506.3,
+          "endMs": 59547.0
+        },
+        {
+          "word": "just",
+          "startMs": 59547.0,
+          "endMs": 59750.4
+        },
+        {
+          "word": "saved",
+          "startMs": 59750.4,
+          "endMs": 60197.8
+        },
+        {
+          "word": "your",
+          "startMs": 60211.3,
+          "endMs": 60319.8
+        },
+        {
+          "word": "life",
+          "startMs": 60319.8,
+          "endMs": 60807.8
+        },
+        {
+          "word": "Those",
+          "startMs": 61241.6,
+          "endMs": 61444.8
+        },
+        {
+          "word": "three",
+          "startMs": 61458.5,
+          "endMs": 61743.1
+        },
+        {
+          "word": "had",
+          "startMs": 61743.1,
+          "endMs": 61932.9
+        },
+        {
+          "word": "no",
+          "startMs": 61932.9,
+          "endMs": 62190.5
+        },
+        {
+          "word": "feet",
+          "startMs": 62190.5,
+          "endMs": 62692.1
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "escalation_aftermath",
+      "narration": "The next morning, Bus 375 was reported missing. Two days later, search crews found it abandoned inside a dry reservoir over one hundred kilometers off its route.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "glacial_blue",
+      "chyron": "NOV 16, 1995 // MIYUN RESERVOIR",
+      "chapterTitle": null,
+      "startFrame": 1521,
+      "durationInFrames": 310,
+      "startMs": 63372.1,
+      "endMs": 76290.9,
+      "words": [
+        {
+          "word": "The",
+          "startMs": 63800.5,
+          "endMs": 63854.6
+        },
+        {
+          "word": "next",
+          "startMs": 63868.2,
+          "endMs": 64112.1
+        },
+        {
+          "word": "morning",
+          "startMs": 64112.1,
+          "endMs": 64532.2
+        },
+        {
+          "word": "Bus",
+          "startMs": 64803.1,
+          "endMs": 65155.4
+        },
+        {
+          "word": "375",
+          "startMs": 65169.0,
+          "endMs": 66320.7
+        },
+        {
+          "word": "was",
+          "startMs": 66550.9,
+          "endMs": 66727.2
+        },
+        {
+          "word": "reported",
+          "startMs": 66727.2,
+          "endMs": 67160.6
+        },
+        {
+          "word": "missing",
+          "startMs": 67160.6,
+          "endMs": 67580.8
+        },
+        {
+          "word": "Two",
+          "startMs": 68014.3,
+          "endMs": 68176.9
+        },
+        {
+          "word": "days",
+          "startMs": 68176.9,
+          "endMs": 68461.4
+        },
+        {
+          "word": "later",
+          "startMs": 68475.0,
+          "endMs": 68840.8
+        },
+        {
+          "word": "search",
+          "startMs": 69247.3,
+          "endMs": 69531.8
+        },
+        {
+          "word": "crews",
+          "startMs": 69531.8,
+          "endMs": 69897.6
+        },
+        {
+          "word": "found",
+          "startMs": 69911.2,
+          "endMs": 70155.1
+        },
+        {
+          "word": "it",
+          "startMs": 70155.1,
+          "endMs": 70209.3
+        },
+        {
+          "word": "abandoned",
+          "startMs": 70209.3,
+          "endMs": 70846.1
+        },
+        {
+          "word": "inside",
+          "startMs": 70940.9,
+          "endMs": 71672.6
+        },
+        {
+          "word": "a",
+          "startMs": 71740.4,
+          "endMs": 71794.5
+        },
+        {
+          "word": "dry",
+          "startMs": 71808.1,
+          "endMs": 72241.7
+        },
+        {
+          "word": "reservoir",
+          "startMs": 72241.7,
+          "endMs": 73108.9
+        },
+        {
+          "word": "over",
+          "startMs": 73325.6,
+          "endMs": 73650.8
+        },
+        {
+          "word": "one",
+          "startMs": 73650.8,
+          "endMs": 73962.4
+        },
+        {
+          "word": "hundred",
+          "startMs": 73976.0,
+          "endMs": 74382.4
+        },
+        {
+          "word": "kilometers",
+          "startMs": 74382.4,
+          "endMs": 74978.6
+        },
+        {
+          "word": "off",
+          "startMs": 74978.6,
+          "endMs": 75195.4
+        },
+        {
+          "word": "its",
+          "startMs": 75195.4,
+          "endMs": 75330.9
+        },
+        {
+          "word": "route",
+          "startMs": 75330.9,
+          "endMs": 75750.9
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "lingering_question",
+      "narration": "Inside lay three bodies, decomposed beyond belief, and the fuel tank held no gasoline, only blood. Years later, Beijing quietly retired the old Route 375 number forever.",
+      "image": "episodes/01-beijing-bus-375/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "colorGrade": "crimson_dread",
+      "chyron": "INVESTIGATION ARCHIVE // FILE CLOSED",
+      "chapterTitle": null,
+      "startFrame": 1831,
+      "durationInFrames": 448,
+      "startMs": 76290.9,
+      "endMs": 92706.1,
+      "words": [
+        {
+          "word": "Inside",
+          "startMs": 76685.6,
+          "endMs": 77213.2
+        },
+        {
+          "word": "lay",
+          "startMs": 77213.2,
+          "endMs": 77632.6
+        },
+        {
+          "word": "three",
+          "startMs": 77727.3,
+          "endMs": 78254.9
+        },
+        {
+          "word": "bodies",
+          "startMs": 78268.4,
+          "endMs": 79026.0
+        },
+        {
+          "word": "decomposed",
+          "startMs": 79255.9,
+          "endMs": 80040.6
+        },
+        {
+          "word": "beyond",
+          "startMs": 80040.6,
+          "endMs": 80460.0
+        },
+        {
+          "word": "belief",
+          "startMs": 80460.0,
+          "endMs": 81082.3
+        },
+        {
+          "word": "and",
+          "startMs": 81501.7,
+          "endMs": 81555.8
+        },
+        {
+          "word": "the",
+          "startMs": 81555.8,
+          "endMs": 81623.4
+        },
+        {
+          "word": "fuel",
+          "startMs": 81623.4,
+          "endMs": 81921.0
+        },
+        {
+          "word": "tank",
+          "startMs": 81934.5,
+          "endMs": 82286.3
+        },
+        {
+          "word": "held",
+          "startMs": 82286.3,
+          "endMs": 82583.9
+        },
+        {
+          "word": "no",
+          "startMs": 82583.9,
+          "endMs": 82922.2
+        },
+        {
+          "word": "gasoline",
+          "startMs": 82935.7,
+          "endMs": 83733.8
+        },
+        {
+          "word": "only",
+          "startMs": 84193.8,
+          "endMs": 84437.4
+        },
+        {
+          "word": "blood",
+          "startMs": 84450.8,
+          "endMs": 84910.8
+        },
+        {
+          "word": "Years",
+          "startMs": 85330.2,
+          "endMs": 85668.3
+        },
+        {
+          "word": "later",
+          "startMs": 85681.9,
+          "endMs": 86114.8
+        },
+        {
+          "word": "Beijing",
+          "startMs": 86398.9,
+          "endMs": 86940.0
+        },
+        {
+          "word": "quietly",
+          "startMs": 86953.6,
+          "endMs": 87535.3
+        },
+        {
+          "word": "retired",
+          "startMs": 87548.8,
+          "endMs": 88157.6
+        },
+        {
+          "word": "the",
+          "startMs": 88157.6,
+          "endMs": 88279.3
+        },
+        {
+          "word": "old",
+          "startMs": 88374.0,
+          "endMs": 88698.7
+        },
+        {
+          "word": "Route",
+          "startMs": 88712.2,
+          "endMs": 89118.1
+        },
+        {
+          "word": "375",
+          "startMs": 89280.5,
+          "endMs": 90728.0
+        },
+        {
+          "word": "number",
+          "startMs": 90728.0,
+          "endMs": 91052.7
+        },
+        {
+          "word": "forever",
+          "startMs": 91066.1,
+          "endMs": 91756.1
+        }
+      ]
+    }
+  ]
+}

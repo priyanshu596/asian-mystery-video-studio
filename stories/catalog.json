@@ -1,0 +1,126 @@
+{
+  "catalogVersion": "1.0.0",
+  "description": "Curated dossier of real unsolved mysteries, historical horror, and uncanny folklore from China, India, and across Asia.",
+  "stories": [
+    {
+      "slug": "01-beijing-bus-375",
+      "title": "The Midnight Bus 375",
+      "country": "China",
+      "region": "Beijing (Fragrant Hills Route)",
+      "year": "1995",
+      "coordinates": "39.9912° N, 116.1885° E",
+      "category": "uncanny_folklore",
+      "theme": "urban_noir_china",
+      "hook": "On a freezing November night in 1995, the last bus out of Beijing picked up three passengers whose feet never touched the floor.",
+      "status": "PRODUCED"
+    },
+    {
+      "slug": "02-roopkund-skeleton-lake",
+      "title": "Roopkund: The Skeleton Lake",
+      "country": "India",
+      "region": "Uttarakhand, Garhwal Himalayas",
+      "year": "1942",
+      "coordinates": "30.2625° N, 79.7317° E",
+      "category": "unsolved",
+      "theme": "himalayan_glacial",
+      "hook": "At 16,500 feet in the Indian Himalayas, a melting glacier exposed hundreds of human skeletons — with DNA from a continent away.",
+      "status": "PRODUCED"
+    },
+    {
+      "slug": "03-lop-nur-peng-jiamu",
+      "title": "The Vanishing of Peng Jiamu",
+      "country": "China",
+      "region": "Lop Nur Desert, Xinjiang",
+      "year": "1980",
+      "coordinates": "40.5000° N, 90.5000° E",
+      "category": "unsolved",
+      "theme": "desert_ruins_india",
+      "hook": "In 1980, China's leading biochemist left a handwritten note in the deadest desert on Earth: 'I have gone east to find water.' Four decades later, he has never been found.",
+      "status": "READY"
+    },
+    {
+      "slug": "04-kuldhara-abandoned-village",
+      "title": "The Night Kuldhara Vanished",
+      "country": "India",
+      "region": "Jaisalmer, Rajasthan",
+      "year": "1825",
+      "coordinates": "26.8638° N, 70.7785° E",
+      "category": "historical_horror",
+      "theme": "desert_ruins_india",
+      "hook": "Over a single night in 1825, every resident of 84 Rajasthani villages vanished without a trace — leaving behind a curse that no one has survived overnight.",
+      "status": "READY"
+    },
+    {
+      "slug": "05-jatinga-valley-of-birds",
+      "title": "The Fog of Jatinga",
+      "country": "India",
+      "region": "Dima Hasao, Assam",
+      "year": "1905–Present",
+      "coordinates": "25.1258° N, 93.0258° E",
+      "category": "unsolved",
+      "theme": "monsoon_forest",
+      "hook": "On moonless foggy nights between September and November, hundreds of migratory birds plunge from the sky over a single ridge in Assam.",
+      "status": "READY"
+    },
+    {
+      "slug": "06-bhangarh-fort-sunset-ban",
+      "title": "No Entry After Sunset: Bhangarh",
+      "country": "India",
+      "region": "Alwar, Rajasthan",
+      "year": "1631",
+      "coordinates": "27.0962° N, 76.2862° E",
+      "category": "uncanny_folklore",
+      "theme": "desert_ruins_india",
+      "hook": "Bhangarh is one of the only heritage ruins in India where the Archaeological Survey legally forbids anyone from remaining inside after sunset.",
+      "status": "READY"
+    },
+    {
+      "slug": "07-fengmen-ghost-village",
+      "title": "Fengmen: The Gate of Spirits",
+      "country": "China",
+      "region": "Qinyang, Henan Province",
+      "year": "1981",
+      "coordinates": "35.1520° N, 112.9050° E",
+      "category": "uncanny_folklore",
+      "theme": "monsoon_forest",
+      "hook": "Deep inside Henan's Taihang Mountains sits an abandoned village where compasses spin wildly and every house faces north against ancient feng shui law.",
+      "status": "READY"
+    },
+    {
+      "slug": "08-inunaki-tunnel-fukuoka",
+      "title": "Beyond the Old Inunaki Tunnel",
+      "country": "Japan",
+      "region": "Miyawaka, Fukuoka Prefecture",
+      "year": "1988",
+      "coordinates": "33.6889° N, 130.5625° E",
+      "category": "uncanny_folklore",
+      "theme": "urban_noir_china",
+      "hook": "Sealed with concrete blocks deep in the mountains of Kyushu, the old Inunaki Tunnel inspired rumors of a village erased from Japanese maps.",
+      "status": "READY"
+    },
+    {
+      "slug": "09-kongka-la-high-pass",
+      "title": "Lights Above Kongka La",
+      "country": "India / China",
+      "region": "Ladakh — Aksai Chin Border",
+      "year": "2006",
+      "coordinates": "34.3333° N, 79.0333° E",
+      "category": "unsolved",
+      "theme": "himalayan_glacial",
+      "hook": "High in the uninhabited borderlands between India and China, pilgrims and border patrols have repeatedly reported silent triangular lights rising straight out of the mountain rock.",
+      "status": "READY"
+    },
+    {
+      "slug": "10-biringan-invisible-city",
+      "title": "Biringan: The Invisible City",
+      "country": "Philippines",
+      "region": "Samar Island",
+      "year": "1983–Present",
+      "coordinates": "11.7753° N, 124.8861° E",
+      "category": "uncanny_folklore",
+      "theme": "monsoon_forest",
+      "hook": "Satellite surveys show only dense jungle on Samar Island — yet freight companies have received paid orders delivered to a glowing metropolis that disappears at dawn.",
+      "status": "READY"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "ep01-beijing-bus-375",
+  "slug": "01-beijing-bus-375",
+  "title": "The Midnight Bus 375",
+  "subtitle": "Beijing's Most Haunting Urban Mystery",
+  "country": "China",
+  "region": "Beijing · Fragrant Hills Route",
+  "year": "1995",
+  "coordinates": "39.9912° N, 116.1885° E",
+  "category": "uncanny_folklore",
+  "caseStatus": "UNEXPLAINED",
+  "closingQuestion": "Who really boarded Route 375 that night?",
+  "accentColor": "#C83E2B",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 2200,
+  "continuityAnchor": "1995 outer Beijing late-autumn midnight documentary film still, Kodak Vision3 500T 35mm film grain, muted sodium-amber streetlights and cold slate-teal wet asphalt night palette, realistic atmospheric fog, natural practical lighting only, A24 investigative cinema photojournalism, raw unpolished realism, no text, no watermarks.",
+  "voice": {
+    "provider": "edge",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "-8%",
+    "pitch": "-4Hz",
+    "elevenlabsVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "openaiVoice": "onyx"
+  },
+  "audio": {
+    "theme": "urban_noir_china"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "cold_open",
+      "chyron": "NOV 14, 1995 // 23:40 // YUANMINGYUAN",
+      "narration": "On the freezing night of November 14th, 1995, the last Bus 375 left Yuanmingyuan station into a wall of Beijing fog. It never reached its final stop.",
+      "imagePrompt": "Wide 35mm anamorphic night shot of an empty 1990s suburban Beijing bus stop shelter beside a wet asphalt road, a weathered boxy cream-and-red vintage 1990s Chinese municipal city bus pulling up through thick rolling fog with warm halogen headlights cutting through fine drizzle, flickering amber sodium-vapor streetlight overhead, bare dark autumn trees.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 550,
+      "tailSilenceMs": 520
+    },
+    {
+      "id": "scene_02",
+      "beat": "real_world_anchor",
+      "chyron": "ROUTE 375 // FRAGRANT HILLS",
+      "narration": "Inside sat only a driver, a young ticket conductor, an elderly woman, and a college student heading home toward Fragrant Hills.",
+      "imagePrompt": "Intimate 50mm documentary interior shot down the narrow aisle of a dimly lit vintage 1990s Beijing public bus at night, scuffed metal handrails, worn dark vinyl bench seats, condensation fogging the dark side windows, faint pale-green fluorescent ceiling strips illuminating an elderly Chinese woman in a dark padded winter jacket and a young student in a wool coat sitting quietly apart.",
+      "cameraMotion": "drift_right",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "leadSilenceMs": 280,
+      "tailSilenceMs": 480
+    },
+    {
+      "id": "scene_03",
+      "beat": "uncanny_turn",
+      "chyron": "00:05 // TWO MILES PAST CITY GATES",
+      "narration": "Two miles past the city gates, the driver slowed for three dark silhouettes waving from the roadside. Two men stepped aboard, carrying a third between them.",
+      "imagePrompt": "Tense 35mm over-the-shoulder shot from inside a dim 1990s bus looking out the open folding doorway into dense midnight fog on a deserted tree-lined Chinese road, three eerie unnaturally still human silhouettes emerging from amber headlight mist, two figures in dark archaic long heavy robes supporting a pale slumped third figure whose head hangs low in shadow, realistic unpolished documentary horror.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "sfxCue": "riser_cut",
+      "leadSilenceMs": 300,
+      "tailSilenceMs": 540
+    },
+    {
+      "id": "scene_04",
+      "beat": "chilling_detail",
+      "chyron": "REAR BENCH // WITNESS ACCOUNT",
+      "narration": "They wore heavy Qing-dynasty funeral robes. None of them spoke. None of them paid. And when cold wind blew through a cracked window, the old woman looked down, and froze.",
+      "imagePrompt": "Haunting 85mm close-up documentary shot looking low down a dimly lit vintage 1990s bus aisle toward the rear bench at night, heavy dark embroidered antique traditional Chinese silk robe hems hovering strangely in an icy draft above the scuffed dark rubber floor in deep shadow, faint pale-green dim overhead light, intense quiet dread.",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "crimson_dread",
+      "sfxCue": "heartbeat_pulse",
+      "leadSilenceMs": 300,
+      "tailSilenceMs": 620
+    },
+    {
+      "id": "scene_05",
+      "beat": "the_escape",
+      "chyron": "00:18 // TWO STOPS LATER",
+      "narration": "Suddenly, she grabbed the student by his collar, accused him of stealing her wallet, and dragged him off the bus. As the doors hissed shut, she whispered: I just saved your life. Those three had no feet.",
+      "imagePrompt": "Dramatic 35mm documentary night medium-wide shot on a desolate wet suburban Beijing roadside in thick mist and fine drizzle, a shaken young Chinese man and an elderly woman in winter coats standing beside a dark empty road watching the glowing red taillights of an old vintage 1990s city bus vanish silently into dense midnight fog beneath a lone sodium streetlight.",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "rain",
+      "colorGrade": "noir",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 260,
+      "tailSilenceMs": 680
+    },
+    {
+      "id": "scene_06",
+      "beat": "escalation_aftermath",
+      "chyron": "NOV 16, 1995 // MIYUN RESERVOIR",
+      "narration": "The next morning, Bus 375 was reported missing. Two days later, search crews found it abandoned inside a dry reservoir over one hundred kilometers off its route.",
+      "imagePrompt": "Bleak cold-dawn 35mm photojournalistic wide shot of an abandoned weathered vintage 1990s cream-and-red Chinese public bus sitting eerily alone on cracked muddy ground at the bottom of a vast foggy dry reservoir basin surrounded by misty barren northern Chinese hills under pale overcast slate-grey winter light, stark documentary realism.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "glacial_blue",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 320,
+      "tailSilenceMs": 540
+    },
+    {
+      "id": "scene_07",
+      "beat": "lingering_question",
+      "chyron": "INVESTIGATION ARCHIVE // FILE CLOSED",
+      "narration": "Inside lay three bodies, decomposed beyond belief, and the fuel tank held no gasoline, only blood. Years later, Beijing quietly retired the old Route 375 number forever.",
+      "imagePrompt": "Chilling 50mm archival documentary close-up inside an abandoned dusty vintage 1990s bus interior at cold grey dawn, pale fog drifting outside a cracked grimy rear window, a single worn vintage paper bus ticket resting on an empty dark vinyl seat, eerie silence and abandonment, desaturated 35mm cinema still.",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "dust",
+      "colorGrade": "crimson_dread",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 300,
+      "tailSilenceMs": 950
+    }
+  ]
+}

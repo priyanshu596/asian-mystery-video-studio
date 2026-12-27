@@ -1,0 +1,30 @@
+{
+  "name": "asian-mystery-video-studio",
+  "version": "1.0.0",
+  "description": "Agentic AI video generation studio for realistic Asian mystery, horror, unsolved, and uncanny folklore stories (China, India & across Asia).",
+  "private": true,
+  "scripts": {
+    "studio": "npx remotion studio src/index.ts",
+    "render": "npx remotion render src/index.ts MysteryEpisode out/video.mp4",
+    "render:ep1": "npx remotion render src/index.ts Bus375Beijing episodes/01-beijing-bus-375/output.mp4 --codec=h264 --crf=23 --pixel-format=yuv420p",
+    "render:ep2": "npx remotion render src/index.ts RoopkundSkeletonLake episodes/02-roopkund-skeleton-lake/output.mp4 --codec=h264 --crf=23 --pixel-format=yuv420p",
+    "build": "npx remotion bundle src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/noise": "4.0.547",
+    "@remotion/paths": "4.0.547",
+    "@remotion/shapes": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.7.0"
+  }
+}

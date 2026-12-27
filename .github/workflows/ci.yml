@@ -1,0 +1,36 @@
+name: Studio CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Node dependencies & Typecheck Remotion
+        run: |
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          npm run typecheck
+
+      - name: Validate Python pipeline & episode manifests
+        run: |
+          python3 -m py_compile pipeline/voice_engine.py pipeline/soundscape_engine.py pipeline/visual_providers.py pipeline/build_episode.py pipeline/qc_video.py scripts/new_episode.py
+          python3 -c "
+          import json, pathlib
+          catalog = json.loads(pathlib.Path('stories/catalog.json').read_text())
+          assert len(catalog['stories']) >= 10
+          for ep in sorted(pathlib.Path('episodes').glob('*/episode.json')):
+              data = json.loads(ep.read_text())
+              assert data['title'] and data['scenes'], f'Invalid episode: {ep}'
+              print('Validated:', ep, f'({len(data[\"scenes\"])} scenes)')
+          "

@@ -1,0 +1,122 @@
+{
+  "id": "ep02-roopkund-skeleton-lake",
+  "slug": "02-roopkund-skeleton-lake",
+  "title": "Roopkund: The Skeleton Lake",
+  "subtitle": "The 1,000-Year Mystery at 16,500 Feet",
+  "country": "India",
+  "region": "Uttarakhand · Garhwal Himalayas",
+  "year": "1942",
+  "coordinates": "30.2625° N, 79.7317° E",
+  "category": "unsolved",
+  "caseStatus": "UNSOLVED",
+  "closingQuestion": "Why did travelers from across oceans walk up to this exact ridge—centuries apart?",
+  "accentColor": "#5D92B1",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 2200,
+  "continuityAnchor": "High-altitude Indian Himalayan archival documentary cinema still, 35mm Kodak 250D film grain, desaturated slate-blue glacial ice and cold overcast silver daylight, raw weathered alpine rock textures, BBC and A24 documentary photojournalism realism, natural overcast light only, no text, no watermarks.",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "kokoroSpeed": 0.91,
+    "voice": "en-GB-RyanNeural",
+    "rate": "-7%",
+    "pitch": "-3Hz",
+    "elevenlabsVoiceId": "pNInz6obpgDQGcFmaJgB",
+    "openaiVoice": "onyx"
+  },
+  "audio": {
+    "theme": "himalayan_glacial"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "cold_open",
+      "chyron": "AUTUMN 1942 // 16,500 FT // UTTARAKHAND",
+      "narration": "At sixteen thousand five hundred feet in the Indian Himalayas lies a shallow glacial lake frozen for eleven months a year. When the ice thawed in 1942, a forest ranger stared down into a nightmare.",
+      "imagePrompt": "Sweeping 35mm anamorphic wide documentary shot of a remote high-altitude glacial tarn nestled in a stark rocky Himalayan basin in Uttarakhand, slate-grey jagged snow-dusted scree ridges disappearing into low drifting mist, half-melted thin ice sheets floating across dark glacial turquoise-grey water, pale cold overcast light.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 550,
+      "tailSilenceMs": 500
+    },
+    {
+      "id": "scene_02",
+      "beat": "real_world_anchor",
+      "chyron": "H. K. MADHWAL // NANDA DEVI RESERVE",
+      "narration": "Beneath the crystal meltwater lay hundreds of human skeletons, some with hair and leather sandals still preserved by the freezing altitude.",
+      "imagePrompt": "Solitary 1940s Indian forest ranger in a weathered khaki wool field coat and mountaineering boots standing silently at the stony mist-shrouded edge of a thawing high-altitude Himalayan glacial lake, gazing down at the icy rocky shoreline under a bleak overcast silver sky, respectful archival expedition photojournalism.",
+      "cameraMotion": "drift_left",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "sfxCue": "ice_crack",
+      "leadSilenceMs": 280,
+      "tailSilenceMs": 480
+    },
+    {
+      "id": "scene_03",
+      "beat": "wartime_fear",
+      "chyron": "1942 // EXPEDITION REPORT",
+      "narration": "British authorities first feared a lost platoon of invading soldiers had frozen crossing the mountain passes. When investigators finally climbed up to inspect the remains, the truth grew far stranger.",
+      "imagePrompt": "Moody 50mm archival documentary shot of a narrow fog-drenched Himalayan alpine ridge trail lined with wet grey slate boulders and patches of frost, steep mist-filled chasm dropping off beside the path, dramatic low clouds swallowing distant snowy Garhwal peaks, cold desaturated 35mm film aesthetic.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "glacial_blue",
+      "leadSilenceMs": 280,
+      "tailSilenceMs": 520
+    },
+    {
+      "id": "scene_04",
+      "beat": "uncanny_turn",
+      "chyron": "FORENSIC DATING // 800–1800 CE",
+      "narration": "There were no weapons. No trade goods. And radiocarbon dating revealed the bones were not from World War Two. Many were over a thousand years old.",
+      "imagePrompt": "Reverent 85mm close-up anthropological field photograph on cold wet dark Himalayan slate stones beside melting frost, weathered ancient centuries-old human bones partially embedded in glacial gravel and clear shallow ice water, shallow depth of field, stark respectful museum documentary realism, muted natural light.",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "glacial_blue",
+      "sfxCue": "riser_cut",
+      "leadSilenceMs": 300,
+      "tailSilenceMs": 560
+    },
+    {
+      "id": "scene_05",
+      "beat": "the_storm",
+      "chyron": "SKULL TRAUMA // OVERHEAD IMPACT",
+      "narration": "Dozens of skulls carried the exact same round, crushing fracture directly from above, as if struck down in the open by massive hailstones on a bare ridge with nowhere to hide.",
+      "imagePrompt": "Dramatic 35mm documentary wide shot of a violent dark Himalayan storm wall rolling rapidly over an exposed barren high-altitude rocky pass at 16500 feet, ominous slate-black storm clouds unleashing freezing wind-driven sleet and hail across empty jagged rock with zero trees or shelter anywhere, awe-inspiring dread and isolation.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 280,
+      "tailSilenceMs": 540
+    },
+    {
+      "id": "scene_06",
+      "beat": "dna_revelation",
+      "chyron": "2019 // ANCIENT DNA BREAKTHROUGH",
+      "narration": "Then in 2019, geneticists sequenced DNA from thirty-eight skeletons and shattered every theory. They did not even die in one event, and fourteen were not South Asian at all. Their ancestry traced back to Greece and Crete, a thousand years later.",
+      "imagePrompt": "Atmospheric 50mm documentary shot inside a quiet dimly lit archival anthropology study room, warm vintage desk lamp illuminating weathered 1940s Himalayan topographic maps, brass field compass, magnifying glass, and archival glass specimen slides on a dark worn timber table, deep shadows, prestige investigative documentary aesthetic.",
+      "cameraMotion": "drift_right",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 280,
+      "tailSilenceMs": 600
+    },
+    {
+      "id": "scene_07",
+      "beat": "lingering_question",
+      "chyron": "ROOPKUND // 30.26° N, 79.73° E",
+      "narration": "Unrelated travelers, separated by oceans and centuries, all walked up to the exact same remote Himalayan dead end, and never came back down.",
+      "imagePrompt": "Haunting wide 35mm blue-hour twilight shot looking down over Roopkund glacial lake in the Garhwal Himalayas as thick silver evening mist swallows the dark water and snow-dusted rim, vast empty towering snow peaks fading into dusky slate sky, profound quiet solitude and ancient mystery.",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 300,
+      "tailSilenceMs": 950
+    }
+  ]
+}

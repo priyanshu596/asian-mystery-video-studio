@@ -1,0 +1,2612 @@
+{
+  "id": "ep02-roopkund-skeleton-lake",
+  "slug": "02-roopkund-skeleton-lake",
+  "title": "Roopkund: The Skeleton Lake",
+  "subtitle": "The 1,000-Year Mystery at 16,500 Feet",
+  "country": "India",
+  "region": "Uttarakhand · Garhwal Himalayas",
+  "year": "1942",
+  "coordinates": "30.2625° N, 79.7317° E",
+  "category": "unsolved",
+  "closingQuestion": "Why did travelers from across oceans walk up to this exact ridge—centuries apart?",
+  "caseStatus": "UNSOLVED",
+  "accentColor": "#5D92B1",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2369,
+  "durationSeconds": 98.7,
+  "audioTrack": "episodes/02-roopkund-skeleton-lake/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "At sixteen thousand five",
+      "startMs": 550.0,
+      "endMs": 2528.0,
+      "words": [
+        {
+          "word": "At",
+          "startMs": 550.0,
+          "endMs": 738.4
+        },
+        {
+          "word": "sixteen",
+          "startMs": 738.4,
+          "endMs": 1397.7
+        },
+        {
+          "word": "thousand",
+          "startMs": 1397.7,
+          "endMs": 2151.2
+        },
+        {
+          "word": "five",
+          "startMs": 2151.2,
+          "endMs": 2528.0
+        }
+      ]
+    },
+    {
+      "text": "hundred feet in the",
+      "startMs": 2528.0,
+      "endMs": 4035.1,
+      "words": [
+        {
+          "word": "hundred",
+          "startMs": 2528.0,
+          "endMs": 3187.3
+        },
+        {
+          "word": "feet",
+          "startMs": 3187.3,
+          "endMs": 3564.1
+        },
+        {
+          "word": "in",
+          "startMs": 3564.1,
+          "endMs": 3752.5
+        },
+        {
+          "word": "the",
+          "startMs": 3752.5,
+          "endMs": 4035.1
+        }
+      ]
+    },
+    {
+      "text": "Indian Himalayas lies a",
+      "startMs": 4035.1,
+      "endMs": 5918.9,
+      "words": [
+        {
+          "word": "Indian",
+          "startMs": 4035.1,
+          "endMs": 4600.2
+        },
+        {
+          "word": "Himalayas",
+          "startMs": 4600.2,
+          "endMs": 5447.9
+        },
+        {
+          "word": "lies",
+          "startMs": 5447.9,
+          "endMs": 5824.7
+        },
+        {
+          "word": "a",
+          "startMs": 5824.7,
+          "endMs": 5918.9
+        }
+      ]
+    },
+    {
+      "text": "shallow glacial lake frozen",
+      "startMs": 5918.9,
+      "endMs": 8179.4,
+      "words": [
+        {
+          "word": "shallow",
+          "startMs": 5918.9,
+          "endMs": 6578.2
+        },
+        {
+          "word": "glacial",
+          "startMs": 6578.2,
+          "endMs": 7237.5
+        },
+        {
+          "word": "lake",
+          "startMs": 7237.5,
+          "endMs": 7614.3
+        },
+        {
+          "word": "frozen",
+          "startMs": 7614.3,
+          "endMs": 8179.4
+        }
+      ]
+    },
+    {
+      "text": "for eleven months a",
+      "startMs": 8179.4,
+      "endMs": 9686.5,
+      "words": [
+        {
+          "word": "for",
+          "startMs": 8179.4,
+          "endMs": 8462.0
+        },
+        {
+          "word": "eleven",
+          "startMs": 8462.0,
+          "endMs": 9027.2
+        },
+        {
+          "word": "months",
+          "startMs": 9027.2,
+          "endMs": 9592.3
+        },
+        {
+          "word": "a",
+          "startMs": 9592.3,
+          "endMs": 9686.5
+        }
+      ]
+    },
+    {
+      "text": "year. When the ice",
+      "startMs": 9686.5,
+      "endMs": 11240.6,
+      "words": [
+        {
+          "word": "year.",
+          "startMs": 9686.5,
+          "endMs": 10298.7
+        },
+        {
+          "word": "When",
+          "startMs": 10298.7,
+          "endMs": 10675.5
+        },
+        {
+          "word": "the",
+          "startMs": 10675.5,
+          "endMs": 10958.1
+        },
+        {
+          "word": "ice",
+          "startMs": 10958.1,
+          "endMs": 11240.6
+        }
+      ]
+    },
+    {
+      "text": "thawed in 1942,",
+      "startMs": 11240.6,
+      "endMs": 12484.0,
+      "words": [
+        {
+          "word": "thawed",
+          "startMs": 11240.6,
+          "endMs": 11805.8
+        },
+        {
+          "word": "in",
+          "startMs": 11805.8,
+          "endMs": 11994.2
+        },
+        {
+          "word": "1942,",
+          "startMs": 11994.2,
+          "endMs": 12484.0
+        }
+      ]
+    },
+    {
+      "text": "a forest ranger stared",
+      "startMs": 12484.0,
+      "endMs": 14273.6,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 12484.0,
+          "endMs": 12578.1
+        },
+        {
+          "word": "forest",
+          "startMs": 12578.1,
+          "endMs": 13143.3
+        },
+        {
+          "word": "ranger",
+          "startMs": 13143.3,
+          "endMs": 13708.4
+        },
+        {
+          "word": "stared",
+          "startMs": 13708.4,
+          "endMs": 14273.6
+        }
+      ]
+    },
+    {
+      "text": "down into a nightmare.",
+      "startMs": 14273.6,
+      "endMs": 16204.5,
+      "words": [
+        {
+          "word": "down",
+          "startMs": 14273.6,
+          "endMs": 14650.3
+        },
+        {
+          "word": "into",
+          "startMs": 14650.3,
+          "endMs": 15027.1
+        },
+        {
+          "word": "a",
+          "startMs": 15027.1,
+          "endMs": 15121.3
+        },
+        {
+          "word": "nightmare.",
+          "startMs": 15121.3,
+          "endMs": 16204.5
+        }
+      ]
+    },
+    {
+      "text": "Beneath the crystal meltwater",
+      "startMs": 16984.5,
+      "endMs": 19112.3,
+      "words": [
+        {
+          "word": "Beneath",
+          "startMs": 16984.5,
+          "endMs": 17557.4
+        },
+        {
+          "word": "the",
+          "startMs": 17557.4,
+          "endMs": 17802.9
+        },
+        {
+          "word": "crystal",
+          "startMs": 17802.9,
+          "endMs": 18375.7
+        },
+        {
+          "word": "meltwater",
+          "startMs": 18375.7,
+          "endMs": 19112.3
+        }
+      ]
+    },
+    {
+      "text": "lay hundreds of human",
+      "startMs": 19112.3,
+      "endMs": 20585.4,
+      "words": [
+        {
+          "word": "lay",
+          "startMs": 19112.3,
+          "endMs": 19357.8
+        },
+        {
+          "word": "hundreds",
+          "startMs": 19357.8,
+          "endMs": 20012.5
+        },
+        {
+          "word": "of",
+          "startMs": 20012.5,
+          "endMs": 20176.2
+        },
+        {
+          "word": "human",
+          "startMs": 20176.2,
+          "endMs": 20585.4
+        }
+      ]
+    },
+    {
+      "text": "skeletons, some with hair",
+      "startMs": 20585.4,
+      "endMs": 22402.1,
+      "words": [
+        {
+          "word": "skeletons,",
+          "startMs": 20585.4,
+          "endMs": 21420.1
+        },
+        {
+          "word": "some",
+          "startMs": 21420.1,
+          "endMs": 21747.4
+        },
+        {
+          "word": "with",
+          "startMs": 21747.4,
+          "endMs": 22074.8
+        },
+        {
+          "word": "hair",
+          "startMs": 22074.8,
+          "endMs": 22402.1
+        }
+      ]
+    },
+    {
+      "text": "and leather sandals still",
+      "startMs": 22402.1,
+      "endMs": 24202.6,
+      "words": [
+        {
+          "word": "and",
+          "startMs": 22402.1,
+          "endMs": 22647.7
+        },
+        {
+          "word": "leather",
+          "startMs": 22647.7,
+          "endMs": 23220.5
+        },
+        {
+          "word": "sandals",
+          "startMs": 23220.5,
+          "endMs": 23793.4
+        },
+        {
+          "word": "still",
+          "startMs": 23793.4,
+          "endMs": 24202.6
+        }
+      ]
+    },
+    {
+      "text": "preserved by the freezing",
+      "startMs": 24202.6,
+      "endMs": 26003.0,
+      "words": [
+        {
+          "word": "preserved",
+          "startMs": 24202.6,
+          "endMs": 24939.1
+        },
+        {
+          "word": "by",
+          "startMs": 24939.1,
+          "endMs": 25102.8
+        },
+        {
+          "word": "the",
+          "startMs": 25102.8,
+          "endMs": 25348.3
+        },
+        {
+          "word": "freezing",
+          "startMs": 25348.3,
+          "endMs": 26003.0
+        }
+      ]
+    },
+    {
+      "text": "altitude.",
+      "startMs": 26003.0,
+      "endMs": 26862.3,
+      "words": [
+        {
+          "word": "altitude.",
+          "startMs": 26003.0,
+          "endMs": 26862.3
+        }
+      ]
+    },
+    {
+      "text": "British authorities first feared",
+      "startMs": 27622.3,
+      "endMs": 29934.9,
+      "words": [
+        {
+          "word": "British",
+          "startMs": 27622.3,
+          "endMs": 28180.5
+        },
+        {
+          "word": "authorities",
+          "startMs": 28180.5,
+          "endMs": 29057.7
+        },
+        {
+          "word": "first",
+          "startMs": 29057.7,
+          "endMs": 29456.4
+        },
+        {
+          "word": "feared",
+          "startMs": 29456.4,
+          "endMs": 29934.9
+        }
+      ]
+    },
+    {
+      "text": "a lost platoon of",
+      "startMs": 29934.9,
+      "endMs": 31051.3,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 29934.9,
+          "endMs": 30014.6
+        },
+        {
+          "word": "lost",
+          "startMs": 30014.6,
+          "endMs": 30333.6
+        },
+        {
+          "word": "platoon",
+          "startMs": 30333.6,
+          "endMs": 30891.8
+        },
+        {
+          "word": "of",
+          "startMs": 30891.8,
+          "endMs": 31051.3
+        }
+      ]
+    },
+    {
+      "text": "invading soldiers had frozen",
+      "startMs": 31051.3,
+      "endMs": 33044.9,
+      "words": [
+        {
+          "word": "invading",
+          "startMs": 31051.3,
+          "endMs": 31689.2
+        },
+        {
+          "word": "soldiers",
+          "startMs": 31689.2,
+          "endMs": 32327.2
+        },
+        {
+          "word": "had",
+          "startMs": 32327.2,
+          "endMs": 32566.4
+        },
+        {
+          "word": "frozen",
+          "startMs": 32566.4,
+          "endMs": 33044.9
+        }
+      ]
+    },
+    {
+      "text": "crossing the mountain passes.",
+      "startMs": 33044.9,
+      "endMs": 35237.8,
+      "words": [
+        {
+          "word": "crossing",
+          "startMs": 33044.9,
+          "endMs": 33682.8
+        },
+        {
+          "word": "the",
+          "startMs": 33682.8,
+          "endMs": 33922.1
+        },
+        {
+          "word": "mountain",
+          "startMs": 33922.1,
+          "endMs": 34560.0
+        },
+        {
+          "word": "passes.",
+          "startMs": 34560.0,
+          "endMs": 35237.8
+        }
+      ]
+    },
+    {
+      "text": "When investigators finally climbed",
+      "startMs": 35237.8,
+      "endMs": 37709.9,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 35237.8,
+          "endMs": 35556.8
+        },
+        {
+          "word": "investigators",
+          "startMs": 35556.8,
+          "endMs": 36593.5
+        },
+        {
+          "word": "finally",
+          "startMs": 36593.5,
+          "endMs": 37151.7
+        },
+        {
+          "word": "climbed",
+          "startMs": 37151.7,
+          "endMs": 37709.9
+        }
+      ]
+    },
+    {
+      "text": "up to inspect the",
+      "startMs": 37709.9,
+      "endMs": 38826.3,
+      "words": [
+        {
+          "word": "up",
+          "startMs": 37709.9,
+          "endMs": 37869.4
+        },
+        {
+          "word": "to",
+          "startMs": 37869.4,
+          "endMs": 38028.9
+        },
+        {
+          "word": "inspect",
+          "startMs": 38028.9,
+          "endMs": 38587.1
+        },
+        {
+          "word": "the",
+          "startMs": 38587.1,
+          "endMs": 38826.3
+        }
+      ]
+    },
+    {
+      "text": "remains, the truth grew",
+      "startMs": 38826.3,
+      "endMs": 40437.2,
+      "words": [
+        {
+          "word": "remains,",
+          "startMs": 38826.3,
+          "endMs": 39480.2
+        },
+        {
+          "word": "the",
+          "startMs": 39480.2,
+          "endMs": 39719.5
+        },
+        {
+          "word": "truth",
+          "startMs": 39719.5,
+          "endMs": 40118.2
+        },
+        {
+          "word": "grew",
+          "startMs": 40118.2,
+          "endMs": 40437.2
+        }
+      ]
+    },
+    {
+      "text": "far stranger.",
+      "startMs": 40437.2,
+      "endMs": 41513.7,
+      "words": [
+        {
+          "word": "far",
+          "startMs": 40437.2,
+          "endMs": 40676.4
+        },
+        {
+          "word": "stranger.",
+          "startMs": 40676.4,
+          "endMs": 41513.7
+        }
+      ]
+    },
+    {
+      "text": "There were no weapons.",
+      "startMs": 42333.7,
+      "endMs": 44003.9,
+      "words": [
+        {
+          "word": "There",
+          "startMs": 42333.7,
+          "endMs": 42741.1
+        },
+        {
+          "word": "were",
+          "startMs": 42741.1,
+          "endMs": 43066.9
+        },
+        {
+          "word": "no",
+          "startMs": 43066.9,
+          "endMs": 43229.9
+        },
+        {
+          "word": "weapons.",
+          "startMs": 43229.9,
+          "endMs": 44003.9
+        }
+      ]
+    },
+    {
+      "text": "No trade goods.",
+      "startMs": 44003.9,
+      "endMs": 45185.2,
+      "words": [
+        {
+          "word": "No",
+          "startMs": 44003.9,
+          "endMs": 44166.8
+        },
+        {
+          "word": "trade",
+          "startMs": 44166.8,
+          "endMs": 44574.2
+        },
+        {
+          "word": "goods.",
+          "startMs": 44574.2,
+          "endMs": 45185.2
+        }
+      ]
+    },
+    {
+      "text": "And radiocarbon dating revealed",
+      "startMs": 45185.2,
+      "endMs": 47466.4,
+      "words": [
+        {
+          "word": "And",
+          "startMs": 45185.2,
+          "endMs": 45429.6
+        },
+        {
+          "word": "radiocarbon",
+          "startMs": 45429.6,
+          "endMs": 46325.8
+        },
+        {
+          "word": "dating",
+          "startMs": 46325.8,
+          "endMs": 46814.6
+        },
+        {
+          "word": "revealed",
+          "startMs": 46814.6,
+          "endMs": 47466.4
+        }
+      ]
+    },
+    {
+      "text": "the bones were not",
+      "startMs": 47466.4,
+      "endMs": 48688.4,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 47466.4,
+          "endMs": 47710.8
+        },
+        {
+          "word": "bones",
+          "startMs": 47710.8,
+          "endMs": 48118.2
+        },
+        {
+          "word": "were",
+          "startMs": 48118.2,
+          "endMs": 48444.0
+        },
+        {
+          "word": "not",
+          "startMs": 48444.0,
+          "endMs": 48688.4
+        }
+      ]
+    },
+    {
+      "text": "from World War Two.",
+      "startMs": 48688.4,
+      "endMs": 50114.2,
+      "words": [
+        {
+          "word": "from",
+          "startMs": 48688.4,
+          "endMs": 49014.3
+        },
+        {
+          "word": "World",
+          "startMs": 49014.3,
+          "endMs": 49421.7
+        },
+        {
+          "word": "War",
+          "startMs": 49421.7,
+          "endMs": 49666.1
+        },
+        {
+          "word": "Two.",
+          "startMs": 49666.1,
+          "endMs": 50114.2
+        }
+      ]
+    },
+    {
+      "text": "Many were over a",
+      "startMs": 50114.2,
+      "endMs": 51173.3,
+      "words": [
+        {
+          "word": "Many",
+          "startMs": 50114.2,
+          "endMs": 50440.1
+        },
+        {
+          "word": "were",
+          "startMs": 50440.1,
+          "endMs": 50766.0
+        },
+        {
+          "word": "over",
+          "startMs": 50766.0,
+          "endMs": 51091.8
+        },
+        {
+          "word": "a",
+          "startMs": 51091.8,
+          "endMs": 51173.3
+        }
+      ]
+    },
+    {
+      "text": "thousand years old.",
+      "startMs": 51173.3,
+      "endMs": 52680.5,
+      "words": [
+        {
+          "word": "thousand",
+          "startMs": 51173.3,
+          "endMs": 51825.1
+        },
+        {
+          "word": "years",
+          "startMs": 51825.1,
+          "endMs": 52232.4
+        },
+        {
+          "word": "old.",
+          "startMs": 52232.4,
+          "endMs": 52680.5
+        }
+      ]
+    },
+    {
+      "text": "Dozens of skulls carried",
+      "startMs": 53520.5,
+      "endMs": 55328.3,
+      "words": [
+        {
+          "word": "Dozens",
+          "startMs": 53520.5,
+          "endMs": 54037.0
+        },
+        {
+          "word": "of",
+          "startMs": 54037.0,
+          "endMs": 54209.2
+        },
+        {
+          "word": "skulls",
+          "startMs": 54209.2,
+          "endMs": 54725.7
+        },
+        {
+          "word": "carried",
+          "startMs": 54725.7,
+          "endMs": 55328.3
+        }
+      ]
+    },
+    {
+      "text": "the exact same round,",
+      "startMs": 55328.3,
+      "endMs": 56895.0,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 55328.3,
+          "endMs": 55586.5
+        },
+        {
+          "word": "exact",
+          "startMs": 55586.5,
+          "endMs": 56016.9
+        },
+        {
+          "word": "same",
+          "startMs": 56016.9,
+          "endMs": 56361.3
+        },
+        {
+          "word": "round,",
+          "startMs": 56361.3,
+          "endMs": 56895.0
+        }
+      ]
+    },
+    {
+      "text": "crushing fracture directly from",
+      "startMs": 56895.0,
+      "endMs": 59305.4,
+      "words": [
+        {
+          "word": "crushing",
+          "startMs": 56895.0,
+          "endMs": 57583.7
+        },
+        {
+          "word": "fracture",
+          "startMs": 57583.7,
+          "endMs": 58272.4
+        },
+        {
+          "word": "directly",
+          "startMs": 58272.4,
+          "endMs": 58961.0
+        },
+        {
+          "word": "from",
+          "startMs": 58961.0,
+          "endMs": 59305.4
+        }
+      ]
+    },
+    {
+      "text": "above, as if struck",
+      "startMs": 59305.4,
+      "endMs": 60699.9,
+      "words": [
+        {
+          "word": "above,",
+          "startMs": 59305.4,
+          "endMs": 59839.1
+        },
+        {
+          "word": "as",
+          "startMs": 59839.1,
+          "endMs": 60011.3
+        },
+        {
+          "word": "if",
+          "startMs": 60011.3,
+          "endMs": 60183.4
+        },
+        {
+          "word": "struck",
+          "startMs": 60183.4,
+          "endMs": 60699.9
+        }
+      ]
+    },
+    {
+      "text": "down in the open",
+      "startMs": 60699.9,
+      "endMs": 61819.0,
+      "words": [
+        {
+          "word": "down",
+          "startMs": 60699.9,
+          "endMs": 61044.3
+        },
+        {
+          "word": "in",
+          "startMs": 61044.3,
+          "endMs": 61216.4
+        },
+        {
+          "word": "the",
+          "startMs": 61216.4,
+          "endMs": 61474.7
+        },
+        {
+          "word": "open",
+          "startMs": 61474.7,
+          "endMs": 61819.0
+        }
+      ]
+    },
+    {
+      "text": "by massive hailstones on",
+      "startMs": 61819.0,
+      "endMs": 63626.8,
+      "words": [
+        {
+          "word": "by",
+          "startMs": 61819.0,
+          "endMs": 61991.2
+        },
+        {
+          "word": "massive",
+          "startMs": 61991.2,
+          "endMs": 62593.8
+        },
+        {
+          "word": "hailstones",
+          "startMs": 62593.8,
+          "endMs": 63454.6
+        },
+        {
+          "word": "on",
+          "startMs": 63454.6,
+          "endMs": 63626.8
+        }
+      ]
+    },
+    {
+      "text": "a bare ridge with",
+      "startMs": 63626.8,
+      "endMs": 64832.0,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 63626.8,
+          "endMs": 63712.9
+        },
+        {
+          "word": "bare",
+          "startMs": 63712.9,
+          "endMs": 64057.2
+        },
+        {
+          "word": "ridge",
+          "startMs": 64057.2,
+          "endMs": 64487.6
+        },
+        {
+          "word": "with",
+          "startMs": 64487.6,
+          "endMs": 64832.0
+        }
+      ]
+    },
+    {
+      "text": "nowhere to hide.",
+      "startMs": 64832.0,
+      "endMs": 66166.3,
+      "words": [
+        {
+          "word": "nowhere",
+          "startMs": 64832.0,
+          "endMs": 65434.6
+        },
+        {
+          "word": "to",
+          "startMs": 65434.6,
+          "endMs": 65606.7
+        },
+        {
+          "word": "hide.",
+          "startMs": 65606.7,
+          "endMs": 66166.3
+        }
+      ]
+    },
+    {
+      "text": "Then in 2019,",
+      "startMs": 66986.3,
+      "endMs": 67925.7,
+      "words": [
+        {
+          "word": "Then",
+          "startMs": 66986.3,
+          "endMs": 67321.8
+        },
+        {
+          "word": "in",
+          "startMs": 67321.8,
+          "endMs": 67489.5
+        },
+        {
+          "word": "2019,",
+          "startMs": 67489.5,
+          "endMs": 67925.7
+        }
+      ]
+    },
+    {
+      "text": "geneticists sequenced DNA from",
+      "startMs": 67925.7,
+      "endMs": 70190.2,
+      "words": [
+        {
+          "word": "geneticists",
+          "startMs": 67925.7,
+          "endMs": 68848.3
+        },
+        {
+          "word": "sequenced",
+          "startMs": 68848.3,
+          "endMs": 69603.1
+        },
+        {
+          "word": "DNA",
+          "startMs": 69603.1,
+          "endMs": 69854.7
+        },
+        {
+          "word": "from",
+          "startMs": 69854.7,
+          "endMs": 70190.2
+        }
+      ]
+    },
+    {
+      "text": "thirty-eight skeletons and shattered",
+      "startMs": 70190.2,
+      "endMs": 72874.2,
+      "words": [
+        {
+          "word": "thirty-eight",
+          "startMs": 70190.2,
+          "endMs": 71112.8
+        },
+        {
+          "word": "skeletons",
+          "startMs": 71112.8,
+          "endMs": 71867.7
+        },
+        {
+          "word": "and",
+          "startMs": 71867.7,
+          "endMs": 72119.3
+        },
+        {
+          "word": "shattered",
+          "startMs": 72119.3,
+          "endMs": 72874.2
+        }
+      ]
+    },
+    {
+      "text": "every theory.",
+      "startMs": 72874.2,
+      "endMs": 74006.4,
+      "words": [
+        {
+          "word": "every",
+          "startMs": 72874.2,
+          "endMs": 73293.5
+        },
+        {
+          "word": "theory.",
+          "startMs": 73293.5,
+          "endMs": 74006.4
+        }
+      ]
+    },
+    {
+      "text": "They did not even",
+      "startMs": 74006.4,
+      "endMs": 75180.7,
+      "words": [
+        {
+          "word": "They",
+          "startMs": 74006.4,
+          "endMs": 74341.9
+        },
+        {
+          "word": "did",
+          "startMs": 74341.9,
+          "endMs": 74593.6
+        },
+        {
+          "word": "not",
+          "startMs": 74593.6,
+          "endMs": 74845.2
+        },
+        {
+          "word": "even",
+          "startMs": 74845.2,
+          "endMs": 75180.7
+        }
+      ]
+    },
+    {
+      "text": "die in one event,",
+      "startMs": 75180.7,
+      "endMs": 76371.7,
+      "words": [
+        {
+          "word": "die",
+          "startMs": 75180.7,
+          "endMs": 75432.3
+        },
+        {
+          "word": "in",
+          "startMs": 75432.3,
+          "endMs": 75600.0
+        },
+        {
+          "word": "one",
+          "startMs": 75600.0,
+          "endMs": 75851.6
+        },
+        {
+          "word": "event,",
+          "startMs": 75851.6,
+          "endMs": 76371.7
+        }
+      ]
+    },
+    {
+      "text": "and fourteen were not",
+      "startMs": 76371.7,
+      "endMs": 77881.4,
+      "words": [
+        {
+          "word": "and",
+          "startMs": 76371.7,
+          "endMs": 76623.3
+        },
+        {
+          "word": "fourteen",
+          "startMs": 76623.3,
+          "endMs": 77294.3
+        },
+        {
+          "word": "were",
+          "startMs": 77294.3,
+          "endMs": 77629.8
+        },
+        {
+          "word": "not",
+          "startMs": 77629.8,
+          "endMs": 77881.4
+        }
+      ]
+    },
+    {
+      "text": "South Asian at all.",
+      "startMs": 77881.4,
+      "endMs": 79349.1,
+      "words": [
+        {
+          "word": "South",
+          "startMs": 77881.4,
+          "endMs": 78300.7
+        },
+        {
+          "word": "Asian",
+          "startMs": 78300.7,
+          "endMs": 78720.1
+        },
+        {
+          "word": "at",
+          "startMs": 78720.1,
+          "endMs": 78887.8
+        },
+        {
+          "word": "all.",
+          "startMs": 78887.8,
+          "endMs": 79349.1
+        }
+      ]
+    },
+    {
+      "text": "Their ancestry traced back",
+      "startMs": 79349.1,
+      "endMs": 81278.2,
+      "words": [
+        {
+          "word": "Their",
+          "startMs": 79349.1,
+          "endMs": 79768.5
+        },
+        {
+          "word": "ancestry",
+          "startMs": 79768.5,
+          "endMs": 80439.5
+        },
+        {
+          "word": "traced",
+          "startMs": 80439.5,
+          "endMs": 80942.7
+        },
+        {
+          "word": "back",
+          "startMs": 80942.7,
+          "endMs": 81278.2
+        }
+      ]
+    },
+    {
+      "text": "to Greece and Crete,",
+      "startMs": 81278.2,
+      "endMs": 82720.8,
+      "words": [
+        {
+          "word": "to",
+          "startMs": 81278.2,
+          "endMs": 81446.0
+        },
+        {
+          "word": "Greece",
+          "startMs": 81446.0,
+          "endMs": 81949.2
+        },
+        {
+          "word": "and",
+          "startMs": 81949.2,
+          "endMs": 82200.8
+        },
+        {
+          "word": "Crete,",
+          "startMs": 82200.8,
+          "endMs": 82720.8
+        }
+      ]
+    },
+    {
+      "text": "a thousand years later.",
+      "startMs": 82720.8,
+      "endMs": 84524.1,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 82720.8,
+          "endMs": 82804.7
+        },
+        {
+          "word": "thousand",
+          "startMs": 82804.7,
+          "endMs": 83475.7
+        },
+        {
+          "word": "years",
+          "startMs": 83475.7,
+          "endMs": 83895.0
+        },
+        {
+          "word": "later.",
+          "startMs": 83895.0,
+          "endMs": 84524.1
+        }
+      ]
+    },
+    {
+      "text": "Unrelated travelers,",
+      "startMs": 85424.1,
+      "endMs": 87041.3,
+      "words": [
+        {
+          "word": "Unrelated",
+          "startMs": 85424.1,
+          "endMs": 86182.2
+        },
+        {
+          "word": "travelers,",
+          "startMs": 86182.2,
+          "endMs": 87041.3
+        }
+      ]
+    },
+    {
+      "text": "separated by oceans and",
+      "startMs": 87041.3,
+      "endMs": 88725.9,
+      "words": [
+        {
+          "word": "separated",
+          "startMs": 87041.3,
+          "endMs": 87799.4
+        },
+        {
+          "word": "by",
+          "startMs": 87799.4,
+          "endMs": 87967.8
+        },
+        {
+          "word": "oceans",
+          "startMs": 87967.8,
+          "endMs": 88473.2
+        },
+        {
+          "word": "and",
+          "startMs": 88473.2,
+          "endMs": 88725.9
+        }
+      ]
+    },
+    {
+      "text": "centuries, all walked up",
+      "startMs": 88725.9,
+      "endMs": 90511.6,
+      "words": [
+        {
+          "word": "centuries,",
+          "startMs": 88725.9,
+          "endMs": 89585.0
+        },
+        {
+          "word": "all",
+          "startMs": 89585.0,
+          "endMs": 89837.7
+        },
+        {
+          "word": "walked",
+          "startMs": 89837.7,
+          "endMs": 90343.1
+        },
+        {
+          "word": "up",
+          "startMs": 90343.1,
+          "endMs": 90511.6
+        }
+      ]
+    },
+    {
+      "text": "to the exact same",
+      "startMs": 90511.6,
+      "endMs": 91690.8,
+      "words": [
+        {
+          "word": "to",
+          "startMs": 90511.6,
+          "endMs": 90680.0
+        },
+        {
+          "word": "the",
+          "startMs": 90680.0,
+          "endMs": 90932.7
+        },
+        {
+          "word": "exact",
+          "startMs": 90932.7,
+          "endMs": 91353.9
+        },
+        {
+          "word": "same",
+          "startMs": 91353.9,
+          "endMs": 91690.8
+        }
+      ]
+    },
+    {
+      "text": "remote Himalayan dead end,",
+      "startMs": 91690.8,
+      "endMs": 93644.9,
+      "words": [
+        {
+          "word": "remote",
+          "startMs": 91690.8,
+          "endMs": 92196.1
+        },
+        {
+          "word": "Himalayan",
+          "startMs": 92196.1,
+          "endMs": 92954.2
+        },
+        {
+          "word": "dead",
+          "startMs": 92954.2,
+          "endMs": 93291.1
+        },
+        {
+          "word": "end,",
+          "startMs": 93291.1,
+          "endMs": 93644.9
+        }
+      ]
+    },
+    {
+      "text": "and never came back",
+      "startMs": 93644.9,
+      "endMs": 94992.6,
+      "words": [
+        {
+          "word": "and",
+          "startMs": 93644.9,
+          "endMs": 93897.6
+        },
+        {
+          "word": "never",
+          "startMs": 93897.6,
+          "endMs": 94318.7
+        },
+        {
+          "word": "came",
+          "startMs": 94318.7,
+          "endMs": 94655.6
+        },
+        {
+          "word": "back",
+          "startMs": 94655.6,
+          "endMs": 94992.6
+        }
+      ]
+    },
+    {
+      "text": "down.",
+      "startMs": 94992.6,
+      "endMs": 95540.1,
+      "words": [
+        {
+          "word": "down.",
+          "startMs": 94992.6,
+          "endMs": 95540.1
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "cold_open",
+      "narration": "At sixteen thousand five hundred feet in the Indian Himalayas lies a shallow glacial lake frozen for eleven months a year. When the ice thawed in 1942, a forest ranger stared down into a nightmare.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "chyron": "AUTUMN 1942 // 16,500 FT // UTTARAKHAND",
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 401,
+      "startMs": 0.0,
+      "endMs": 16704.5,
+      "words": [
+        {
+          "word": "At",
+          "startMs": 550.0,
+          "endMs": 738.4
+        },
+        {
+          "word": "sixteen",
+          "startMs": 738.4,
+          "endMs": 1397.7
+        },
+        {
+          "word": "thousand",
+          "startMs": 1397.7,
+          "endMs": 2151.2
+        },
+        {
+          "word": "five",
+          "startMs": 2151.2,
+          "endMs": 2528.0
+        },
+        {
+          "word": "hundred",
+          "startMs": 2528.0,
+          "endMs": 3187.3
+        },
+        {
+          "word": "feet",
+          "startMs": 3187.3,
+          "endMs": 3564.1
+        },
+        {
+          "word": "in",
+          "startMs": 3564.1,
+          "endMs": 3752.5
+        },
+        {
+          "word": "the",
+          "startMs": 3752.5,
+          "endMs": 4035.1
+        },
+        {
+          "word": "Indian",
+          "startMs": 4035.1,
+          "endMs": 4600.2
+        },
+        {
+          "word": "Himalayas",
+          "startMs": 4600.2,
+          "endMs": 5447.9
+        },
+        {
+          "word": "lies",
+          "startMs": 5447.9,
+          "endMs": 5824.7
+        },
+        {
+          "word": "a",
+          "startMs": 5824.7,
+          "endMs": 5918.9
+        },
+        {
+          "word": "shallow",
+          "startMs": 5918.9,
+          "endMs": 6578.2
+        },
+        {
+          "word": "glacial",
+          "startMs": 6578.2,
+          "endMs": 7237.5
+        },
+        {
+          "word": "lake",
+          "startMs": 7237.5,
+          "endMs": 7614.3
+        },
+        {
+          "word": "frozen",
+          "startMs": 7614.3,
+          "endMs": 8179.4
+        },
+        {
+          "word": "for",
+          "startMs": 8179.4,
+          "endMs": 8462.0
+        },
+        {
+          "word": "eleven",
+          "startMs": 8462.0,
+          "endMs": 9027.2
+        },
+        {
+          "word": "months",
+          "startMs": 9027.2,
+          "endMs": 9592.3
+        },
+        {
+          "word": "a",
+          "startMs": 9592.3,
+          "endMs": 9686.5
+        },
+        {
+          "word": "year.",
+          "startMs": 9686.5,
+          "endMs": 10298.7
+        },
+        {
+          "word": "When",
+          "startMs": 10298.7,
+          "endMs": 10675.5
+        },
+        {
+          "word": "the",
+          "startMs": 10675.5,
+          "endMs": 10958.1
+        },
+        {
+          "word": "ice",
+          "startMs": 10958.1,
+          "endMs": 11240.6
+        },
+        {
+          "word": "thawed",
+          "startMs": 11240.6,
+          "endMs": 11805.8
+        },
+        {
+          "word": "in",
+          "startMs": 11805.8,
+          "endMs": 11994.2
+        },
+        {
+          "word": "1942,",
+          "startMs": 11994.2,
+          "endMs": 12484.0
+        },
+        {
+          "word": "a",
+          "startMs": 12484.0,
+          "endMs": 12578.1
+        },
+        {
+          "word": "forest",
+          "startMs": 12578.1,
+          "endMs": 13143.3
+        },
+        {
+          "word": "ranger",
+          "startMs": 13143.3,
+          "endMs": 13708.4
+        },
+        {
+          "word": "stared",
+          "startMs": 13708.4,
+          "endMs": 14273.6
+        },
+        {
+          "word": "down",
+          "startMs": 14273.6,
+          "endMs": 14650.3
+        },
+        {
+          "word": "into",
+          "startMs": 14650.3,
+          "endMs": 15027.1
+        },
+        {
+          "word": "a",
+          "startMs": 15027.1,
+          "endMs": 15121.3
+        },
+        {
+          "word": "nightmare.",
+          "startMs": 15121.3,
+          "endMs": 16204.5
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "real_world_anchor",
+      "narration": "Beneath the crystal meltwater lay hundreds of human skeletons, some with hair and leather sandals still preserved by the freezing altitude.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "drift_left",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "chyron": "H. K. MADHWAL // NANDA DEVI RESERVE",
+      "chapterTitle": null,
+      "startFrame": 401,
+      "durationInFrames": 255,
+      "startMs": 16704.5,
+      "endMs": 27342.3,
+      "words": [
+        {
+          "word": "Beneath",
+          "startMs": 16984.5,
+          "endMs": 17557.4
+        },
+        {
+          "word": "the",
+          "startMs": 17557.4,
+          "endMs": 17802.9
+        },
+        {
+          "word": "crystal",
+          "startMs": 17802.9,
+          "endMs": 18375.7
+        },
+        {
+          "word": "meltwater",
+          "startMs": 18375.7,
+          "endMs": 19112.3
+        },
+        {
+          "word": "lay",
+          "startMs": 19112.3,
+          "endMs": 19357.8
+        },
+        {
+          "word": "hundreds",
+          "startMs": 19357.8,
+          "endMs": 20012.5
+        },
+        {
+          "word": "of",
+          "startMs": 20012.5,
+          "endMs": 20176.2
+        },
+        {
+          "word": "human",
+          "startMs": 20176.2,
+          "endMs": 20585.4
+        },
+        {
+          "word": "skeletons,",
+          "startMs": 20585.4,
+          "endMs": 21420.1
+        },
+        {
+          "word": "some",
+          "startMs": 21420.1,
+          "endMs": 21747.4
+        },
+        {
+          "word": "with",
+          "startMs": 21747.4,
+          "endMs": 22074.8
+        },
+        {
+          "word": "hair",
+          "startMs": 22074.8,
+          "endMs": 22402.1
+        },
+        {
+          "word": "and",
+          "startMs": 22402.1,
+          "endMs": 22647.7
+        },
+        {
+          "word": "leather",
+          "startMs": 22647.7,
+          "endMs": 23220.5
+        },
+        {
+          "word": "sandals",
+          "startMs": 23220.5,
+          "endMs": 23793.4
+        },
+        {
+          "word": "still",
+          "startMs": 23793.4,
+          "endMs": 24202.6
+        },
+        {
+          "word": "preserved",
+          "startMs": 24202.6,
+          "endMs": 24939.1
+        },
+        {
+          "word": "by",
+          "startMs": 24939.1,
+          "endMs": 25102.8
+        },
+        {
+          "word": "the",
+          "startMs": 25102.8,
+          "endMs": 25348.3
+        },
+        {
+          "word": "freezing",
+          "startMs": 25348.3,
+          "endMs": 26003.0
+        },
+        {
+          "word": "altitude.",
+          "startMs": 26003.0,
+          "endMs": 26862.3
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "wartime_fear",
+      "narration": "British authorities first feared a lost platoon of invading soldiers had frozen crossing the mountain passes. When investigators finally climbed up to inspect the remains, the truth grew far stranger.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "glacial_blue",
+      "chyron": "1942 // EXPEDITION REPORT",
+      "chapterTitle": null,
+      "startFrame": 656,
+      "durationInFrames": 353,
+      "startMs": 27342.3,
+      "endMs": 42033.7,
+      "words": [
+        {
+          "word": "British",
+          "startMs": 27622.3,
+          "endMs": 28180.5
+        },
+        {
+          "word": "authorities",
+          "startMs": 28180.5,
+          "endMs": 29057.7
+        },
+        {
+          "word": "first",
+          "startMs": 29057.7,
+          "endMs": 29456.4
+        },
+        {
+          "word": "feared",
+          "startMs": 29456.4,
+          "endMs": 29934.9
+        },
+        {
+          "word": "a",
+          "startMs": 29934.9,
+          "endMs": 30014.6
+        },
+        {
+          "word": "lost",
+          "startMs": 30014.6,
+          "endMs": 30333.6
+        },
+        {
+          "word": "platoon",
+          "startMs": 30333.6,
+          "endMs": 30891.8
+        },
+        {
+          "word": "of",
+          "startMs": 30891.8,
+          "endMs": 31051.3
+        },
+        {
+          "word": "invading",
+          "startMs": 31051.3,
+          "endMs": 31689.2
+        },
+        {
+          "word": "soldiers",
+          "startMs": 31689.2,
+          "endMs": 32327.2
+        },
+        {
+          "word": "had",
+          "startMs": 32327.2,
+          "endMs": 32566.4
+        },
+        {
+          "word": "frozen",
+          "startMs": 32566.4,
+          "endMs": 33044.9
+        },
+        {
+          "word": "crossing",
+          "startMs": 33044.9,
+          "endMs": 33682.8
+        },
+        {
+          "word": "the",
+          "startMs": 33682.8,
+          "endMs": 33922.1
+        },
+        {
+          "word": "mountain",
+          "startMs": 33922.1,
+          "endMs": 34560.0
+        },
+        {
+          "word": "passes.",
+          "startMs": 34560.0,
+          "endMs": 35237.8
+        },
+        {
+          "word": "When",
+          "startMs": 35237.8,
+          "endMs": 35556.8
+        },
+        {
+          "word": "investigators",
+          "startMs": 35556.8,
+          "endMs": 36593.5
+        },
+        {
+          "word": "finally",
+          "startMs": 36593.5,
+          "endMs": 37151.7
+        },
+        {
+          "word": "climbed",
+          "startMs": 37151.7,
+          "endMs": 37709.9
+        },
+        {
+          "word": "up",
+          "startMs": 37709.9,
+          "endMs": 37869.4
+        },
+        {
+          "word": "to",
+          "startMs": 37869.4,
+          "endMs": 38028.9
+        },
+        {
+          "word": "inspect",
+          "startMs": 38028.9,
+          "endMs": 38587.1
+        },
+        {
+          "word": "the",
+          "startMs": 38587.1,
+          "endMs": 38826.3
+        },
+        {
+          "word": "remains,",
+          "startMs": 38826.3,
+          "endMs": 39480.2
+        },
+        {
+          "word": "the",
+          "startMs": 39480.2,
+          "endMs": 39719.5
+        },
+        {
+          "word": "truth",
+          "startMs": 39719.5,
+          "endMs": 40118.2
+        },
+        {
+          "word": "grew",
+          "startMs": 40118.2,
+          "endMs": 40437.2
+        },
+        {
+          "word": "far",
+          "startMs": 40437.2,
+          "endMs": 40676.4
+        },
+        {
+          "word": "stranger.",
+          "startMs": 40676.4,
+          "endMs": 41513.7
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "uncanny_turn",
+      "narration": "There were no weapons. No trade goods. And radiocarbon dating revealed the bones were not from World War Two. Many were over a thousand years old.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "glacial_blue",
+      "chyron": "FORENSIC DATING // 800–1800 CE",
+      "chapterTitle": null,
+      "startFrame": 1009,
+      "durationInFrames": 269,
+      "startMs": 42033.7,
+      "endMs": 53240.5,
+      "words": [
+        {
+          "word": "There",
+          "startMs": 42333.7,
+          "endMs": 42741.1
+        },
+        {
+          "word": "were",
+          "startMs": 42741.1,
+          "endMs": 43066.9
+        },
+        {
+          "word": "no",
+          "startMs": 43066.9,
+          "endMs": 43229.9
+        },
+        {
+          "word": "weapons.",
+          "startMs": 43229.9,
+          "endMs": 44003.9
+        },
+        {
+          "word": "No",
+          "startMs": 44003.9,
+          "endMs": 44166.8
+        },
+        {
+          "word": "trade",
+          "startMs": 44166.8,
+          "endMs": 44574.2
+        },
+        {
+          "word": "goods.",
+          "startMs": 44574.2,
+          "endMs": 45185.2
+        },
+        {
+          "word": "And",
+          "startMs": 45185.2,
+          "endMs": 45429.6
+        },
+        {
+          "word": "radiocarbon",
+          "startMs": 45429.6,
+          "endMs": 46325.8
+        },
+        {
+          "word": "dating",
+          "startMs": 46325.8,
+          "endMs": 46814.6
+        },
+        {
+          "word": "revealed",
+          "startMs": 46814.6,
+          "endMs": 47466.4
+        },
+        {
+          "word": "the",
+          "startMs": 47466.4,
+          "endMs": 47710.8
+        },
+        {
+          "word": "bones",
+          "startMs": 47710.8,
+          "endMs": 48118.2
+        },
+        {
+          "word": "were",
+          "startMs": 48118.2,
+          "endMs": 48444.0
+        },
+        {
+          "word": "not",
+          "startMs": 48444.0,
+          "endMs": 48688.4
+        },
+        {
+          "word": "from",
+          "startMs": 48688.4,
+          "endMs": 49014.3
+        },
+        {
+          "word": "World",
+          "startMs": 49014.3,
+          "endMs": 49421.7
+        },
+        {
+          "word": "War",
+          "startMs": 49421.7,
+          "endMs": 49666.1
+        },
+        {
+          "word": "Two.",
+          "startMs": 49666.1,
+          "endMs": 50114.2
+        },
+        {
+          "word": "Many",
+          "startMs": 50114.2,
+          "endMs": 50440.1
+        },
+        {
+          "word": "were",
+          "startMs": 50440.1,
+          "endMs": 50766.0
+        },
+        {
+          "word": "over",
+          "startMs": 50766.0,
+          "endMs": 51091.8
+        },
+        {
+          "word": "a",
+          "startMs": 51091.8,
+          "endMs": 51173.3
+        },
+        {
+          "word": "thousand",
+          "startMs": 51173.3,
+          "endMs": 51825.1
+        },
+        {
+          "word": "years",
+          "startMs": 51825.1,
+          "endMs": 52232.4
+        },
+        {
+          "word": "old.",
+          "startMs": 52232.4,
+          "endMs": 52680.5
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "the_storm",
+      "narration": "Dozens of skulls carried the exact same round, crushing fracture directly from above, as if struck down in the open by massive hailstones on a bare ridge with nowhere to hide.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "chyron": "SKULL TRAUMA // OVERHEAD IMPACT",
+      "chapterTitle": null,
+      "startFrame": 1278,
+      "durationInFrames": 323,
+      "startMs": 53240.5,
+      "endMs": 66706.3,
+      "words": [
+        {
+          "word": "Dozens",
+          "startMs": 53520.5,
+          "endMs": 54037.0
+        },
+        {
+          "word": "of",
+          "startMs": 54037.0,
+          "endMs": 54209.2
+        },
+        {
+          "word": "skulls",
+          "startMs": 54209.2,
+          "endMs": 54725.7
+        },
+        {
+          "word": "carried",
+          "startMs": 54725.7,
+          "endMs": 55328.3
+        },
+        {
+          "word": "the",
+          "startMs": 55328.3,
+          "endMs": 55586.5
+        },
+        {
+          "word": "exact",
+          "startMs": 55586.5,
+          "endMs": 56016.9
+        },
+        {
+          "word": "same",
+          "startMs": 56016.9,
+          "endMs": 56361.3
+        },
+        {
+          "word": "round,",
+          "startMs": 56361.3,
+          "endMs": 56895.0
+        },
+        {
+          "word": "crushing",
+          "startMs": 56895.0,
+          "endMs": 57583.7
+        },
+        {
+          "word": "fracture",
+          "startMs": 57583.7,
+          "endMs": 58272.4
+        },
+        {
+          "word": "directly",
+          "startMs": 58272.4,
+          "endMs": 58961.0
+        },
+        {
+          "word": "from",
+          "startMs": 58961.0,
+          "endMs": 59305.4
+        },
+        {
+          "word": "above,",
+          "startMs": 59305.4,
+          "endMs": 59839.1
+        },
+        {
+          "word": "as",
+          "startMs": 59839.1,
+          "endMs": 60011.3
+        },
+        {
+          "word": "if",
+          "startMs": 60011.3,
+          "endMs": 60183.4
+        },
+        {
+          "word": "struck",
+          "startMs": 60183.4,
+          "endMs": 60699.9
+        },
+        {
+          "word": "down",
+          "startMs": 60699.9,
+          "endMs": 61044.3
+        },
+        {
+          "word": "in",
+          "startMs": 61044.3,
+          "endMs": 61216.4
+        },
+        {
+          "word": "the",
+          "startMs": 61216.4,
+          "endMs": 61474.7
+        },
+        {
+          "word": "open",
+          "startMs": 61474.7,
+          "endMs": 61819.0
+        },
+        {
+          "word": "by",
+          "startMs": 61819.0,
+          "endMs": 61991.2
+        },
+        {
+          "word": "massive",
+          "startMs": 61991.2,
+          "endMs": 62593.8
+        },
+        {
+          "word": "hailstones",
+          "startMs": 62593.8,
+          "endMs": 63454.6
+        },
+        {
+          "word": "on",
+          "startMs": 63454.6,
+          "endMs": 63626.8
+        },
+        {
+          "word": "a",
+          "startMs": 63626.8,
+          "endMs": 63712.9
+        },
+        {
+          "word": "bare",
+          "startMs": 63712.9,
+          "endMs": 64057.2
+        },
+        {
+          "word": "ridge",
+          "startMs": 64057.2,
+          "endMs": 64487.6
+        },
+        {
+          "word": "with",
+          "startMs": 64487.6,
+          "endMs": 64832.0
+        },
+        {
+          "word": "nowhere",
+          "startMs": 64832.0,
+          "endMs": 65434.6
+        },
+        {
+          "word": "to",
+          "startMs": 65434.6,
+          "endMs": 65606.7
+        },
+        {
+          "word": "hide.",
+          "startMs": 65606.7,
+          "endMs": 66166.3
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "dna_revelation",
+      "narration": "Then in 2019, geneticists sequenced DNA from thirty-eight skeletons and shattered every theory. They did not even die in one event, and fourteen were not South Asian at all. Their ancestry traced back to Greece and Crete, a thousand years later.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "chyron": "2019 // ANCIENT DNA BREAKTHROUGH",
+      "chapterTitle": null,
+      "startFrame": 1601,
+      "durationInFrames": 442,
+      "startMs": 66706.3,
+      "endMs": 85124.1,
+      "words": [
+        {
+          "word": "Then",
+          "startMs": 66986.3,
+          "endMs": 67321.8
+        },
+        {
+          "word": "in",
+          "startMs": 67321.8,
+          "endMs": 67489.5
+        },
+        {
+          "word": "2019,",
+          "startMs": 67489.5,
+          "endMs": 67925.7
+        },
+        {
+          "word": "geneticists",
+          "startMs": 67925.7,
+          "endMs": 68848.3
+        },
+        {
+          "word": "sequenced",
+          "startMs": 68848.3,
+          "endMs": 69603.1
+        },
+        {
+          "word": "DNA",
+          "startMs": 69603.1,
+          "endMs": 69854.7
+        },
+        {
+          "word": "from",
+          "startMs": 69854.7,
+          "endMs": 70190.2
+        },
+        {
+          "word": "thirty-eight",
+          "startMs": 70190.2,
+          "endMs": 71112.8
+        },
+        {
+          "word": "skeletons",
+          "startMs": 71112.8,
+          "endMs": 71867.7
+        },
+        {
+          "word": "and",
+          "startMs": 71867.7,
+          "endMs": 72119.3
+        },
+        {
+          "word": "shattered",
+          "startMs": 72119.3,
+          "endMs": 72874.2
+        },
+        {
+          "word": "every",
+          "startMs": 72874.2,
+          "endMs": 73293.5
+        },
+        {
+          "word": "theory.",
+          "startMs": 73293.5,
+          "endMs": 74006.4
+        },
+        {
+          "word": "They",
+          "startMs": 74006.4,
+          "endMs": 74341.9
+        },
+        {
+          "word": "did",
+          "startMs": 74341.9,
+          "endMs": 74593.6
+        },
+        {
+          "word": "not",
+          "startMs": 74593.6,
+          "endMs": 74845.2
+        },
+        {
+          "word": "even",
+          "startMs": 74845.2,
+          "endMs": 75180.7
+        },
+        {
+          "word": "die",
+          "startMs": 75180.7,
+          "endMs": 75432.3
+        },
+        {
+          "word": "in",
+          "startMs": 75432.3,
+          "endMs": 75600.0
+        },
+        {
+          "word": "one",
+          "startMs": 75600.0,
+          "endMs": 75851.6
+        },
+        {
+          "word": "event,",
+          "startMs": 75851.6,
+          "endMs": 76371.7
+        },
+        {
+          "word": "and",
+          "startMs": 76371.7,
+          "endMs": 76623.3
+        },
+        {
+          "word": "fourteen",
+          "startMs": 76623.3,
+          "endMs": 77294.3
+        },
+        {
+          "word": "were",
+          "startMs": 77294.3,
+          "endMs": 77629.8
+        },
+        {
+          "word": "not",
+          "startMs": 77629.8,
+          "endMs": 77881.4
+        },
+        {
+          "word": "South",
+          "startMs": 77881.4,
+          "endMs": 78300.7
+        },
+        {
+          "word": "Asian",
+          "startMs": 78300.7,
+          "endMs": 78720.1
+        },
+        {
+          "word": "at",
+          "startMs": 78720.1,
+          "endMs": 78887.8
+        },
+        {
+          "word": "all.",
+          "startMs": 78887.8,
+          "endMs": 79349.1
+        },
+        {
+          "word": "Their",
+          "startMs": 79349.1,
+          "endMs": 79768.5
+        },
+        {
+          "word": "ancestry",
+          "startMs": 79768.5,
+          "endMs": 80439.5
+        },
+        {
+          "word": "traced",
+          "startMs": 80439.5,
+          "endMs": 80942.7
+        },
+        {
+          "word": "back",
+          "startMs": 80942.7,
+          "endMs": 81278.2
+        },
+        {
+          "word": "to",
+          "startMs": 81278.2,
+          "endMs": 81446.0
+        },
+        {
+          "word": "Greece",
+          "startMs": 81446.0,
+          "endMs": 81949.2
+        },
+        {
+          "word": "and",
+          "startMs": 81949.2,
+          "endMs": 82200.8
+        },
+        {
+          "word": "Crete,",
+          "startMs": 82200.8,
+          "endMs": 82720.8
+        },
+        {
+          "word": "a",
+          "startMs": 82720.8,
+          "endMs": 82804.7
+        },
+        {
+          "word": "thousand",
+          "startMs": 82804.7,
+          "endMs": 83475.7
+        },
+        {
+          "word": "years",
+          "startMs": 83475.7,
+          "endMs": 83895.0
+        },
+        {
+          "word": "later.",
+          "startMs": 83895.0,
+          "endMs": 84524.1
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "lingering_question",
+      "narration": "Unrelated travelers, separated by oceans and centuries, all walked up to the exact same remote Himalayan dead end, and never came back down.",
+      "image": "episodes/02-roopkund-skeleton-lake/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "snow",
+      "colorGrade": "glacial_blue",
+      "chyron": "ROOPKUND // 30.26° N, 79.73° E",
+      "chapterTitle": null,
+      "startFrame": 2043,
+      "durationInFrames": 326,
+      "startMs": 85124.1,
+      "endMs": 96490.0,
+      "words": [
+        {
+          "word": "Unrelated",
+          "startMs": 85424.1,
+          "endMs": 86182.2
+        },
+        {
+          "word": "travelers,",
+          "startMs": 86182.2,
+          "endMs": 87041.3
+        },
+        {
+          "word": "separated",
+          "startMs": 87041.3,
+          "endMs": 87799.4
+        },
+        {
+          "word": "by",
+          "startMs": 87799.4,
+          "endMs": 87967.8
+        },
+        {
+          "word": "oceans",
+          "startMs": 87967.8,
+          "endMs": 88473.2
+        },
+        {
+          "word": "and",
+          "startMs": 88473.2,
+          "endMs": 88725.9
+        },
+        {
+          "word": "centuries,",
+          "startMs": 88725.9,
+          "endMs": 89585.0
+        },
+        {
+          "word": "all",
+          "startMs": 89585.0,
+          "endMs": 89837.7
+        },
+        {
+          "word": "walked",
+          "startMs": 89837.7,
+          "endMs": 90343.1
+        },
+        {
+          "word": "up",
+          "startMs": 90343.1,
+          "endMs": 90511.6
+        },
+        {
+          "word": "to",
+          "startMs": 90511.6,
+          "endMs": 90680.0
+        },
+        {
+          "word": "the",
+          "startMs": 90680.0,
+          "endMs": 90932.7
+        },
+        {
+          "word": "exact",
+          "startMs": 90932.7,
+          "endMs": 91353.9
+        },
+        {
+          "word": "same",
+          "startMs": 91353.9,
+          "endMs": 91690.8
+        },
+        {
+          "word": "remote",
+          "startMs": 91690.8,
+          "endMs": 92196.1
+        },
+        {
+          "word": "Himalayan",
+          "startMs": 92196.1,
+          "endMs": 92954.2
+        },
+        {
+          "word": "dead",
+          "startMs": 92954.2,
+          "endMs": 93291.1
+        },
+        {
+          "word": "end,",
+          "startMs": 93291.1,
+          "endMs": 93644.9
+        },
+        {
+          "word": "and",
+          "startMs": 93644.9,
+          "endMs": 93897.6
+        },
+        {
+          "word": "never",
+          "startMs": 93897.6,
+          "endMs": 94318.7
+        },
+        {
+          "word": "came",
+          "startMs": 94318.7,
+          "endMs": 94655.6
+        },
+        {
+          "word": "back",
+          "startMs": 94655.6,
+          "endMs": 94992.6
+        },
+        {
+          "word": "down.",
+          "startMs": 94992.6,
+          "endMs": 95540.1
+        }
+      ]
+    }
+  ]
+}

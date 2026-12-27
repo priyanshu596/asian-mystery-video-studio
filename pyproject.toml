@@ -1,0 +1,16 @@
+[project]
+name = "asian-mystery-video-studio"
+version = "1.0.0"
+description = "Realistic AI video pipeline for Asian mystery, horror, unsolved cases, and uncanny folklore"
+requires-python = ">=3.10"
+dependencies = [
+    "edge-tts>=7.0.0",
+    "kokoro-onnx>=0.4.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "soundfile>=0.12.1",
+    "pillow>=10.4.0",
+    "pydub>=0.25.1",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.0",
+]
