@@ -1,36 +1,33 @@
 ---
 name: youtube-publishing
-description: YouTube Shorts and documentary publishing skill for Asian Mystery Video Studio. Use when crafting click-worthy yet authentic mystery titles/descriptions/tags, configuring YouTube Data API v3 OAuth credentials, dry-running metadata, or uploading rendered episodes via pipeline/youtube_upload.py.
+description: One-key simultaneous YouTube Shorts + Instagram Reels publishing skill for Asian Mystery Video Studio. Uses Upload-Post (pipeline/publish_social.py) with a single UPLOAD_POST_API_KEY so saying "upload" publishes to both YouTube Shorts and Instagram Reels at once, with direct YouTube Data API v3 (pipeline/youtube_upload.py) also available.
 ---
 
-# YouTube Channel Publishing Workflow
+# Simultaneous YouTube Shorts & Instagram Reels Publishing
 
-Publish rendered 1080×1920 Shorts or 16:9 documentary episodes directly to YouTube via the **YouTube Data API v3** (`pipeline/youtube_upload.py`).
+## Recommended: One-Key Dual Publishing (`pipeline/publish_social.py`)
 
-## 1. Metadata Standards (`episodes/<slug>/youtube.json`)
-- **Title**: Max 70–85 characters (API cap 100). Lead with the concrete anomaly + location/year + `#Shorts` for vertical episodes. Avoid ALL-CAPS clickbait.
-- **Description**: Open with a 2-sentence hook matching the video's cold open, followed by the archival case dossier (`Location`, `Coordinates`, `Status`), a comment-driving question, and 6–9 focused hashtags.
-- **Safety Default**: Always default `privacyStatus` to `"unlisted"` (or `"private"`) unless the user explicitly asks to publish `"public"` immediately.
+Connect **both** your **YouTube channel** and **Instagram (Business or Creator) account** once at https://app.upload-post.com (free tier: 10 uploads/month, no credit card, no Google/Meta developer app setup). Then save your single **`UPLOAD_POST_API_KEY`**.
 
-## 2. Authentication Modes
-1. **Quick Token Mode (fast single-session upload)**:
-   - Obtain a short-lived OAuth 2.0 access token with scope `https://www.googleapis.com/auth/youtube.upload` (and optionally `youtube.readonly`) from Google OAuth 2.0 Playground (`https://developers.google.com/oauthplayground/`).
-   - Export `YOUTUBE_ACCESS_TOKEN` securely (never commit to git).
-2. **Permanent Channel Automation (recommended)**:
-   - Create an OAuth 2.0 Desktop client in Google Cloud Console with **YouTube Data API v3** enabled, download `client_secrets.json`, and run:
-     ```bash
-     .venv/bin/python pipeline/youtube_upload.py --auth-local client_secrets.json
-     ```
-   - Save `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, and `YOUTUBE_REFRESH_TOKEN` in `.env`.
+The script automatically discovers your connected profile username via `GET /api/uploadposts/users` and uploads every video to **YouTube Shorts + Instagram Reels in one call**, including:
+- Shorts-tuned title, description, tags, category, and `.srt` closed captions on YouTube
+- Reels-tuned caption, custom 35mm cinema cover image, and original score audio name on Instagram
+- Transparent AI-content disclosure flags (`containsSyntheticMedia` / `is_ai_generated`)
 
-## 3. Commands
+### Commands
 ```bash
-# Dry-run validate all rendered episodes & YouTube metadata
-.venv/bin/python pipeline/youtube_upload.py --all --dry-run
+# Verify your connected YouTube + Instagram accounts
+.venv/bin/python pipeline/publish_social.py --check-profile
 
-# Upload both episodes as Unlisted (safe review before going Public)
-.venv/bin/python pipeline/youtube_upload.py --all --privacy unlisted
+# Dry-run validate both episodes before publishing
+.venv/bin/python pipeline/publish_social.py --all --dry-run
 
-# Upload a single episode directly as Public
-.venv/bin/python pipeline/youtube_upload.py episodes/01-beijing-bus-375 --privacy public
+# Publish all rendered episodes simultaneously to YouTube Shorts + Instagram Reels
+.venv/bin/python pipeline/publish_social.py --all --platforms youtube,instagram --privacy public
+
+# Publish with YouTube set to unlisted for review (Instagram Reels publishes live)
+.venv/bin/python pipeline/publish_social.py --all --platforms youtube,instagram --privacy unlisted
 ```
+
+## Direct YouTube-Only Alternative (`pipeline/youtube_upload.py`)
+If you ever want direct YouTube Data API v3 uploads without Upload-Post, use `pipeline/youtube_upload.py` with `YOUTUBE_ACCESS_TOKEN` or `YOUTUBE_CLIENT_ID` / `YOUTUBE_CLIENT_SECRET` / `YOUTUBE_REFRESH_TOKEN`.

@@ -24,7 +24,7 @@ jobs:
 
       - name: Validate Python pipeline & episode manifests
         run: |
-          python3 -m py_compile pipeline/voice_engine.py pipeline/soundscape_engine.py pipeline/visual_providers.py pipeline/build_episode.py pipeline/qc_video.py pipeline/youtube_upload.py scripts/new_episode.py
+          python3 -m py_compile pipeline/voice_engine.py pipeline/soundscape_engine.py pipeline/visual_providers.py pipeline/build_episode.py pipeline/qc_video.py pipeline/youtube_upload.py pipeline/publish_social.py scripts/new_episode.py
           python3 -c "
           import json, pathlib
           catalog = json.loads(pathlib.Path('stories/catalog.json').read_text())
