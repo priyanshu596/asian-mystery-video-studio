@@ -41,12 +41,8 @@ CHUNK_SIZE = 8 * 1024 * 1024  # 8 MB resumable chunks (multiple of 256 KB)
 
 
 def get_access_token() -> str:
-    """Resolve a valid YouTube OAuth 2.0 Bearer token from env."""
+    """Resolve a valid YouTube OAuth 2.0 Bearer token from env (prefers permanent refresh token)."""
     load_dotenv(REPO_ROOT / ".env")
-
-    direct_token = os.getenv("YOUTUBE_ACCESS_TOKEN", "").strip()
-    if direct_token:
-        return direct_token
 
     client_id = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
     client_secret = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
@@ -55,7 +51,7 @@ def get_access_token() -> str:
     if client_id and client_secret and refresh_token:
         resp = requests.post(
             "https://oauth2.googleapis.com/token",
-            data={
+            json={
                 "client_id": client_id,
                 "client_secret": client_secret,
                 "refresh_token": refresh_token,
@@ -67,9 +63,13 @@ def get_access_token() -> str:
             raise RuntimeError(f"Failed to refresh YouTube OAuth token ({resp.status_code}): {resp.text}")
         return resp.json()["access_token"]
 
+    direct_token = os.getenv("YOUTUBE_ACCESS_TOKEN", "").strip()
+    if direct_token:
+        return direct_token
+
     raise RuntimeError(
-        "No YouTube credentials configured. Set YOUTUBE_ACCESS_TOKEN, or set "
-        "YOUTUBE_CLIENT_ID + YOUTUBE_CLIENT_SECRET + YOUTUBE_REFRESH_TOKEN in .env."
+        "No YouTube credentials configured. Set YOUTUBE_CLIENT_ID + YOUTUBE_CLIENT_SECRET + "
+        "YOUTUBE_REFRESH_TOKEN (permanent), or YOUTUBE_ACCESS_TOKEN."
     )
 
 
