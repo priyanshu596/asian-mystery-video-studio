@@ -264,6 +264,12 @@ def _render_sfx_cue(cue: str, rng: np.random.Generator) -> tuple[np.ndarray, np.
     return w.astype(np.float32), np.roll(w, 240).astype(np.float32)
 
 
+try:
+    from .bgm_composer import render_bgm_track
+except ImportError:
+    from bgm_composer import render_bgm_track
+
+
 def build_soundscape_and_mix(
     episode: dict[str, Any],
     narration_wav: Path,
@@ -272,21 +278,52 @@ def build_soundscape_and_mix(
     audio_dir: Path,
 ) -> tuple[Path, Path]:
     """
-    Synthesizes the full horror soundscape + SFX cues, then mixes with narration using
-    sidechain ducking and EBU R128 loudness normalization (-14 LUFS).
+    Synthesizes the full 3-stem horror audio stack:
+      1. Studio-grade cinematic horror BGM (FluidSynth FluidR3_GM score or custom bgmTrack)
+      2. Subtle sub-bass drone + regional environmental Foley bed
+      3. Frame-accurate horror SFX cues (with 0.32s total silence drop before climax twist)
+    Then mixes with narration using gentle sidechain ducking (keeping BGM vividly audible on
+    smartphone speakers at ~-14 dB under voice, blooming in pauses) and -14 LUFS loudness mastering.
     """
-    theme = episode.get("audio", {}).get("theme", "urban_noir_china")
+    audio_cfg = episode.get("audio", {})
+    theme = audio_cfg.get("theme", "urban_noir_china")
+    custom_bgm = audio_cfg.get("bgmTrack")
+    bgm_gain_db = float(audio_cfg.get("bgmGainDb", -8.0))
     duration_s = (total_duration_ms / 1000.0) + 0.5
     n = int(duration_s * SR)
-    rng = np.random.default_rng(abs(hash(episode["id"])) % (2**32))
+    seed = abs(hash(episode["id"])) % (2**32)
+    rng = np.random.default_rng(seed)
 
+    # 1. Compose & master cinematic horror BGM stem (piano ostinato, music box, strings, ticking pulse)
+    bgm_wav = audio_dir / "bgm.wav"
+    bgm_path = render_bgm_track(
+        duration_s=duration_s,
+        theme=theme,
+        out_wav=bgm_wav,
+        seed=seed,
+        custom_bgm_path=custom_bgm,
+    )
+    if bgm_path and bgm_path.exists():
+        bgm_data, _ = sf.read(bgm_path, dtype="float32")
+        if bgm_data.ndim == 1:
+            bgm_data = np.stack([bgm_data, bgm_data], axis=1)
+        bgm_l = np.zeros(n, dtype=np.float32)
+        bgm_r = np.zeros(n, dtype=np.float32)
+        copy_n = min(n, len(bgm_data))
+        bgm_l[:copy_n] = bgm_data[:copy_n, 0]
+        bgm_r[:copy_n] = bgm_data[:copy_n, 1]
+    else:
+        bgm_l = np.zeros(n, dtype=np.float32)
+        bgm_r = np.zeros(n, dtype=np.float32)
+
+    # 2. Atmospheric sub-drone & regional Foley bed (subtle foundation under the BGM)
     drone_l, drone_r = _synth_drone(duration_s, theme)
     env_l, env_r = _synth_environment(duration_s, theme, rng)
 
-    bed_l = drone_l + env_l
-    bed_r = drone_r + env_r
+    bed_l = bgm_l * 0.92 + (drone_l + env_l) * 0.45
+    bed_r = bgm_r * 0.92 + (drone_r + env_r) * 0.45
 
-    # Place scene-accurate SFX cues (plus 0.32s dead-silence drone dip before silence_drop_boom!)
+    # 3. Frame-accurate SFX cues + total 0.32s dead-silence drop on BGM & bed right before silence_drop_boom!
     sfx_l = np.zeros(n, dtype=np.float32)
     sfx_r = np.zeros(n, dtype=np.float32)
     for scene, timing in zip(episode["scenes"], scene_timings):
@@ -296,8 +333,15 @@ def build_soundscape_and_mix(
         start_idx = int((timing["startMs"] / 1000.0) * SR)
         if cue == "silence_drop_boom" and start_idx < n:
             dip_end = min(n, start_idx + int(0.32 * SR))
-            bed_l[start_idx:dip_end] *= 0.04
-            bed_r[start_idx:dip_end] *= 0.04
+            fade_len = min(int(0.025 * SR), max(1, (dip_end - start_idx) // 4))
+            bed_l[start_idx:dip_end] *= 0.02
+            bed_r[start_idx:dip_end] *= 0.02
+            # Smooth quick recovery ramp after the boom hits
+            rec_end = min(n, dip_end + fade_len)
+            if rec_end > dip_end:
+                ramp = np.linspace(0.02, 1.0, rec_end - dip_end, dtype=np.float32)
+                bed_l[dip_end:rec_end] *= ramp
+                bed_r[dip_end:rec_end] *= ramp
         c_l, c_r = _render_sfx_cue(cue, rng)
         end_idx = min(n, start_idx + len(c_l))
         if start_idx < n:
@@ -305,22 +349,24 @@ def build_soundscape_and_mix(
             sfx_l[start_idx:end_idx] += c_l[:seg]
             sfx_r[start_idx:end_idx] += c_r[:seg]
 
-    # Combine music + environment + SFX into stereo bed
-    score_l = np.clip(bed_l + sfx_l * 0.9, -0.95, 0.95)
-    score_r = np.clip(bed_r + sfx_r * 0.9, -0.95, 0.95)
-    stereo_score = np.stack([score_l, score_r], axis=1)
-
     soundscape_wav = audio_dir / "soundscape.wav"
-    sf.write(soundscape_wav, stereo_score, SR, subtype="PCM_24")
+    sf.write(soundscape_wav, np.stack([np.clip(bed_l, -0.95, 0.95), np.clip(bed_r, -0.95, 0.95)], axis=1), SR, subtype="PCM_24")
+
+    sfx_wav = audio_dir / "sfx.wav"
+    sf.write(sfx_wav, np.stack([np.clip(sfx_l, -0.95, 0.95), np.clip(sfx_r, -0.95, 0.95)], axis=1), SR, subtype="PCM_24")
 
     final_mix_mp3 = audio_dir / "final_mix.mp3"
 
-    # Sidechain ducking: when narrator speaks, score ducks ~7 dB smoothly and blooms in pauses!
+    # 3-stem broadcast mix:
+    # - BGM+ambient sits clearly & engagingly under narration (~-14 dB ratio, phone-speaker friendly)
+    #   with gentle sidechain ducking (ratio 2.4) that blooms cleanly in pauses
+    # - SFX cues punch through cleanly without getting squashed by voice ducking
     filter_complex = (
         "[0:a]asplit=2[voice_mix][voice_sc];"
-        "[1:a]volume=-6dB[bed_pre];"
-        "[bed_pre][voice_sc]sidechaincompress=threshold=0.025:ratio=4.5:attack=40:release=450:makeup=1[bed_ducked];"
-        "[voice_mix][bed_ducked]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,"
+        f"[1:a]volume={bgm_gain_db:.1f}dB[bed_pre];"
+        "[bed_pre][voice_sc]sidechaincompress=threshold=0.03:ratio=2.4:attack=35:release=320:makeup=1[bed_ducked];"
+        "[2:a]volume=-3.5dB[sfx_pre];"
+        "[voice_mix][bed_ducked][sfx_pre]amix=inputs=3:duration=first:dropout_transition=2:normalize=0,"
         "loudnorm=I=-14:TP=-1.5:LRA=9[out]"
     )
 
@@ -328,6 +374,7 @@ def build_soundscape_and_mix(
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-i", str(narration_wav),
         "-i", str(soundscape_wav),
+        "-i", str(sfx_wav),
         "-filter_complex", filter_complex,
         "-map", "[out]",
         "-ar", str(SR),
@@ -341,3 +388,4 @@ def build_soundscape_and_mix(
         raise RuntimeError(f"Audio mix failed: {res.stderr.strip()}")
 
     return soundscape_wav, final_mix_mp3
+
