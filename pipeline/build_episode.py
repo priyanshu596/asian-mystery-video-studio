@@ -94,11 +94,12 @@ def build_episode(episode_json: Path) -> Path:
     )
 
     viral_mode = bool(episode.get("viralMode", False))
-    default_outro = 250 if viral_mode else 1800
+    viral_v2 = bool(episode.get("viralV2", False))
+    default_outro = 180 if (viral_mode or viral_v2) else 1800
     outro_ms = float(episode.get("outroHoldMs", default_outro))
     total_video_ms = total_duration_ms + outro_ms
     total_frames = int(math.ceil((total_video_ms / 1000.0) * FPS))
-    max_words_per_caption = 3 if viral_mode else 4
+    max_words_per_caption = 2 if viral_v2 else (3 if viral_mode else 4)
 
     all_chunks: list[dict] = []
     timeline_scenes: list[dict] = []
@@ -133,6 +134,8 @@ def build_episode(episode_json: Path) -> Path:
                 "atmosphere": scene.get("atmosphere", "fog"),
                 "colorGrade": scene.get("colorGrade", "noir"),
                 "shockCut": bool(scene.get("shockCut", False)),
+                "cctvCam": scene.get("cctvCam"),
+                "callout": scene.get("callout"),
                 "chyron": scene.get("chyron"),
                 "chapterTitle": scene.get("chapterTitle"),
                 "startFrame": start_frame,
@@ -153,8 +156,10 @@ def build_episode(episode_json: Path) -> Path:
         "id": episode["id"],
         "slug": slug,
         "language": episode.get("language", "en"),
-        "viralMode": viral_mode,
+        "viralMode": viral_mode or viral_v2,
+        "viralV2": viral_v2,
         "hookBanner": episode.get("hookBanner", ""),
+        "dreadWords": episode.get("dreadWords", []),
         "title": episode["title"],
         "subtitle": episode.get("subtitle", ""),
         "country": episode.get("country", ""),

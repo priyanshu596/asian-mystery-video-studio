@@ -67,6 +67,8 @@ const EPISODE_COMPOSITIONS: Array<{ id: string; slug: string }> = [
   { id: 'BhangarhFortHI', slug: '06-hi-bhangarh-fort' },
   { id: 'JatingaValleyHI', slug: '07-hi-jatinga-valley' },
   { id: 'FengmenVillageHI', slug: '08-hi-fengmen-village' },
+  { id: 'ShaniwarWadaV2HI', slug: '09-v2-hi-shaniwar-wada' },
+  { id: 'BeijingGhostSubwayV2EN', slug: '10-v2-en-beijing-ghost-subway' },
 ];
 
 export const RemotionRoot: React.FC = () => {

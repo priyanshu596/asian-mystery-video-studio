@@ -1,0 +1,2142 @@
+{
+  "id": "ep10-v2-en-beijing-ghost-subway",
+  "slug": "10-v2-en-beijing-ghost-subway",
+  "language": "en",
+  "viralMode": true,
+  "viralV2": true,
+  "hookBanner": "BEIJING · 3:14 AM · FORBIDDEN STOP",
+  "dreadWords": [
+    "SECRET",
+    "FORBIDDEN",
+    "LOCKED",
+    "SHADOW",
+    "DEAD",
+    "EMPTY",
+    "VANISHED",
+    "STOPPED",
+    "WATCHING",
+    "NEVER",
+    "ALONE"
+  ],
+  "title": "China's Secret Ghost Subway Station",
+  "subtitle": "Beijing Line 1 · Station 101",
+  "country": "China",
+  "region": "Beijing · Line 1 West",
+  "year": "1969",
+  "coordinates": "39.93° N, 116.16° E",
+  "category": "unsolved",
+  "closingQuestion": "Who was standing on the locked platform?",
+  "caseStatus": "RESTRICTED",
+  "accentColor": "#FF3B30",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1274,
+  "durationSeconds": 53.08,
+  "audioTrack": "episodes/10-v2-en-beijing-ghost-subway/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "At 3:14",
+      "startMs": 50.0,
+      "endMs": 435.6,
+      "words": [
+        {
+          "word": "At",
+          "startMs": 50.0,
+          "endMs": 204.2
+        },
+        {
+          "word": "3:14",
+          "startMs": 204.2,
+          "endMs": 435.6
+        }
+      ]
+    },
+    {
+      "text": "AM, what",
+      "startMs": 435.6,
+      "endMs": 990.8,
+      "words": [
+        {
+          "word": "AM,",
+          "startMs": 435.6,
+          "endMs": 682.4
+        },
+        {
+          "word": "what",
+          "startMs": 682.4,
+          "endMs": 990.8
+        }
+      ]
+    },
+    {
+      "text": "happens if",
+      "startMs": 990.8,
+      "endMs": 1684.9,
+      "words": [
+        {
+          "word": "happens",
+          "startMs": 990.8,
+          "endMs": 1530.6
+        },
+        {
+          "word": "if",
+          "startMs": 1530.6,
+          "endMs": 1684.9
+        }
+      ]
+    },
+    {
+      "text": "you stay",
+      "startMs": 1684.9,
+      "endMs": 2224.7,
+      "words": [
+        {
+          "word": "you",
+          "startMs": 1684.9,
+          "endMs": 1916.2
+        },
+        {
+          "word": "stay",
+          "startMs": 1916.2,
+          "endMs": 2224.7
+        }
+      ]
+    },
+    {
+      "text": "on Beijing's",
+      "startMs": 2224.7,
+      "endMs": 2995.8,
+      "words": [
+        {
+          "word": "on",
+          "startMs": 2224.7,
+          "endMs": 2378.9
+        },
+        {
+          "word": "Beijing's",
+          "startMs": 2378.9,
+          "endMs": 2995.8
+        }
+      ]
+    },
+    {
+      "text": "last subway",
+      "startMs": 2995.8,
+      "endMs": 3767.0,
+      "words": [
+        {
+          "word": "last",
+          "startMs": 2995.8,
+          "endMs": 3304.3
+        },
+        {
+          "word": "subway",
+          "startMs": 3304.3,
+          "endMs": 3767.0
+        }
+      ]
+    },
+    {
+      "text": "train past",
+      "startMs": 3767.0,
+      "endMs": 4461.1,
+      "words": [
+        {
+          "word": "train",
+          "startMs": 3767.0,
+          "endMs": 4152.6
+        },
+        {
+          "word": "past",
+          "startMs": 4152.6,
+          "endMs": 4461.1
+        }
+      ]
+    },
+    {
+      "text": "the final",
+      "startMs": 4461.1,
+      "endMs": 5078.0,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 4461.1,
+          "endMs": 4692.4
+        },
+        {
+          "word": "final",
+          "startMs": 4692.4,
+          "endMs": 5078.0
+        }
+      ]
+    },
+    {
+      "text": "stop?",
+      "startMs": 5078.0,
+      "endMs": 5579.2,
+      "words": [
+        {
+          "word": "stop?",
+          "startMs": 5078.0,
+          "endMs": 5579.2
+        }
+      ]
+    },
+    {
+      "text": "Most riders",
+      "startMs": 5709.2,
+      "endMs": 6386.9,
+      "words": [
+        {
+          "word": "Most",
+          "startMs": 5709.2,
+          "endMs": 5980.4
+        },
+        {
+          "word": "riders",
+          "startMs": 5980.4,
+          "endMs": 6386.9
+        }
+      ]
+    },
+    {
+      "text": "think Pingguoyuan",
+      "startMs": 6386.9,
+      "endMs": 7471.4,
+      "words": [
+        {
+          "word": "think",
+          "startMs": 6386.9,
+          "endMs": 6725.9
+        },
+        {
+          "word": "Pingguoyuan",
+          "startMs": 6725.9,
+          "endMs": 7471.4
+        }
+      ]
+    },
+    {
+      "text": "is the",
+      "startMs": 7471.4,
+      "endMs": 7810.2,
+      "words": [
+        {
+          "word": "is",
+          "startMs": 7471.4,
+          "endMs": 7606.9
+        },
+        {
+          "word": "the",
+          "startMs": 7606.9,
+          "endMs": 7810.2
+        }
+      ]
+    },
+    {
+      "text": "end of",
+      "startMs": 7810.2,
+      "endMs": 8149.1,
+      "words": [
+        {
+          "word": "end",
+          "startMs": 7810.2,
+          "endMs": 8013.6
+        },
+        {
+          "word": "of",
+          "startMs": 8013.6,
+          "endMs": 8149.1
+        }
+      ]
+    },
+    {
+      "text": "Line One—but",
+      "startMs": 8149.1,
+      "endMs": 8826.9,
+      "words": [
+        {
+          "word": "Line",
+          "startMs": 8149.1,
+          "endMs": 8420.1
+        },
+        {
+          "word": "One—but",
+          "startMs": 8420.1,
+          "endMs": 8826.9
+        }
+      ]
+    },
+    {
+      "text": "the tracks",
+      "startMs": 8826.9,
+      "endMs": 9436.9,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 8826.9,
+          "endMs": 9030.1
+        },
+        {
+          "word": "tracks",
+          "startMs": 9030.1,
+          "endMs": 9436.9
+        }
+      ]
+    },
+    {
+      "text": "keep going",
+      "startMs": 9436.9,
+      "endMs": 10046.8,
+      "words": [
+        {
+          "word": "keep",
+          "startMs": 9436.9,
+          "endMs": 9707.9
+        },
+        {
+          "word": "going",
+          "startMs": 9707.9,
+          "endMs": 10046.8
+        }
+      ]
+    },
+    {
+      "text": "underground.",
+      "startMs": 10046.8,
+      "endMs": 10961.8,
+      "words": [
+        {
+          "word": "underground.",
+          "startMs": 10046.8,
+          "endMs": 10961.8
+        }
+      ]
+    },
+    {
+      "text": "Built secretly",
+      "startMs": 11091.7,
+      "endMs": 12244.4,
+      "words": [
+        {
+          "word": "Built",
+          "startMs": 11091.7,
+          "endMs": 11535.1
+        },
+        {
+          "word": "secretly",
+          "startMs": 11535.1,
+          "endMs": 12244.4
+        }
+      ]
+    },
+    {
+      "text": "in 1969",
+      "startMs": 12244.4,
+      "endMs": 12776.5,
+      "words": [
+        {
+          "word": "in",
+          "startMs": 12244.4,
+          "endMs": 12421.8
+        },
+        {
+          "word": "1969",
+          "startMs": 12421.8,
+          "endMs": 12776.5
+        }
+      ]
+    },
+    {
+      "text": "as a",
+      "startMs": 12776.5,
+      "endMs": 13042.5,
+      "words": [
+        {
+          "word": "as",
+          "startMs": 12776.5,
+          "endMs": 12953.8
+        },
+        {
+          "word": "a",
+          "startMs": 12953.8,
+          "endMs": 13042.5
+        }
+      ]
+    },
+    {
+      "text": "military bunker",
+      "startMs": 13042.5,
+      "endMs": 14283.9,
+      "words": [
+        {
+          "word": "military",
+          "startMs": 13042.5,
+          "endMs": 13751.8
+        },
+        {
+          "word": "bunker",
+          "startMs": 13751.8,
+          "endMs": 14283.9
+        }
+      ]
+    },
+    {
+      "text": "line, Station",
+      "startMs": 14283.9,
+      "endMs": 15365.7,
+      "words": [
+        {
+          "word": "line,",
+          "startMs": 14283.9,
+          "endMs": 14745.0
+        },
+        {
+          "word": "Station",
+          "startMs": 14745.0,
+          "endMs": 15365.7
+        }
+      ]
+    },
+    {
+      "text": "101 was",
+      "startMs": 15365.7,
+      "endMs": 15897.7,
+      "words": [
+        {
+          "word": "101",
+          "startMs": 15365.7,
+          "endMs": 15631.7
+        },
+        {
+          "word": "was",
+          "startMs": 15631.7,
+          "endMs": 15897.7
+        }
+      ]
+    },
+    {
+      "text": "erased from",
+      "startMs": 15897.7,
+      "endMs": 16784.4,
+      "words": [
+        {
+          "word": "erased",
+          "startMs": 15897.7,
+          "endMs": 16429.7
+        },
+        {
+          "word": "from",
+          "startMs": 16429.7,
+          "endMs": 16784.4
+        }
+      ]
+    },
+    {
+      "text": "every public",
+      "startMs": 16784.4,
+      "endMs": 17759.8,
+      "words": [
+        {
+          "word": "every",
+          "startMs": 16784.4,
+          "endMs": 17227.8
+        },
+        {
+          "word": "public",
+          "startMs": 17227.8,
+          "endMs": 17759.8
+        }
+      ]
+    },
+    {
+      "text": "subway map.",
+      "startMs": 17759.8,
+      "endMs": 18779.5,
+      "words": [
+        {
+          "word": "subway",
+          "startMs": 17759.8,
+          "endMs": 18291.8
+        },
+        {
+          "word": "map.",
+          "startMs": 18291.8,
+          "endMs": 18779.5
+        }
+      ]
+    },
+    {
+      "text": "Its exits",
+      "startMs": 18909.5,
+      "endMs": 19494.8,
+      "words": [
+        {
+          "word": "Its",
+          "startMs": 18909.5,
+          "endMs": 19129.0
+        },
+        {
+          "word": "exits",
+          "startMs": 19129.0,
+          "endMs": 19494.8
+        }
+      ]
+    },
+    {
+      "text": "sit sealed",
+      "startMs": 19494.8,
+      "endMs": 20153.3,
+      "words": [
+        {
+          "word": "sit",
+          "startMs": 19494.8,
+          "endMs": 19714.3
+        },
+        {
+          "word": "sealed",
+          "startMs": 19714.3,
+          "endMs": 20153.3
+        }
+      ]
+    },
+    {
+      "text": "behind heavy",
+      "startMs": 20153.3,
+      "endMs": 20958.1,
+      "words": [
+        {
+          "word": "behind",
+          "startMs": 20153.3,
+          "endMs": 20592.3
+        },
+        {
+          "word": "heavy",
+          "startMs": 20592.3,
+          "endMs": 20958.1
+        }
+      ]
+    },
+    {
+      "text": "steel doors",
+      "startMs": 20958.1,
+      "endMs": 21689.7,
+      "words": [
+        {
+          "word": "steel",
+          "startMs": 20958.1,
+          "endMs": 21323.9
+        },
+        {
+          "word": "doors",
+          "startMs": 21323.9,
+          "endMs": 21689.7
+        }
+      ]
+    },
+    {
+      "text": "deep beneath",
+      "startMs": 21689.7,
+      "endMs": 22494.5,
+      "words": [
+        {
+          "word": "deep",
+          "startMs": 21689.7,
+          "endMs": 21982.4
+        },
+        {
+          "word": "beneath",
+          "startMs": 21982.4,
+          "endMs": 22494.5
+        }
+      ]
+    },
+    {
+      "text": "western Beijing.",
+      "startMs": 22494.5,
+      "endMs": 23701.7,
+      "words": [
+        {
+          "word": "western",
+          "startMs": 22494.5,
+          "endMs": 23006.7
+        },
+        {
+          "word": "Beijing.",
+          "startMs": 23006.7,
+          "endMs": 23701.7
+        }
+      ]
+    },
+    {
+      "text": "Yet night-shift",
+      "startMs": 23831.8,
+      "endMs": 24718.2,
+      "words": [
+        {
+          "word": "Yet",
+          "startMs": 23831.8,
+          "endMs": 24036.3
+        },
+        {
+          "word": "night-shift",
+          "startMs": 24036.3,
+          "endMs": 24718.2
+        }
+      ]
+    },
+    {
+      "text": "workers claim",
+      "startMs": 24718.2,
+      "endMs": 25536.4,
+      "words": [
+        {
+          "word": "workers",
+          "startMs": 24718.2,
+          "endMs": 25195.5
+        },
+        {
+          "word": "claim",
+          "startMs": 25195.5,
+          "endMs": 25536.4
+        }
+      ]
+    },
+    {
+      "text": "empty trains",
+      "startMs": 25536.4,
+      "endMs": 26286.4,
+      "words": [
+        {
+          "word": "empty",
+          "startMs": 25536.4,
+          "endMs": 25877.3
+        },
+        {
+          "word": "trains",
+          "startMs": 25877.3,
+          "endMs": 26286.4
+        }
+      ]
+    },
+    {
+      "text": "still roll",
+      "startMs": 26286.4,
+      "endMs": 26900.0,
+      "words": [
+        {
+          "word": "still",
+          "startMs": 26286.4,
+          "endMs": 26627.3
+        },
+        {
+          "word": "roll",
+          "startMs": 26627.3,
+          "endMs": 26900.0
+        }
+      ]
+    },
+    {
+      "text": "slowly past",
+      "startMs": 26900.0,
+      "endMs": 27581.9,
+      "words": [
+        {
+          "word": "slowly",
+          "startMs": 26900.0,
+          "endMs": 27309.1
+        },
+        {
+          "word": "past",
+          "startMs": 27309.1,
+          "endMs": 27581.9
+        }
+      ]
+    },
+    {
+      "text": "the dark",
+      "startMs": 27581.9,
+      "endMs": 28059.1,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 27581.9,
+          "endMs": 27786.4
+        },
+        {
+          "word": "dark",
+          "startMs": 27786.4,
+          "endMs": 28059.1
+        }
+      ]
+    },
+    {
+      "text": "flickering platform.",
+      "startMs": 28059.1,
+      "endMs": 29456.9,
+      "words": [
+        {
+          "word": "flickering",
+          "startMs": 28059.1,
+          "endMs": 28741.0
+        },
+        {
+          "word": "platform.",
+          "startMs": 28741.0,
+          "endMs": 29456.9
+        }
+      ]
+    },
+    {
+      "text": "One conductor",
+      "startMs": 29586.9,
+      "endMs": 30396.4,
+      "words": [
+        {
+          "word": "One",
+          "startMs": 29586.9,
+          "endMs": 29789.3
+        },
+        {
+          "word": "conductor",
+          "startMs": 29789.3,
+          "endMs": 30396.4
+        }
+      ]
+    },
+    {
+      "text": "swore the",
+      "startMs": 30396.4,
+      "endMs": 30936.0,
+      "words": [
+        {
+          "word": "swore",
+          "startMs": 30396.4,
+          "endMs": 30733.7
+        },
+        {
+          "word": "the",
+          "startMs": 30733.7,
+          "endMs": 30936.0
+        }
+      ]
+    },
+    {
+      "text": "emergency brakes",
+      "startMs": 30936.0,
+      "endMs": 31947.9,
+      "words": [
+        {
+          "word": "emergency",
+          "startMs": 30936.0,
+          "endMs": 31543.1
+        },
+        {
+          "word": "brakes",
+          "startMs": 31543.1,
+          "endMs": 31947.9
+        }
+      ]
+    },
+    {
+      "text": "slammed on",
+      "startMs": 31947.9,
+      "endMs": 32555.0,
+      "words": [
+        {
+          "word": "slammed",
+          "startMs": 31947.9,
+          "endMs": 32420.1
+        },
+        {
+          "word": "on",
+          "startMs": 32420.1,
+          "endMs": 32555.0
+        }
+      ]
+    },
+    {
+      "text": "by themselves",
+      "startMs": 32555.0,
+      "endMs": 33364.5,
+      "words": [
+        {
+          "word": "by",
+          "startMs": 32555.0,
+          "endMs": 32689.9
+        },
+        {
+          "word": "themselves",
+          "startMs": 32689.9,
+          "endMs": 33364.5
+        }
+      ]
+    },
+    {
+      "text": "inside the",
+      "startMs": 33364.5,
+      "endMs": 33971.6,
+      "words": [
+        {
+          "word": "inside",
+          "startMs": 33364.5,
+          "endMs": 33769.2
+        },
+        {
+          "word": "the",
+          "startMs": 33769.2,
+          "endMs": 33971.6
+        }
+      ]
+    },
+    {
+      "text": "pitch-black tunnel.",
+      "startMs": 33971.6,
+      "endMs": 35219.5,
+      "words": [
+        {
+          "word": "pitch-black",
+          "startMs": 33971.6,
+          "endMs": 34646.1
+        },
+        {
+          "word": "tunnel.",
+          "startMs": 34646.1,
+          "endMs": 35219.5
+        }
+      ]
+    },
+    {
+      "text": "When he",
+      "startMs": 35349.5,
+      "endMs": 35701.5,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 35349.5,
+          "endMs": 35584.1
+        },
+        {
+          "word": "he",
+          "startMs": 35584.1,
+          "endMs": 35701.5
+        }
+      ]
+    },
+    {
+      "text": "checked the",
+      "startMs": 35701.5,
+      "endMs": 36288.1,
+      "words": [
+        {
+          "word": "checked",
+          "startMs": 35701.5,
+          "endMs": 36112.1
+        },
+        {
+          "word": "the",
+          "startMs": 36112.1,
+          "endMs": 36288.1
+        }
+      ]
+    },
+    {
+      "text": "platform monitor,",
+      "startMs": 36288.1,
+      "endMs": 37238.4,
+      "words": [
+        {
+          "word": "platform",
+          "startMs": 36288.1,
+          "endMs": 36757.4
+        },
+        {
+          "word": "monitor,",
+          "startMs": 36757.4,
+          "endMs": 37238.4
+        }
+      ]
+    },
+    {
+      "text": "a motionless",
+      "startMs": 37238.4,
+      "endMs": 37883.7,
+      "words": [
+        {
+          "word": "a",
+          "startMs": 37238.4,
+          "endMs": 37297.1
+        },
+        {
+          "word": "motionless",
+          "startMs": 37297.1,
+          "endMs": 37883.7
+        }
+      ]
+    },
+    {
+      "text": "figure was",
+      "startMs": 37883.7,
+      "endMs": 38411.6,
+      "words": [
+        {
+          "word": "figure",
+          "startMs": 37883.7,
+          "endMs": 38235.7
+        },
+        {
+          "word": "was",
+          "startMs": 38235.7,
+          "endMs": 38411.6
+        }
+      ]
+    },
+    {
+      "text": "standing between",
+      "startMs": 38411.6,
+      "endMs": 39291.6,
+      "words": [
+        {
+          "word": "standing",
+          "startMs": 38411.6,
+          "endMs": 38880.9
+        },
+        {
+          "word": "between",
+          "startMs": 38880.9,
+          "endMs": 39291.6
+        }
+      ]
+    },
+    {
+      "text": "the pillars.",
+      "startMs": 39291.6,
+      "endMs": 40024.8,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 39291.6,
+          "endMs": 39467.5
+        },
+        {
+          "word": "pillars.",
+          "startMs": 39467.5,
+          "endMs": 40024.8
+        }
+      ]
+    },
+    {
+      "text": "Every exit",
+      "startMs": 40434.8,
+      "endMs": 40995.2,
+      "words": [
+        {
+          "word": "Every",
+          "startMs": 40434.8,
+          "endMs": 40746.1
+        },
+        {
+          "word": "exit",
+          "startMs": 40746.1,
+          "endMs": 40995.2
+        }
+      ]
+    },
+    {
+      "text": "was locked",
+      "startMs": 40995.2,
+      "endMs": 41555.6,
+      "words": [
+        {
+          "word": "was",
+          "startMs": 40995.2,
+          "endMs": 41182.0
+        },
+        {
+          "word": "locked",
+          "startMs": 41182.0,
+          "endMs": 41555.6
+        }
+      ]
+    },
+    {
+      "text": "from the",
+      "startMs": 41555.6,
+      "endMs": 41991.5,
+      "words": [
+        {
+          "word": "from",
+          "startMs": 41555.6,
+          "endMs": 41804.7
+        },
+        {
+          "word": "the",
+          "startMs": 41804.7,
+          "endMs": 41991.5
+        }
+      ]
+    },
+    {
+      "text": "outside—meaning whoever",
+      "startMs": 41991.5,
+      "endMs": 43299.1,
+      "words": [
+        {
+          "word": "outside—meaning",
+          "startMs": 41991.5,
+          "endMs": 42863.2
+        },
+        {
+          "word": "whoever",
+          "startMs": 42863.2,
+          "endMs": 43299.1
+        }
+      ]
+    },
+    {
+      "text": "stood watching",
+      "startMs": 43299.1,
+      "endMs": 44108.6,
+      "words": [
+        {
+          "word": "stood",
+          "startMs": 43299.1,
+          "endMs": 43610.5
+        },
+        {
+          "word": "watching",
+          "startMs": 43610.5,
+          "endMs": 44108.6
+        }
+      ]
+    },
+    {
+      "text": "him was",
+      "startMs": 44108.6,
+      "endMs": 44482.2,
+      "words": [
+        {
+          "word": "him",
+          "startMs": 44108.6,
+          "endMs": 44295.4
+        },
+        {
+          "word": "was",
+          "startMs": 44295.4,
+          "endMs": 44482.2
+        }
+      ]
+    },
+    {
+      "text": "never supposed",
+      "startMs": 44482.2,
+      "endMs": 45291.7,
+      "words": [
+        {
+          "word": "never",
+          "startMs": 44482.2,
+          "endMs": 44793.5
+        },
+        {
+          "word": "supposed",
+          "startMs": 44793.5,
+          "endMs": 45291.7
+        }
+      ]
+    },
+    {
+      "text": "to be",
+      "startMs": 45291.7,
+      "endMs": 45540.8,
+      "words": [
+        {
+          "word": "to",
+          "startMs": 45291.7,
+          "endMs": 45416.2
+        },
+        {
+          "word": "be",
+          "startMs": 45416.2,
+          "endMs": 45540.8
+        }
+      ]
+    },
+    {
+      "text": "there.",
+      "startMs": 45540.8,
+      "endMs": 46007.8,
+      "words": [
+        {
+          "word": "there.",
+          "startMs": 45540.8,
+          "endMs": 46007.8
+        }
+      ]
+    },
+    {
+      "text": "Today, Beijing",
+      "startMs": 46147.8,
+      "endMs": 47109.7,
+      "words": [
+        {
+          "word": "Today,",
+          "startMs": 46147.8,
+          "endMs": 46599.6
+        },
+        {
+          "word": "Beijing",
+          "startMs": 46599.6,
+          "endMs": 47109.7
+        }
+      ]
+    },
+    {
+      "text": "still guards",
+      "startMs": 47109.7,
+      "endMs": 47911.4,
+      "words": [
+        {
+          "word": "still",
+          "startMs": 47109.7,
+          "endMs": 47474.1
+        },
+        {
+          "word": "guards",
+          "startMs": 47474.1,
+          "endMs": 47911.4
+        }
+      ]
+    },
+    {
+      "text": "the ghost",
+      "startMs": 47911.4,
+      "endMs": 48494.4,
+      "words": [
+        {
+          "word": "the",
+          "startMs": 47911.4,
+          "endMs": 48130.0
+        },
+        {
+          "word": "ghost",
+          "startMs": 48130.0,
+          "endMs": 48494.4
+        }
+      ]
+    },
+    {
+      "text": "stations of",
+      "startMs": 48494.4,
+      "endMs": 49223.1,
+      "words": [
+        {
+          "word": "stations",
+          "startMs": 48494.4,
+          "endMs": 49077.3
+        },
+        {
+          "word": "of",
+          "startMs": 49077.3,
+          "endMs": 49223.1
+        }
+      ]
+    },
+    {
+      "text": "Line One.",
+      "startMs": 49223.1,
+      "endMs": 49915.4,
+      "words": [
+        {
+          "word": "Line",
+          "startMs": 49223.1,
+          "endMs": 49514.6
+        },
+        {
+          "word": "One.",
+          "startMs": 49514.6,
+          "endMs": 49915.4
+        }
+      ]
+    },
+    {
+      "text": "So next",
+      "startMs": 50035.4,
+      "endMs": 50493.0,
+      "words": [
+        {
+          "word": "So",
+          "startMs": 50035.4,
+          "endMs": 50187.9
+        },
+        {
+          "word": "next",
+          "startMs": 50187.9,
+          "endMs": 50493.0
+        }
+      ]
+    },
+    {
+      "text": "time you",
+      "startMs": 50493.0,
+      "endMs": 51027.0,
+      "words": [
+        {
+          "word": "time",
+          "startMs": 50493.0,
+          "endMs": 50798.1
+        },
+        {
+          "word": "you",
+          "startMs": 50798.1,
+          "endMs": 51027.0
+        }
+      ]
+    },
+    {
+      "text": "ride alone,",
+      "startMs": 51027.0,
+      "endMs": 51805.0,
+      "words": [
+        {
+          "word": "ride",
+          "startMs": 51027.0,
+          "endMs": 51332.1
+        },
+        {
+          "word": "alone,",
+          "startMs": 51332.1,
+          "endMs": 51805.0
+        }
+      ]
+    },
+    {
+      "text": "never wonder...",
+      "startMs": 51805.0,
+      "endMs": 52834.7,
+      "words": [
+        {
+          "word": "never",
+          "startMs": 51805.0,
+          "endMs": 52186.3
+        },
+        {
+          "word": "wonder...",
+          "startMs": 52186.3,
+          "endMs": 52834.7
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "shock_hook",
+      "narration": "At 3:14 AM, what happens if you stay on Beijing's last subway train past the final stop?",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAM-101 // LINE 1 WEST",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 136,
+      "startMs": 0.0,
+      "endMs": 5659.2,
+      "words": [
+        {
+          "word": "At",
+          "startMs": 50.0,
+          "endMs": 204.2
+        },
+        {
+          "word": "3:14",
+          "startMs": 204.2,
+          "endMs": 435.6
+        },
+        {
+          "word": "AM,",
+          "startMs": 435.6,
+          "endMs": 682.4
+        },
+        {
+          "word": "what",
+          "startMs": 682.4,
+          "endMs": 990.8
+        },
+        {
+          "word": "happens",
+          "startMs": 990.8,
+          "endMs": 1530.6
+        },
+        {
+          "word": "if",
+          "startMs": 1530.6,
+          "endMs": 1684.9
+        },
+        {
+          "word": "you",
+          "startMs": 1684.9,
+          "endMs": 1916.2
+        },
+        {
+          "word": "stay",
+          "startMs": 1916.2,
+          "endMs": 2224.7
+        },
+        {
+          "word": "on",
+          "startMs": 2224.7,
+          "endMs": 2378.9
+        },
+        {
+          "word": "Beijing's",
+          "startMs": 2378.9,
+          "endMs": 2995.8
+        },
+        {
+          "word": "last",
+          "startMs": 2995.8,
+          "endMs": 3304.3
+        },
+        {
+          "word": "subway",
+          "startMs": 3304.3,
+          "endMs": 3767.0
+        },
+        {
+          "word": "train",
+          "startMs": 3767.0,
+          "endMs": 4152.6
+        },
+        {
+          "word": "past",
+          "startMs": 4152.6,
+          "endMs": 4461.1
+        },
+        {
+          "word": "the",
+          "startMs": 4461.1,
+          "endMs": 4692.4
+        },
+        {
+          "word": "final",
+          "startMs": 4692.4,
+          "endMs": 5078.0
+        },
+        {
+          "word": "stop?",
+          "startMs": 5078.0,
+          "endMs": 5579.2
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "train",
+      "narration": "Most riders think Pingguoyuan is the end of Line One—but the tracks keep going underground.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_right",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAR-06 // EMPTY TRAIN",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 136,
+      "durationInFrames": 129,
+      "startMs": 5659.2,
+      "endMs": 11041.7,
+      "words": [
+        {
+          "word": "Most",
+          "startMs": 5709.2,
+          "endMs": 5980.4
+        },
+        {
+          "word": "riders",
+          "startMs": 5980.4,
+          "endMs": 6386.9
+        },
+        {
+          "word": "think",
+          "startMs": 6386.9,
+          "endMs": 6725.9
+        },
+        {
+          "word": "Pingguoyuan",
+          "startMs": 6725.9,
+          "endMs": 7471.4
+        },
+        {
+          "word": "is",
+          "startMs": 7471.4,
+          "endMs": 7606.9
+        },
+        {
+          "word": "the",
+          "startMs": 7606.9,
+          "endMs": 7810.2
+        },
+        {
+          "word": "end",
+          "startMs": 7810.2,
+          "endMs": 8013.6
+        },
+        {
+          "word": "of",
+          "startMs": 8013.6,
+          "endMs": 8149.1
+        },
+        {
+          "word": "Line",
+          "startMs": 8149.1,
+          "endMs": 8420.1
+        },
+        {
+          "word": "One—but",
+          "startMs": 8420.1,
+          "endMs": 8826.9
+        },
+        {
+          "word": "the",
+          "startMs": 8826.9,
+          "endMs": 9030.1
+        },
+        {
+          "word": "tracks",
+          "startMs": 9030.1,
+          "endMs": 9436.9
+        },
+        {
+          "word": "keep",
+          "startMs": 9436.9,
+          "endMs": 9707.9
+        },
+        {
+          "word": "going",
+          "startMs": 9707.9,
+          "endMs": 10046.8
+        },
+        {
+          "word": "underground.",
+          "startMs": 10046.8,
+          "endMs": 10961.8
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "station_101",
+      "narration": "Built secretly in 1969 as a military bunker line, Station 101 was erased from every public subway map.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "cctvCam": "STATION 101 // RESTRICTED",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 265,
+      "durationInFrames": 188,
+      "startMs": 11041.7,
+      "endMs": 18859.5,
+      "words": [
+        {
+          "word": "Built",
+          "startMs": 11091.7,
+          "endMs": 11535.1
+        },
+        {
+          "word": "secretly",
+          "startMs": 11535.1,
+          "endMs": 12244.4
+        },
+        {
+          "word": "in",
+          "startMs": 12244.4,
+          "endMs": 12421.8
+        },
+        {
+          "word": "1969",
+          "startMs": 12421.8,
+          "endMs": 12776.5
+        },
+        {
+          "word": "as",
+          "startMs": 12776.5,
+          "endMs": 12953.8
+        },
+        {
+          "word": "a",
+          "startMs": 12953.8,
+          "endMs": 13042.5
+        },
+        {
+          "word": "military",
+          "startMs": 13042.5,
+          "endMs": 13751.8
+        },
+        {
+          "word": "bunker",
+          "startMs": 13751.8,
+          "endMs": 14283.9
+        },
+        {
+          "word": "line,",
+          "startMs": 14283.9,
+          "endMs": 14745.0
+        },
+        {
+          "word": "Station",
+          "startMs": 14745.0,
+          "endMs": 15365.7
+        },
+        {
+          "word": "101",
+          "startMs": 15365.7,
+          "endMs": 15631.7
+        },
+        {
+          "word": "was",
+          "startMs": 15631.7,
+          "endMs": 15897.7
+        },
+        {
+          "word": "erased",
+          "startMs": 15897.7,
+          "endMs": 16429.7
+        },
+        {
+          "word": "from",
+          "startMs": 16429.7,
+          "endMs": 16784.4
+        },
+        {
+          "word": "every",
+          "startMs": 16784.4,
+          "endMs": 17227.8
+        },
+        {
+          "word": "public",
+          "startMs": 17227.8,
+          "endMs": 17759.8
+        },
+        {
+          "word": "subway",
+          "startMs": 17759.8,
+          "endMs": 18291.8
+        },
+        {
+          "word": "map.",
+          "startMs": 18291.8,
+          "endMs": 18779.5
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "tunnel",
+      "narration": "Its exits sit sealed behind heavy steel doors deep beneath western Beijing.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "TUNNEL-02 // FLASHLIGHT",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 453,
+      "durationInFrames": 118,
+      "startMs": 18859.5,
+      "endMs": 23781.8,
+      "words": [
+        {
+          "word": "Its",
+          "startMs": 18909.5,
+          "endMs": 19129.0
+        },
+        {
+          "word": "exits",
+          "startMs": 19129.0,
+          "endMs": 19494.8
+        },
+        {
+          "word": "sit",
+          "startMs": 19494.8,
+          "endMs": 19714.3
+        },
+        {
+          "word": "sealed",
+          "startMs": 19714.3,
+          "endMs": 20153.3
+        },
+        {
+          "word": "behind",
+          "startMs": 20153.3,
+          "endMs": 20592.3
+        },
+        {
+          "word": "heavy",
+          "startMs": 20592.3,
+          "endMs": 20958.1
+        },
+        {
+          "word": "steel",
+          "startMs": 20958.1,
+          "endMs": 21323.9
+        },
+        {
+          "word": "doors",
+          "startMs": 21323.9,
+          "endMs": 21689.7
+        },
+        {
+          "word": "deep",
+          "startMs": 21689.7,
+          "endMs": 21982.4
+        },
+        {
+          "word": "beneath",
+          "startMs": 21982.4,
+          "endMs": 22494.5
+        },
+        {
+          "word": "western",
+          "startMs": 22494.5,
+          "endMs": 23006.7
+        },
+        {
+          "word": "Beijing.",
+          "startMs": 23006.7,
+          "endMs": 23701.7
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "empty_car",
+      "narration": "Yet night-shift workers claim empty trains still roll slowly past the dark flickering platform.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAR-06 // 03:14 AM",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 571,
+      "durationInFrames": 138,
+      "startMs": 23781.8,
+      "endMs": 29536.9,
+      "words": [
+        {
+          "word": "Yet",
+          "startMs": 23831.8,
+          "endMs": 24036.3
+        },
+        {
+          "word": "night-shift",
+          "startMs": 24036.3,
+          "endMs": 24718.2
+        },
+        {
+          "word": "workers",
+          "startMs": 24718.2,
+          "endMs": 25195.5
+        },
+        {
+          "word": "claim",
+          "startMs": 25195.5,
+          "endMs": 25536.4
+        },
+        {
+          "word": "empty",
+          "startMs": 25536.4,
+          "endMs": 25877.3
+        },
+        {
+          "word": "trains",
+          "startMs": 25877.3,
+          "endMs": 26286.4
+        },
+        {
+          "word": "still",
+          "startMs": 26286.4,
+          "endMs": 26627.3
+        },
+        {
+          "word": "roll",
+          "startMs": 26627.3,
+          "endMs": 26900.0
+        },
+        {
+          "word": "slowly",
+          "startMs": 26900.0,
+          "endMs": 27309.1
+        },
+        {
+          "word": "past",
+          "startMs": 27309.1,
+          "endMs": 27581.9
+        },
+        {
+          "word": "the",
+          "startMs": 27581.9,
+          "endMs": 27786.4
+        },
+        {
+          "word": "dark",
+          "startMs": 27786.4,
+          "endMs": 28059.1
+        },
+        {
+          "word": "flickering",
+          "startMs": 28059.1,
+          "endMs": 28741.0
+        },
+        {
+          "word": "platform.",
+          "startMs": 28741.0,
+          "endMs": 29456.9
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "tracks",
+      "narration": "One conductor swore the emergency brakes slammed on by themselves inside the pitch-black tunnel.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "drift_left",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAM-101 // TRACK EDGE",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 709,
+      "durationInFrames": 138,
+      "startMs": 29536.9,
+      "endMs": 35299.5,
+      "words": [
+        {
+          "word": "One",
+          "startMs": 29586.9,
+          "endMs": 29789.3
+        },
+        {
+          "word": "conductor",
+          "startMs": 29789.3,
+          "endMs": 30396.4
+        },
+        {
+          "word": "swore",
+          "startMs": 30396.4,
+          "endMs": 30733.7
+        },
+        {
+          "word": "the",
+          "startMs": 30733.7,
+          "endMs": 30936.0
+        },
+        {
+          "word": "emergency",
+          "startMs": 30936.0,
+          "endMs": 31543.1
+        },
+        {
+          "word": "brakes",
+          "startMs": 31543.1,
+          "endMs": 31947.9
+        },
+        {
+          "word": "slammed",
+          "startMs": 31947.9,
+          "endMs": 32420.1
+        },
+        {
+          "word": "on",
+          "startMs": 32420.1,
+          "endMs": 32555.0
+        },
+        {
+          "word": "by",
+          "startMs": 32555.0,
+          "endMs": 32689.9
+        },
+        {
+          "word": "themselves",
+          "startMs": 32689.9,
+          "endMs": 33364.5
+        },
+        {
+          "word": "inside",
+          "startMs": 33364.5,
+          "endMs": 33769.2
+        },
+        {
+          "word": "the",
+          "startMs": 33769.2,
+          "endMs": 33971.6
+        },
+        {
+          "word": "pitch-black",
+          "startMs": 33971.6,
+          "endMs": 34646.1
+        },
+        {
+          "word": "tunnel.",
+          "startMs": 34646.1,
+          "endMs": 35219.5
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "reticle_reveal",
+      "narration": "When he checked the platform monitor, a motionless figure was standing between the pillars.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "cctvCam": "CAM-101 // MOTION DETECTED",
+      "callout": {
+        "xPct": 55,
+        "yPct": 47,
+        "label": "LOOK HERE"
+      },
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 847,
+      "durationInFrames": 116,
+      "startMs": 35299.5,
+      "endMs": 40114.8,
+      "words": [
+        {
+          "word": "When",
+          "startMs": 35349.5,
+          "endMs": 35584.1
+        },
+        {
+          "word": "he",
+          "startMs": 35584.1,
+          "endMs": 35701.5
+        },
+        {
+          "word": "checked",
+          "startMs": 35701.5,
+          "endMs": 36112.1
+        },
+        {
+          "word": "the",
+          "startMs": 36112.1,
+          "endMs": 36288.1
+        },
+        {
+          "word": "platform",
+          "startMs": 36288.1,
+          "endMs": 36757.4
+        },
+        {
+          "word": "monitor,",
+          "startMs": 36757.4,
+          "endMs": 37238.4
+        },
+        {
+          "word": "a",
+          "startMs": 37238.4,
+          "endMs": 37297.1
+        },
+        {
+          "word": "motionless",
+          "startMs": 37297.1,
+          "endMs": 37883.7
+        },
+        {
+          "word": "figure",
+          "startMs": 37883.7,
+          "endMs": 38235.7
+        },
+        {
+          "word": "was",
+          "startMs": 38235.7,
+          "endMs": 38411.6
+        },
+        {
+          "word": "standing",
+          "startMs": 38411.6,
+          "endMs": 38880.9
+        },
+        {
+          "word": "between",
+          "startMs": 38880.9,
+          "endMs": 39291.6
+        },
+        {
+          "word": "the",
+          "startMs": 39291.6,
+          "endMs": 39467.5
+        },
+        {
+          "word": "pillars.",
+          "startMs": 39467.5,
+          "endMs": 40024.8
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "beat": "silence_drop_twist",
+      "narration": "Every exit was locked from the outside—meaning whoever stood watching him was never supposed to be there.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_08.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "cctvCam": "CAM-101 // 4X ZOOM",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 963,
+      "durationInFrames": 143,
+      "startMs": 40114.8,
+      "endMs": 46097.8,
+      "words": [
+        {
+          "word": "Every",
+          "startMs": 40434.8,
+          "endMs": 40746.1
+        },
+        {
+          "word": "exit",
+          "startMs": 40746.1,
+          "endMs": 40995.2
+        },
+        {
+          "word": "was",
+          "startMs": 40995.2,
+          "endMs": 41182.0
+        },
+        {
+          "word": "locked",
+          "startMs": 41182.0,
+          "endMs": 41555.6
+        },
+        {
+          "word": "from",
+          "startMs": 41555.6,
+          "endMs": 41804.7
+        },
+        {
+          "word": "the",
+          "startMs": 41804.7,
+          "endMs": 41991.5
+        },
+        {
+          "word": "outside—meaning",
+          "startMs": 41991.5,
+          "endMs": 42863.2
+        },
+        {
+          "word": "whoever",
+          "startMs": 42863.2,
+          "endMs": 43299.1
+        },
+        {
+          "word": "stood",
+          "startMs": 43299.1,
+          "endMs": 43610.5
+        },
+        {
+          "word": "watching",
+          "startMs": 43610.5,
+          "endMs": 44108.6
+        },
+        {
+          "word": "him",
+          "startMs": 44108.6,
+          "endMs": 44295.4
+        },
+        {
+          "word": "was",
+          "startMs": 44295.4,
+          "endMs": 44482.2
+        },
+        {
+          "word": "never",
+          "startMs": 44482.2,
+          "endMs": 44793.5
+        },
+        {
+          "word": "supposed",
+          "startMs": 44793.5,
+          "endMs": 45291.7
+        },
+        {
+          "word": "to",
+          "startMs": 45291.7,
+          "endMs": 45416.2
+        },
+        {
+          "word": "be",
+          "startMs": 45416.2,
+          "endMs": 45540.8
+        },
+        {
+          "word": "there.",
+          "startMs": 45540.8,
+          "endMs": 46007.8
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "beat": "aftermath",
+      "narration": "Today, Beijing still guards the ghost stations of Line One.",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_09.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "SIGNAL LOST",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 1106,
+      "durationInFrames": 94,
+      "startMs": 46097.8,
+      "endMs": 49985.4,
+      "words": [
+        {
+          "word": "Today,",
+          "startMs": 46147.8,
+          "endMs": 46599.6
+        },
+        {
+          "word": "Beijing",
+          "startMs": 46599.6,
+          "endMs": 47109.7
+        },
+        {
+          "word": "still",
+          "startMs": 47109.7,
+          "endMs": 47474.1
+        },
+        {
+          "word": "guards",
+          "startMs": 47474.1,
+          "endMs": 47911.4
+        },
+        {
+          "word": "the",
+          "startMs": 47911.4,
+          "endMs": 48130.0
+        },
+        {
+          "word": "ghost",
+          "startMs": 48130.0,
+          "endMs": 48494.4
+        },
+        {
+          "word": "stations",
+          "startMs": 48494.4,
+          "endMs": 49077.3
+        },
+        {
+          "word": "of",
+          "startMs": 49077.3,
+          "endMs": 49223.1
+        },
+        {
+          "word": "Line",
+          "startMs": 49223.1,
+          "endMs": 49514.6
+        },
+        {
+          "word": "One.",
+          "startMs": 49514.6,
+          "endMs": 49915.4
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "beat": "loop",
+      "narration": "So next time you ride alone, never wonder...",
+      "image": "episodes/10-v2-en-beijing-ghost-subway/scenes/scene_10.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAM-101 // ARCHIVE",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 1200,
+      "durationInFrames": 74,
+      "startMs": 49985.4,
+      "endMs": 52894.6,
+      "words": [
+        {
+          "word": "So",
+          "startMs": 50035.4,
+          "endMs": 50187.9
+        },
+        {
+          "word": "next",
+          "startMs": 50187.9,
+          "endMs": 50493.0
+        },
+        {
+          "word": "time",
+          "startMs": 50493.0,
+          "endMs": 50798.1
+        },
+        {
+          "word": "you",
+          "startMs": 50798.1,
+          "endMs": 51027.0
+        },
+        {
+          "word": "ride",
+          "startMs": 51027.0,
+          "endMs": 51332.1
+        },
+        {
+          "word": "alone,",
+          "startMs": 51332.1,
+          "endMs": 51805.0
+        },
+        {
+          "word": "never",
+          "startMs": 51805.0,
+          "endMs": 52186.3
+        },
+        {
+          "word": "wonder...",
+          "startMs": 52186.3,
+          "endMs": 52834.7
+        }
+      ]
+    }
+  ]
+}

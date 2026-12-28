@@ -197,6 +197,56 @@ def _render_sfx_cue(cue: str, rng: np.random.Generator) -> tuple[np.ndarray, np.
         sig = (noise * swell * 0.22 + tone).astype(np.float32)
         return sig, sig
 
+    if cue == "whoosh_cut":
+        dur = 0.42
+        n = int(dur * SR)
+        t = np.linspace(0, dur, n, endpoint=False)
+        noise = _bandpass(_pink_noise(n, rng), 350.0, 3800.0)
+        env = np.sin(np.pi * t / dur) ** 1.6
+        sig = (noise * env * 0.30).astype(np.float32)
+        return sig, np.roll(sig, 120).astype(np.float32)
+
+    if cue == "cctv_static":
+        dur = 0.36
+        n = int(dur * SR)
+        t = np.linspace(0, dur, n, endpoint=False)
+        burst = _bandpass(rng.standard_normal(n).astype(np.float32), 1200.0, 7200.0)
+        hum = np.sin(2 * np.pi * 60.0 * t) * 0.25
+        env = np.exp(-t * 6.0) * (0.6 + 0.4 * np.sin(2 * np.pi * 45 * t))
+        sig = ((burst * 0.28 + hum * 0.14) * env).astype(np.float32)
+        return sig, np.roll(sig, 90).astype(np.float32)
+
+    if cue == "accelerating_heartbeat":
+        dur = 4.2
+        n = int(dur * SR)
+        out = np.zeros(n, dtype=np.float64)
+        # Accelerates from ~75 BPM -> 135 BPM for peak climax dread
+        beat_times = [0.0, 0.22, 0.85, 1.06, 1.58, 1.78, 2.22, 2.40, 2.78, 2.94, 3.28, 3.43, 3.74, 3.88]
+        for idx_b, bt0 in enumerate(beat_times):
+            start = int(bt0 * SR)
+            blen = int(0.18 * SR)
+            if start + blen < n:
+                bt = np.linspace(0, 0.18, blen, endpoint=False)
+                amp = 0.32 + 0.022 * idx_b
+                pulse = np.sin(2 * np.pi * (62 * np.exp(-bt * 6) + 34) * bt) * np.exp(-bt * 15)
+                out[start : start + blen] += pulse * amp
+        return out.astype(np.float32), out.astype(np.float32)
+
+    if cue == "silence_drop_boom":
+        # 0.35s eerie breath then massive cinema sub-boom slam
+        dur = 2.4
+        n = int(dur * SR)
+        t = np.linspace(0, dur, n, endpoint=False)
+        out = np.zeros(n, dtype=np.float64)
+        hit_idx = int(0.32 * SR)
+        rem = n - hit_idx
+        th = np.linspace(0, dur - 0.32, rem, endpoint=False)
+        freq = 105.0 * np.exp(-th * 2.5) + 30.0
+        phase = 2 * np.pi * np.cumsum(freq) / SR
+        env = np.exp(-th * 1.7) * np.minimum(1.0, th / 0.010)
+        out[hit_idx:] = (np.sin(phase) * 0.78 + np.tanh(np.sin(phase * 1.5) * 1.8) * 0.22) * env * 0.52
+        return out.astype(np.float32), out.astype(np.float32)
+
     if cue == "final_sting":
         dur = 3.4
         n = int(dur * SR)
@@ -236,15 +286,19 @@ def build_soundscape_and_mix(
     bed_l = drone_l + env_l
     bed_r = drone_r + env_r
 
-    # Place scene-accurate SFX cues
+    # Place scene-accurate SFX cues (plus 0.32s dead-silence drone dip before silence_drop_boom!)
     sfx_l = np.zeros(n, dtype=np.float32)
     sfx_r = np.zeros(n, dtype=np.float32)
     for scene, timing in zip(episode["scenes"], scene_timings):
         cue = scene.get("sfxCue")
         if not cue:
             continue
-        c_l, c_r = _render_sfx_cue(cue, rng)
         start_idx = int((timing["startMs"] / 1000.0) * SR)
+        if cue == "silence_drop_boom" and start_idx < n:
+            dip_end = min(n, start_idx + int(0.32 * SR))
+            bed_l[start_idx:dip_end] *= 0.04
+            bed_r[start_idx:dip_end] *= 0.04
+        c_l, c_r = _render_sfx_cue(cue, rng)
         end_idx = min(n, start_idx + len(c_l))
         if start_idx < n:
             seg = end_idx - start_idx

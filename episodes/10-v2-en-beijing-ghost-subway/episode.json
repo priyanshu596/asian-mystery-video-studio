@@ -1,0 +1,161 @@
+{
+  "id": "ep10-v2-en-beijing-ghost-subway",
+  "slug": "10-v2-en-beijing-ghost-subway",
+  "language": "en",
+  "viralMode": true,
+  "viralV2": true,
+  "hookBanner": "BEIJING · 3:14 AM · FORBIDDEN STOP",
+  "dreadWords": [
+    "SECRET",
+    "FORBIDDEN",
+    "LOCKED",
+    "SHADOW",
+    "DEAD",
+    "EMPTY",
+    "VANISHED",
+    "STOPPED",
+    "WATCHING",
+    "NEVER",
+    "ALONE"
+  ],
+  "title": "China's Secret Ghost Subway Station",
+  "subtitle": "Beijing Line 1 · Station 101",
+  "country": "China",
+  "region": "Beijing · Line 1 West",
+  "year": "1969",
+  "coordinates": "39.93° N, 116.16° E",
+  "category": "unsolved",
+  "caseStatus": "RESTRICTED",
+  "closingQuestion": "Who was standing on the locked platform?",
+  "accentColor": "#FF3B30",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 160,
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "am_onyx",
+    "kokoroSpeed": 1.08
+  },
+  "audio": {
+    "theme": "urban_noir_china"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "shock_hook",
+      "cctvCam": "CAM-101 // LINE 1 WEST",
+      "narration": "At 3:14 AM, what happens if you stay on Beijing's last subway train past the final stop?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_02",
+      "beat": "train",
+      "cctvCam": "CAR-06 // EMPTY TRAIN",
+      "narration": "Most riders think Pingguoyuan is the end of Line One—but the tracks keep going underground.",
+      "cameraMotion": "whip_pan_right",
+      "atmosphere": "fog",
+      "sfxCue": "whoosh_cut",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_03",
+      "beat": "station_101",
+      "cctvCam": "STATION 101 // RESTRICTED",
+      "narration": "Built secretly in 1969 as a military bunker line, Station 101 was erased from every public subway map.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "sfxCue": "cctv_static",
+      "shockCut": true,
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_04",
+      "beat": "tunnel",
+      "cctvCam": "TUNNEL-02 // FLASHLIGHT",
+      "narration": "Its exits sit sealed behind heavy steel doors deep beneath western Beijing.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "whoosh_cut",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_05",
+      "beat": "empty_car",
+      "cctvCam": "CAR-06 // 03:14 AM",
+      "narration": "Yet night-shift workers claim empty trains still roll slowly past the dark flickering platform.",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "sfxCue": "accelerating_heartbeat",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_06",
+      "beat": "tracks",
+      "cctvCam": "CAM-101 // TRACK EDGE",
+      "narration": "One conductor swore the emergency brakes slammed on by themselves inside the pitch-black tunnel.",
+      "cameraMotion": "drift_left",
+      "atmosphere": "fog",
+      "sfxCue": "whoosh_cut",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_07",
+      "beat": "reticle_reveal",
+      "cctvCam": "CAM-101 // MOTION DETECTED",
+      "callout": {
+        "xPct": 55,
+        "yPct": 47,
+        "label": "LOOK HERE"
+      },
+      "narration": "When he checked the platform monitor, a motionless figure was standing between the pillars.",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "sfxCue": "cctv_static",
+      "shockCut": true,
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 90
+    },
+    {
+      "id": "scene_08",
+      "beat": "silence_drop_twist",
+      "cctvCam": "CAM-101 // 4X ZOOM",
+      "narration": "Every exit was locked from the outside—meaning whoever stood watching him was never supposed to be there.",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "silence_drop_boom",
+      "shockCut": true,
+      "leadSilenceMs": 320,
+      "tailSilenceMs": 90
+    },
+    {
+      "id": "scene_09",
+      "beat": "aftermath",
+      "cctvCam": "SIGNAL LOST",
+      "narration": "Today, Beijing still guards the ghost stations of Line One.",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 70
+    },
+    {
+      "id": "scene_10",
+      "beat": "loop",
+      "cctvCam": "CAM-101 // ARCHIVE",
+      "narration": "So next time you ride alone, never wonder...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 60
+    }
+  ]
+}

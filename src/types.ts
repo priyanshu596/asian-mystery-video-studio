@@ -24,6 +24,12 @@ export type CameraMotion =
 
 export type AtmosphereType = 'fog' | 'rain' | 'snow' | 'dust' | 'none';
 
+export interface ReticleCallout {
+  xPct: number;
+  yPct: number;
+  label: string;
+}
+
 export interface TimelineScene {
   id: string;
   beat: string;
@@ -34,6 +40,8 @@ export interface TimelineScene {
   atmosphere: AtmosphereType;
   colorGrade?: string;
   shockCut?: boolean;
+  cctvCam?: string | null;
+  callout?: ReticleCallout | null;
   chyron?: string | null;
   chapterTitle?: string | null;
   startFrame: number;
@@ -48,7 +56,9 @@ export interface EpisodeTimeline {
   slug: string;
   language?: 'en' | 'hi';
   viralMode?: boolean;
+  viralV2?: boolean;
   hookBanner?: string;
+  dreadWords?: string[];
   title: string;
   subtitle: string;
   country: string;

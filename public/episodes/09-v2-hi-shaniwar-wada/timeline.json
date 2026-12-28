@@ -1,0 +1,2257 @@
+{
+  "id": "ep09-v2-hi-shaniwar-wada",
+  "slug": "09-v2-hi-shaniwar-wada",
+  "language": "hi",
+  "viralMode": true,
+  "viralV2": true,
+  "hookBanner": "पुणे · रात 3:12 · असली रहस्य",
+  "dreadWords": [
+    "अचानक",
+    "चीख",
+    "सन्नाटा",
+    "साया",
+    "खून",
+    "कत्ल",
+    "बंद",
+    "डरावनी",
+    "गायब",
+    "बचाओ",
+    "काका"
+  ],
+  "title": "पूर्णिमा की रात यहाँ कौन चीखता है?",
+  "subtitle": "शनिवार वाड़ा, पुणे, भारत",
+  "country": "India",
+  "region": "Pune · Maharashtra",
+  "year": "1773",
+  "coordinates": "18.52° N, 73.86° E",
+  "category": "historical_horror",
+  "closingQuestion": "क्या आप पूर्णिमा की रात यहाँ रुकेंगे?",
+  "caseStatus": "HAUNTED",
+  "accentColor": "#FF3B30",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1252,
+  "durationSeconds": 52.17,
+  "audioTrack": "episodes/09-v2-hi-shaniwar-wada/audio/final_mix.mp3",
+  "captions": [
+    {
+      "text": "रात के",
+      "startMs": 138.8,
+      "endMs": 597.5,
+      "words": [
+        {
+          "word": "रात",
+          "startMs": 138.8,
+          "endMs": 458.8
+        },
+        {
+          "word": "के",
+          "startMs": 469.5,
+          "endMs": 597.5
+        }
+      ]
+    },
+    {
+      "text": "तीन बजकर",
+      "startMs": 608.1,
+      "endMs": 1269.6,
+      "words": [
+        {
+          "word": "तीन",
+          "startMs": 608.1,
+          "endMs": 874.8
+        },
+        {
+          "word": "बजकर",
+          "startMs": 885.5,
+          "endMs": 1269.6
+        }
+      ]
+    },
+    {
+      "text": "बारह मिनट",
+      "startMs": 1269.6,
+      "endMs": 1920.3,
+      "words": [
+        {
+          "word": "बारह",
+          "startMs": 1269.6,
+          "endMs": 1600.3
+        },
+        {
+          "word": "मिनट",
+          "startMs": 1600.3,
+          "endMs": 1920.3
+        }
+      ]
+    },
+    {
+      "text": "पुणे के",
+      "startMs": 2738.3,
+      "endMs": 3122.2,
+      "words": [
+        {
+          "word": "पुणे",
+          "startMs": 2738.3,
+          "endMs": 2962.2
+        },
+        {
+          "word": "के",
+          "startMs": 2962.2,
+          "endMs": 3122.2
+        }
+      ]
+    },
+    {
+      "text": "इस बंद",
+      "startMs": 3186.3,
+      "endMs": 3602.3,
+      "words": [
+        {
+          "word": "इस",
+          "startMs": 3186.3,
+          "endMs": 3367.6
+        },
+        {
+          "word": "बंद",
+          "startMs": 3367.6,
+          "endMs": 3602.3
+        }
+      ]
+    },
+    {
+      "text": "किले के",
+      "startMs": 3623.6,
+      "endMs": 4039.7,
+      "words": [
+        {
+          "word": "किले",
+          "startMs": 3623.6,
+          "endMs": 3879.7
+        },
+        {
+          "word": "के",
+          "startMs": 3890.4,
+          "endMs": 4039.7
+        }
+      ]
+    },
+    {
+      "text": "अंदर अचानक",
+      "startMs": 4039.7,
+      "endMs": 4839.7,
+      "words": [
+        {
+          "word": "अंदर",
+          "startMs": 4039.7,
+          "endMs": 4370.4
+        },
+        {
+          "word": "अचानक",
+          "startMs": 4413.0,
+          "endMs": 4839.7
+        }
+      ]
+    },
+    {
+      "text": "चीखें क्यों",
+      "startMs": 4850.4,
+      "endMs": 5415.7,
+      "words": [
+        {
+          "word": "चीखें",
+          "startMs": 4850.4,
+          "endMs": 5191.8
+        },
+        {
+          "word": "क्यों",
+          "startMs": 5191.8,
+          "endMs": 5415.7
+        }
+      ]
+    },
+    {
+      "text": "गूँजती हैं",
+      "startMs": 5415.8,
+      "endMs": 6525.2,
+      "words": [
+        {
+          "word": "गूँजती",
+          "startMs": 5415.8,
+          "endMs": 5863.9
+        },
+        {
+          "word": "हैं",
+          "startMs": 5863.9,
+          "endMs": 6525.2
+        }
+      ]
+    },
+    {
+      "text": "सूरज डूबते",
+      "startMs": 6741.9,
+      "endMs": 7522.9,
+      "words": [
+        {
+          "word": "सूरज",
+          "startMs": 6741.9,
+          "endMs": 7137.6
+        },
+        {
+          "word": "डूबते",
+          "startMs": 7137.6,
+          "endMs": 7522.9
+        }
+      ]
+    },
+    {
+      "text": "ही शनिवार",
+      "startMs": 7522.9,
+      "endMs": 8178.9,
+      "words": [
+        {
+          "word": "ही",
+          "startMs": 7522.9,
+          "endMs": 7668.6
+        },
+        {
+          "word": "शनिवार",
+          "startMs": 7668.6,
+          "endMs": 8178.9
+        }
+      ]
+    },
+    {
+      "text": "वाड़ा के",
+      "startMs": 8178.9,
+      "endMs": 8637.0,
+      "words": [
+        {
+          "word": "वाड़ा",
+          "startMs": 8178.9,
+          "endMs": 8480.9
+        },
+        {
+          "word": "के",
+          "startMs": 8480.9,
+          "endMs": 8637.0
+        }
+      ]
+    },
+    {
+      "text": "भारी लोहे",
+      "startMs": 8637.0,
+      "endMs": 9261.8,
+      "words": [
+        {
+          "word": "भारी",
+          "startMs": 8637.0,
+          "endMs": 8959.9
+        },
+        {
+          "word": "लोहे",
+          "startMs": 9001.5,
+          "endMs": 9261.8
+        }
+      ]
+    },
+    {
+      "text": "के दरवाज़े",
+      "startMs": 9272.2,
+      "endMs": 9876.1,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 9272.2,
+          "endMs": 9397.1
+        },
+        {
+          "word": "दरवाज़े",
+          "startMs": 9407.5,
+          "endMs": 9876.1
+        }
+      ]
+    },
+    {
+      "text": "बंद कर",
+      "startMs": 9876.1,
+      "endMs": 10313.5,
+      "words": [
+        {
+          "word": "बंद",
+          "startMs": 9876.1,
+          "endMs": 10115.6
+        },
+        {
+          "word": "कर",
+          "startMs": 10136.5,
+          "endMs": 10313.5
+        }
+      ]
+    },
+    {
+      "text": "दिए जाते",
+      "startMs": 10313.5,
+      "endMs": 10834.1,
+      "words": [
+        {
+          "word": "दिए",
+          "startMs": 10313.5,
+          "endMs": 10521.8
+        },
+        {
+          "word": "जाते",
+          "startMs": 10542.5,
+          "endMs": 10834.1
+        }
+      ]
+    },
+    {
+      "text": "हैं",
+      "startMs": 10886.2,
+      "endMs": 11500.6,
+      "words": [
+        {
+          "word": "हैं",
+          "startMs": 10886.2,
+          "endMs": 11500.6
+        }
+      ]
+    },
+    {
+      "text": "1773 में",
+      "startMs": 11726.5,
+      "endMs": 13640.1,
+      "words": [
+        {
+          "word": "1773",
+          "startMs": 11726.5,
+          "endMs": 13398.0
+        },
+        {
+          "word": "में",
+          "startMs": 13398.0,
+          "endMs": 13640.1
+        }
+      ]
+    },
+    {
+      "text": "इसी महल",
+      "startMs": 13674.7,
+      "endMs": 14251.0,
+      "words": [
+        {
+          "word": "इसी",
+          "startMs": 13674.7,
+          "endMs": 13939.8
+        },
+        {
+          "word": "महल",
+          "startMs": 13951.3,
+          "endMs": 14251.0
+        }
+      ]
+    },
+    {
+      "text": "के अंदर",
+      "startMs": 14343.3,
+      "endMs": 14827.4,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 14343.3,
+          "endMs": 14458.6
+        },
+        {
+          "word": "अंदर",
+          "startMs": 14470.0,
+          "endMs": 14827.4
+        }
+      ]
+    },
+    {
+      "text": "तेरह साल",
+      "startMs": 14827.4,
+      "endMs": 15507.6,
+      "words": [
+        {
+          "word": "तेरह",
+          "startMs": 14827.4,
+          "endMs": 15184.8
+        },
+        {
+          "word": "साल",
+          "startMs": 15184.8,
+          "endMs": 15507.6
+        }
+      ]
+    },
+    {
+      "text": "के युवा",
+      "startMs": 15553.7,
+      "endMs": 15991.7,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 15553.7,
+          "endMs": 15680.5
+        },
+        {
+          "word": "युवा",
+          "startMs": 15680.5,
+          "endMs": 15991.7
+        }
+      ]
+    },
+    {
+      "text": "पेशवा नारायणराव",
+      "startMs": 15991.7,
+      "endMs": 17144.5,
+      "words": [
+        {
+          "word": "पेशवा",
+          "startMs": 15991.7,
+          "endMs": 16418.3
+        },
+        {
+          "word": "नारायणराव",
+          "startMs": 16418.3,
+          "endMs": 17144.5
+        }
+      ]
+    },
+    {
+      "text": "का बेरहमी",
+      "startMs": 17144.5,
+      "endMs": 17697.8,
+      "words": [
+        {
+          "word": "का",
+          "startMs": 17144.5,
+          "endMs": 17305.9
+        },
+        {
+          "word": "बेरहमी",
+          "startMs": 17305.9,
+          "endMs": 17697.8
+        }
+      ]
+    },
+    {
+      "text": "से कत्ल",
+      "startMs": 17709.3,
+      "endMs": 18216.5,
+      "words": [
+        {
+          "word": "से",
+          "startMs": 17709.3,
+          "endMs": 17882.2
+        },
+        {
+          "word": "कत्ल",
+          "startMs": 17882.2,
+          "endMs": 18216.5
+        }
+      ]
+    },
+    {
+      "text": "हुआ था",
+      "startMs": 18216.5,
+      "endMs": 18746.8,
+      "words": [
+        {
+          "word": "हुआ",
+          "startMs": 18216.5,
+          "endMs": 18470.1
+        },
+        {
+          "word": "था",
+          "startMs": 18493.2,
+          "endMs": 18746.8
+        }
+      ]
+    },
+    {
+      "text": "जान बचाने",
+      "startMs": 18971.4,
+      "endMs": 19744.8,
+      "words": [
+        {
+          "word": "जान",
+          "startMs": 18971.4,
+          "endMs": 19289.9
+        },
+        {
+          "word": "बचाने",
+          "startMs": 19289.9,
+          "endMs": 19744.8
+        }
+      ]
+    },
+    {
+      "text": "के लिए",
+      "startMs": 19744.8,
+      "endMs": 20176.9,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 19744.8,
+          "endMs": 19915.4
+        },
+        {
+          "word": "लिए",
+          "startMs": 19938.1,
+          "endMs": 20176.9
+        }
+      ]
+    },
+    {
+      "text": "वह इन्हीं",
+      "startMs": 20177.0,
+      "endMs": 20779.8,
+      "words": [
+        {
+          "word": "वह",
+          "startMs": 20177.0,
+          "endMs": 20427.2
+        },
+        {
+          "word": "इन्हीं",
+          "startMs": 20461.3,
+          "endMs": 20779.8
+        }
+      ]
+    },
+    {
+      "text": "पत्थर की",
+      "startMs": 20779.8,
+      "endMs": 21348.4,
+      "words": [
+        {
+          "word": "पत्थर",
+          "startMs": 20779.8,
+          "endMs": 21189.1
+        },
+        {
+          "word": "की",
+          "startMs": 21189.1,
+          "endMs": 21348.4
+        }
+      ]
+    },
+    {
+      "text": "सीढ़ियों पर",
+      "startMs": 21348.4,
+      "endMs": 21996.7,
+      "words": [
+        {
+          "word": "सीढ़ियों",
+          "startMs": 21348.4,
+          "endMs": 21814.7
+        },
+        {
+          "word": "पर",
+          "startMs": 21814.7,
+          "endMs": 21996.7
+        }
+      ]
+    },
+    {
+      "text": "भागे थे",
+      "startMs": 21996.7,
+      "endMs": 22644.9,
+      "words": [
+        {
+          "word": "भागे",
+          "startMs": 21996.7,
+          "endMs": 22337.8
+        },
+        {
+          "word": "थे",
+          "startMs": 22349.2,
+          "endMs": 22644.9
+        }
+      ]
+    },
+    {
+      "text": "लेकिन उस",
+      "startMs": 22871.1,
+      "endMs": 23529.9,
+      "words": [
+        {
+          "word": "लेकिन",
+          "startMs": 22871.1,
+          "endMs": 23264.0
+        },
+        {
+          "word": "उस",
+          "startMs": 23356.5,
+          "endMs": 23529.9
+        }
+      ]
+    },
+    {
+      "text": "रात महल",
+      "startMs": 23529.9,
+      "endMs": 24119.3,
+      "words": [
+        {
+          "word": "रात",
+          "startMs": 23529.9,
+          "endMs": 23818.8
+        },
+        {
+          "word": "महल",
+          "startMs": 23818.9,
+          "endMs": 24119.3
+        }
+      ]
+    },
+    {
+      "text": "के हर",
+      "startMs": 24223.4,
+      "endMs": 24500.7,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 24223.4,
+          "endMs": 24304.3
+        },
+        {
+          "word": "हर",
+          "startMs": 24304.3,
+          "endMs": 24500.7
+        }
+      ]
+    },
+    {
+      "text": "दरवाज़े पर",
+      "startMs": 24500.7,
+      "endMs": 25252.0,
+      "words": [
+        {
+          "word": "दरवाज़े",
+          "startMs": 24500.7,
+          "endMs": 25044.0
+        },
+        {
+          "word": "पर",
+          "startMs": 25044.0,
+          "endMs": 25252.0
+        }
+      ]
+    },
+    {
+      "text": "सन्नाटा था",
+      "startMs": 25252.0,
+      "endMs": 26095.8,
+      "words": [
+        {
+          "word": "सन्नाटा",
+          "startMs": 25252.0,
+          "endMs": 25806.8
+        },
+        {
+          "word": "था",
+          "startMs": 25806.8,
+          "endMs": 26095.8
+        }
+      ]
+    },
+    {
+      "text": "और कोई",
+      "startMs": 26257.6,
+      "endMs": 26766.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 26257.6,
+          "endMs": 26419.3
+        },
+        {
+          "word": "कोई",
+          "startMs": 26454.0,
+          "endMs": 26766.2
+        }
+      ]
+    },
+    {
+      "text": "मदद के",
+      "startMs": 26789.2,
+      "endMs": 27274.7,
+      "words": [
+        {
+          "word": "मदद",
+          "startMs": 26789.2,
+          "endMs": 27089.7
+        },
+        {
+          "word": "के",
+          "startMs": 27135.9,
+          "endMs": 27274.7
+        }
+      ]
+    },
+    {
+      "text": "लिए नहीं",
+      "startMs": 27309.4,
+      "endMs": 27771.7,
+      "words": [
+        {
+          "word": "लिए",
+          "startMs": 27309.4,
+          "endMs": 27482.7
+        },
+        {
+          "word": "नहीं",
+          "startMs": 27482.7,
+          "endMs": 27771.7
+        }
+      ]
+    },
+    {
+      "text": "आया",
+      "startMs": 27771.7,
+      "endMs": 28072.1,
+      "words": [
+        {
+          "word": "आया",
+          "startMs": 27771.7,
+          "endMs": 28072.1
+        }
+      ]
+    },
+    {
+      "text": "आसपास रहने",
+      "startMs": 28296.8,
+      "endMs": 29138.1,
+      "words": [
+        {
+          "word": "आसपास",
+          "startMs": 28296.8,
+          "endMs": 28842.5
+        },
+        {
+          "word": "रहने",
+          "startMs": 28842.5,
+          "endMs": 29138.1
+        }
+      ]
+    },
+    {
+      "text": "वाले लोग",
+      "startMs": 29138.2,
+      "endMs": 29729.4,
+      "words": [
+        {
+          "word": "वाले",
+          "startMs": 29138.2,
+          "endMs": 29433.8
+        },
+        {
+          "word": "लोग",
+          "startMs": 29456.5,
+          "endMs": 29729.4
+        }
+      ]
+    },
+    {
+      "text": "कहते हैं",
+      "startMs": 29729.4,
+      "endMs": 30388.9,
+      "words": [
+        {
+          "word": "कहते",
+          "startMs": 29729.4,
+          "endMs": 30116.0
+        },
+        {
+          "word": "हैं",
+          "startMs": 30127.4,
+          "endMs": 30388.9
+        }
+      ]
+    },
+    {
+      "text": "हर पूर्णिमा",
+      "startMs": 30639.0,
+      "endMs": 31344.0,
+      "words": [
+        {
+          "word": "हर",
+          "startMs": 30639.0,
+          "endMs": 30809.6
+        },
+        {
+          "word": "पूर्णिमा",
+          "startMs": 30821.0,
+          "endMs": 31344.0
+        }
+      ]
+    },
+    {
+      "text": "की रात",
+      "startMs": 31344.0,
+      "endMs": 31810.2,
+      "words": [
+        {
+          "word": "की",
+          "startMs": 31344.0,
+          "endMs": 31480.4
+        },
+        {
+          "word": "रात",
+          "startMs": 31514.6,
+          "endMs": 31810.2
+        }
+      ]
+    },
+    {
+      "text": "यहाँ हवा",
+      "startMs": 31844.2,
+      "endMs": 32480.9,
+      "words": [
+        {
+          "word": "यहाँ",
+          "startMs": 31844.2,
+          "endMs": 32185.3
+        },
+        {
+          "word": "हवा",
+          "startMs": 32185.3,
+          "endMs": 32480.9
+        }
+      ]
+    },
+    {
+      "text": "अचानक ठंडी",
+      "startMs": 32537.8,
+      "endMs": 33322.3,
+      "words": [
+        {
+          "word": "अचानक",
+          "startMs": 32537.8,
+          "endMs": 32969.8
+        },
+        {
+          "word": "ठंडी",
+          "startMs": 32969.8,
+          "endMs": 33322.3
+        }
+      ]
+    },
+    {
+      "text": "हो जाती",
+      "startMs": 33322.3,
+      "endMs": 33811.2,
+      "words": [
+        {
+          "word": "हो",
+          "startMs": 33322.3,
+          "endMs": 33470.2
+        },
+        {
+          "word": "जाती",
+          "startMs": 33481.6,
+          "endMs": 33811.2
+        }
+      ]
+    },
+    {
+      "text": "है",
+      "startMs": 33811.2,
+      "endMs": 34095.4,
+      "words": [
+        {
+          "word": "है",
+          "startMs": 33811.2,
+          "endMs": 34095.4
+        }
+      ]
+    },
+    {
+      "text": "और इस",
+      "startMs": 34319.9,
+      "endMs": 34774.0,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 34319.9,
+          "endMs": 34456.1
+        },
+        {
+          "word": "इस",
+          "startMs": 34569.6,
+          "endMs": 34774.0
+        }
+      ]
+    },
+    {
+      "text": "खाली गलियारे",
+      "startMs": 34796.7,
+      "endMs": 35602.9,
+      "words": [
+        {
+          "word": "खाली",
+          "startMs": 34796.7,
+          "endMs": 35091.9
+        },
+        {
+          "word": "गलियारे",
+          "startMs": 35091.9,
+          "endMs": 35602.9
+        }
+      ]
+    },
+    {
+      "text": "के आखिरी",
+      "startMs": 35614.3,
+      "endMs": 36261.5,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 35614.3,
+          "endMs": 35773.2
+        },
+        {
+          "word": "आखिरी",
+          "startMs": 35852.7,
+          "endMs": 36261.5
+        }
+      ]
+    },
+    {
+      "text": "कोने में",
+      "startMs": 36261.5,
+      "endMs": 36783.8,
+      "words": [
+        {
+          "word": "कोने",
+          "startMs": 36261.5,
+          "endMs": 36579.3
+        },
+        {
+          "word": "में",
+          "startMs": 36579.3,
+          "endMs": 36783.8
+        }
+      ]
+    },
+    {
+      "text": "एक अजीब",
+      "startMs": 36851.9,
+      "endMs": 37499.0,
+      "words": [
+        {
+          "word": "एक",
+          "startMs": 36851.9,
+          "endMs": 37067.6
+        },
+        {
+          "word": "अजीब",
+          "startMs": 37067.6,
+          "endMs": 37499.0
+        }
+      ]
+    },
+    {
+      "text": "साया दिखाई",
+      "startMs": 37499.0,
+      "endMs": 38203.0,
+      "words": [
+        {
+          "word": "साया",
+          "startMs": 37499.0,
+          "endMs": 37862.4
+        },
+        {
+          "word": "दिखाई",
+          "startMs": 37862.4,
+          "endMs": 38203.0
+        }
+      ]
+    },
+    {
+      "text": "देता है",
+      "startMs": 38203.0,
+      "endMs": 38850.2,
+      "words": [
+        {
+          "word": "देता",
+          "startMs": 38203.0,
+          "endMs": 38555.0
+        },
+        {
+          "word": "है",
+          "startMs": 38555.0,
+          "endMs": 38850.2
+        }
+      ]
+    },
+    {
+      "text": "और अचानक",
+      "startMs": 39354.3,
+      "endMs": 39987.4,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 39354.3,
+          "endMs": 39478.6
+        },
+        {
+          "word": "अचानक",
+          "startMs": 39535.2,
+          "endMs": 39987.4
+        }
+      ]
+    },
+    {
+      "text": "सन्नाटे को",
+      "startMs": 39987.4,
+      "endMs": 40677.0,
+      "words": [
+        {
+          "word": "सन्नाटे",
+          "startMs": 39987.4,
+          "endMs": 40530.0
+        },
+        {
+          "word": "को",
+          "startMs": 40530.0,
+          "endMs": 40677.0
+        }
+      ]
+    },
+    {
+      "text": "चीरती हुई",
+      "startMs": 40710.9,
+      "endMs": 41389.1,
+      "words": [
+        {
+          "word": "चीरती",
+          "startMs": 40710.9,
+          "endMs": 41151.7
+        },
+        {
+          "word": "हुई",
+          "startMs": 41151.8,
+          "endMs": 41389.1
+        }
+      ]
+    },
+    {
+      "text": "वही एक",
+      "startMs": 41400.5,
+      "endMs": 42010.9,
+      "words": [
+        {
+          "word": "वही",
+          "startMs": 41400.5,
+          "endMs": 41717.0
+        },
+        {
+          "word": "एक",
+          "startMs": 41807.5,
+          "endMs": 42010.9
+        }
+      ]
+    },
+    {
+      "text": "आवाज़ गूँजती",
+      "startMs": 42078.8,
+      "endMs": 43017.1,
+      "words": [
+        {
+          "word": "आवाज़",
+          "startMs": 42078.8,
+          "endMs": 42553.5
+        },
+        {
+          "word": "गूँजती",
+          "startMs": 42553.6,
+          "endMs": 43017.1
+        }
+      ]
+    },
+    {
+      "text": "है काका",
+      "startMs": 43017.1,
+      "endMs": 43740.6,
+      "words": [
+        {
+          "word": "है",
+          "startMs": 43017.1,
+          "endMs": 43243.2
+        },
+        {
+          "word": "काका",
+          "startMs": 43356.2,
+          "endMs": 43740.6
+        }
+      ]
+    },
+    {
+      "text": "मुझे बचाओ",
+      "startMs": 43864.9,
+      "endMs": 44667.6,
+      "words": [
+        {
+          "word": "मुझे",
+          "startMs": 43864.9,
+          "endMs": 44170.2
+        },
+        {
+          "word": "बचाओ",
+          "startMs": 44170.2,
+          "endMs": 44667.6
+        }
+      ]
+    },
+    {
+      "text": "ढाई सौ",
+      "startMs": 44913.0,
+      "endMs": 45497.6,
+      "words": [
+        {
+          "word": "ढाई",
+          "startMs": 44913.0,
+          "endMs": 45234.0
+        },
+        {
+          "word": "सौ",
+          "startMs": 45234.0,
+          "endMs": 45497.6
+        }
+      ]
+    },
+    {
+      "text": "साल बाद",
+      "startMs": 45497.6,
+      "endMs": 46139.5,
+      "words": [
+        {
+          "word": "साल",
+          "startMs": 45497.6,
+          "endMs": 45807.1
+        },
+        {
+          "word": "बाद",
+          "startMs": 45807.1,
+          "endMs": 46139.5
+        }
+      ]
+    },
+    {
+      "text": "भी गार्ड्स",
+      "startMs": 46139.5,
+      "endMs": 46804.3,
+      "words": [
+        {
+          "word": "भी",
+          "startMs": 46139.5,
+          "endMs": 46357.2
+        },
+        {
+          "word": "गार्ड्स",
+          "startMs": 46357.2,
+          "endMs": 46804.3
+        }
+      ]
+    },
+    {
+      "text": "रात को",
+      "startMs": 46804.3,
+      "endMs": 47297.2,
+      "words": [
+        {
+          "word": "रात",
+          "startMs": 46804.3,
+          "endMs": 47102.3
+        },
+        {
+          "word": "को",
+          "startMs": 47102.4,
+          "endMs": 47297.2
+        }
+      ]
+    },
+    {
+      "text": "इस हिस्से",
+      "startMs": 47343.1,
+      "endMs": 47893.2,
+      "words": [
+        {
+          "word": "इस",
+          "startMs": 47343.1,
+          "endMs": 47538.0
+        },
+        {
+          "word": "हिस्से",
+          "startMs": 47549.4,
+          "endMs": 47893.2
+        }
+      ]
+    },
+    {
+      "text": "के पास",
+      "startMs": 47893.2,
+      "endMs": 48374.8,
+      "words": [
+        {
+          "word": "के",
+          "startMs": 47893.2,
+          "endMs": 48042.3
+        },
+        {
+          "word": "पास",
+          "startMs": 48042.3,
+          "endMs": 48374.8
+        }
+      ]
+    },
+    {
+      "text": "अकेले नहीं",
+      "startMs": 48409.1,
+      "endMs": 49085.3,
+      "words": [
+        {
+          "word": "अकेले",
+          "startMs": 48409.1,
+          "endMs": 48810.3
+        },
+        {
+          "word": "नहीं",
+          "startMs": 48821.7,
+          "endMs": 49085.3
+        }
+      ]
+    },
+    {
+      "text": "जाते",
+      "startMs": 49085.3,
+      "endMs": 49521.0,
+      "words": [
+        {
+          "word": "जाते",
+          "startMs": 49085.3,
+          "endMs": 49521.0
+        }
+      ]
+    },
+    {
+      "text": "इसीलिए आज",
+      "startMs": 49746.5,
+      "endMs": 50607.6,
+      "words": [
+        {
+          "word": "इसीलिए",
+          "startMs": 49746.5,
+          "endMs": 50217.3
+        },
+        {
+          "word": "आज",
+          "startMs": 50320.6,
+          "endMs": 50607.6
+        }
+      ]
+    },
+    {
+      "text": "भी लोग",
+      "startMs": 50607.6,
+      "endMs": 51101.4,
+      "words": [
+        {
+          "word": "भी",
+          "startMs": 50607.6,
+          "endMs": 50802.9
+        },
+        {
+          "word": "लोग",
+          "startMs": 50802.9,
+          "endMs": 51101.4
+        }
+      ]
+    },
+    {
+      "text": "डरते हैं",
+      "startMs": 51101.4,
+      "endMs": 51675.6,
+      "words": [
+        {
+          "word": "डरते",
+          "startMs": 51101.4,
+          "endMs": 51480.4
+        },
+        {
+          "word": "हैं",
+          "startMs": 51480.4,
+          "endMs": 51675.6
+        }
+      ]
+    },
+    {
+      "text": "कि",
+      "startMs": 51675.6,
+      "endMs": 51939.7,
+      "words": [
+        {
+          "word": "कि",
+          "startMs": 51675.6,
+          "endMs": 51939.7
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "shock_hook",
+      "narration": "रात के तीन बजकर बारह मिनट... पुणे के इस बंद किले के अंदर अचानक चीखें क्यों गूँजती हैं?",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_01.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAM-04 // SHANIWAR WADA",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 0,
+      "durationInFrames": 159,
+      "startMs": 0.0,
+      "endMs": 6605.2,
+      "words": [
+        {
+          "word": "रात",
+          "startMs": 138.8,
+          "endMs": 458.8
+        },
+        {
+          "word": "के",
+          "startMs": 469.5,
+          "endMs": 597.5
+        },
+        {
+          "word": "तीन",
+          "startMs": 608.1,
+          "endMs": 874.8
+        },
+        {
+          "word": "बजकर",
+          "startMs": 885.5,
+          "endMs": 1269.6
+        },
+        {
+          "word": "बारह",
+          "startMs": 1269.6,
+          "endMs": 1600.3
+        },
+        {
+          "word": "मिनट",
+          "startMs": 1600.3,
+          "endMs": 1920.3
+        },
+        {
+          "word": "पुणे",
+          "startMs": 2738.3,
+          "endMs": 2962.2
+        },
+        {
+          "word": "के",
+          "startMs": 2962.2,
+          "endMs": 3122.2
+        },
+        {
+          "word": "इस",
+          "startMs": 3186.3,
+          "endMs": 3367.6
+        },
+        {
+          "word": "बंद",
+          "startMs": 3367.6,
+          "endMs": 3602.3
+        },
+        {
+          "word": "किले",
+          "startMs": 3623.6,
+          "endMs": 3879.7
+        },
+        {
+          "word": "के",
+          "startMs": 3890.4,
+          "endMs": 4039.7
+        },
+        {
+          "word": "अंदर",
+          "startMs": 4039.7,
+          "endMs": 4370.4
+        },
+        {
+          "word": "अचानक",
+          "startMs": 4413.0,
+          "endMs": 4839.7
+        },
+        {
+          "word": "चीखें",
+          "startMs": 4850.4,
+          "endMs": 5191.8
+        },
+        {
+          "word": "क्यों",
+          "startMs": 5191.8,
+          "endMs": 5415.7
+        },
+        {
+          "word": "गूँजती",
+          "startMs": 5415.8,
+          "endMs": 5863.9
+        },
+        {
+          "word": "हैं",
+          "startMs": 5863.9,
+          "endMs": 6525.2
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "beat": "place",
+      "narration": "सूरज डूबते ही शनिवार वाड़ा के भारी लोहे के दरवाज़े बंद कर दिए जाते हैं।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_02.jpg",
+      "video": null,
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "GATE-01 // DILLI DARWAZA",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 159,
+      "durationInFrames": 119,
+      "startMs": 6605.2,
+      "endMs": 11580.6,
+      "words": [
+        {
+          "word": "सूरज",
+          "startMs": 6741.9,
+          "endMs": 7137.6
+        },
+        {
+          "word": "डूबते",
+          "startMs": 7137.6,
+          "endMs": 7522.9
+        },
+        {
+          "word": "ही",
+          "startMs": 7522.9,
+          "endMs": 7668.6
+        },
+        {
+          "word": "शनिवार",
+          "startMs": 7668.6,
+          "endMs": 8178.9
+        },
+        {
+          "word": "वाड़ा",
+          "startMs": 8178.9,
+          "endMs": 8480.9
+        },
+        {
+          "word": "के",
+          "startMs": 8480.9,
+          "endMs": 8637.0
+        },
+        {
+          "word": "भारी",
+          "startMs": 8637.0,
+          "endMs": 8959.9
+        },
+        {
+          "word": "लोहे",
+          "startMs": 9001.5,
+          "endMs": 9261.8
+        },
+        {
+          "word": "के",
+          "startMs": 9272.2,
+          "endMs": 9397.1
+        },
+        {
+          "word": "दरवाज़े",
+          "startMs": 9407.5,
+          "endMs": 9876.1
+        },
+        {
+          "word": "बंद",
+          "startMs": 9876.1,
+          "endMs": 10115.6
+        },
+        {
+          "word": "कर",
+          "startMs": 10136.5,
+          "endMs": 10313.5
+        },
+        {
+          "word": "दिए",
+          "startMs": 10313.5,
+          "endMs": 10521.8
+        },
+        {
+          "word": "जाते",
+          "startMs": 10542.5,
+          "endMs": 10834.1
+        },
+        {
+          "word": "हैं",
+          "startMs": 10886.2,
+          "endMs": 11500.6
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "beat": "pov_enter",
+      "narration": "1773 में इसी महल के अंदर तेरह साल के युवा पेशवा नारायणराव का बेरहमी से कत्ल हुआ था।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_03.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "cctvCam": "GUARD-POV // FULL MOON",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 278,
+      "durationInFrames": 174,
+      "startMs": 11580.6,
+      "endMs": 18826.8,
+      "words": [
+        {
+          "word": "1773",
+          "startMs": 11726.5,
+          "endMs": 13398.0
+        },
+        {
+          "word": "में",
+          "startMs": 13398.0,
+          "endMs": 13640.1
+        },
+        {
+          "word": "इसी",
+          "startMs": 13674.7,
+          "endMs": 13939.8
+        },
+        {
+          "word": "महल",
+          "startMs": 13951.3,
+          "endMs": 14251.0
+        },
+        {
+          "word": "के",
+          "startMs": 14343.3,
+          "endMs": 14458.6
+        },
+        {
+          "word": "अंदर",
+          "startMs": 14470.0,
+          "endMs": 14827.4
+        },
+        {
+          "word": "तेरह",
+          "startMs": 14827.4,
+          "endMs": 15184.8
+        },
+        {
+          "word": "साल",
+          "startMs": 15184.8,
+          "endMs": 15507.6
+        },
+        {
+          "word": "के",
+          "startMs": 15553.7,
+          "endMs": 15680.5
+        },
+        {
+          "word": "युवा",
+          "startMs": 15680.5,
+          "endMs": 15991.7
+        },
+        {
+          "word": "पेशवा",
+          "startMs": 15991.7,
+          "endMs": 16418.3
+        },
+        {
+          "word": "नारायणराव",
+          "startMs": 16418.3,
+          "endMs": 17144.5
+        },
+        {
+          "word": "का",
+          "startMs": 17144.5,
+          "endMs": 17305.9
+        },
+        {
+          "word": "बेरहमी",
+          "startMs": 17305.9,
+          "endMs": 17697.8
+        },
+        {
+          "word": "से",
+          "startMs": 17709.3,
+          "endMs": 17882.2
+        },
+        {
+          "word": "कत्ल",
+          "startMs": 17882.2,
+          "endMs": 18216.5
+        },
+        {
+          "word": "हुआ",
+          "startMs": 18216.5,
+          "endMs": 18470.1
+        },
+        {
+          "word": "था",
+          "startMs": 18493.2,
+          "endMs": 18746.8
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "beat": "stairs",
+      "narration": "जान बचाने के लिए वह इन्हीं पत्थर की सीढ़ियों पर भागे थे।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_04.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "GUARD-FLASH // ARCH 02",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 452,
+      "durationInFrames": 93,
+      "startMs": 18826.8,
+      "endMs": 22724.9,
+      "words": [
+        {
+          "word": "जान",
+          "startMs": 18971.4,
+          "endMs": 19289.9
+        },
+        {
+          "word": "बचाने",
+          "startMs": 19289.9,
+          "endMs": 19744.8
+        },
+        {
+          "word": "के",
+          "startMs": 19744.8,
+          "endMs": 19915.4
+        },
+        {
+          "word": "लिए",
+          "startMs": 19938.1,
+          "endMs": 20176.9
+        },
+        {
+          "word": "वह",
+          "startMs": 20177.0,
+          "endMs": 20427.2
+        },
+        {
+          "word": "इन्हीं",
+          "startMs": 20461.3,
+          "endMs": 20779.8
+        },
+        {
+          "word": "पत्थर",
+          "startMs": 20779.8,
+          "endMs": 21189.1
+        },
+        {
+          "word": "की",
+          "startMs": 21189.1,
+          "endMs": 21348.4
+        },
+        {
+          "word": "सीढ़ियों",
+          "startMs": 21348.4,
+          "endMs": 21814.7
+        },
+        {
+          "word": "पर",
+          "startMs": 21814.7,
+          "endMs": 21996.7
+        },
+        {
+          "word": "भागे",
+          "startMs": 21996.7,
+          "endMs": 22337.8
+        },
+        {
+          "word": "थे",
+          "startMs": 22349.2,
+          "endMs": 22644.9
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "beat": "gate_lock",
+      "narration": "लेकिन उस रात महल के हर दरवाज़े पर सन्नाटा था और कोई मदद के लिए नहीं आया।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_05.jpg",
+      "video": null,
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAM-01 // PERIMETER",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 545,
+      "durationInFrames": 131,
+      "startMs": 22724.9,
+      "endMs": 28152.2,
+      "words": [
+        {
+          "word": "लेकिन",
+          "startMs": 22871.1,
+          "endMs": 23264.0
+        },
+        {
+          "word": "उस",
+          "startMs": 23356.5,
+          "endMs": 23529.9
+        },
+        {
+          "word": "रात",
+          "startMs": 23529.9,
+          "endMs": 23818.8
+        },
+        {
+          "word": "महल",
+          "startMs": 23818.9,
+          "endMs": 24119.3
+        },
+        {
+          "word": "के",
+          "startMs": 24223.4,
+          "endMs": 24304.3
+        },
+        {
+          "word": "हर",
+          "startMs": 24304.3,
+          "endMs": 24500.7
+        },
+        {
+          "word": "दरवाज़े",
+          "startMs": 24500.7,
+          "endMs": 25044.0
+        },
+        {
+          "word": "पर",
+          "startMs": 25044.0,
+          "endMs": 25252.0
+        },
+        {
+          "word": "सन्नाटा",
+          "startMs": 25252.0,
+          "endMs": 25806.8
+        },
+        {
+          "word": "था",
+          "startMs": 25806.8,
+          "endMs": 26095.8
+        },
+        {
+          "word": "और",
+          "startMs": 26257.6,
+          "endMs": 26419.3
+        },
+        {
+          "word": "कोई",
+          "startMs": 26454.0,
+          "endMs": 26766.2
+        },
+        {
+          "word": "मदद",
+          "startMs": 26789.2,
+          "endMs": 27089.7
+        },
+        {
+          "word": "के",
+          "startMs": 27135.9,
+          "endMs": 27274.7
+        },
+        {
+          "word": "लिए",
+          "startMs": 27309.4,
+          "endMs": 27482.7
+        },
+        {
+          "word": "नहीं",
+          "startMs": 27482.7,
+          "endMs": 27771.7
+        },
+        {
+          "word": "आया",
+          "startMs": 27771.7,
+          "endMs": 28072.1
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "beat": "fountain",
+      "narration": "आसपास रहने वाले लोग कहते हैं—हर पूर्णिमा की रात यहाँ हवा अचानक ठंडी हो जाती है।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_06.jpg",
+      "video": null,
+      "cameraMotion": "drift_right",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "GUARD-POV // COURTYARD",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 676,
+      "durationInFrames": 144,
+      "startMs": 28152.2,
+      "endMs": 34175.4,
+      "words": [
+        {
+          "word": "आसपास",
+          "startMs": 28296.8,
+          "endMs": 28842.5
+        },
+        {
+          "word": "रहने",
+          "startMs": 28842.5,
+          "endMs": 29138.1
+        },
+        {
+          "word": "वाले",
+          "startMs": 29138.2,
+          "endMs": 29433.8
+        },
+        {
+          "word": "लोग",
+          "startMs": 29456.5,
+          "endMs": 29729.4
+        },
+        {
+          "word": "कहते",
+          "startMs": 29729.4,
+          "endMs": 30116.0
+        },
+        {
+          "word": "हैं",
+          "startMs": 30127.4,
+          "endMs": 30388.9
+        },
+        {
+          "word": "हर",
+          "startMs": 30639.0,
+          "endMs": 30809.6
+        },
+        {
+          "word": "पूर्णिमा",
+          "startMs": 30821.0,
+          "endMs": 31344.0
+        },
+        {
+          "word": "की",
+          "startMs": 31344.0,
+          "endMs": 31480.4
+        },
+        {
+          "word": "रात",
+          "startMs": 31514.6,
+          "endMs": 31810.2
+        },
+        {
+          "word": "यहाँ",
+          "startMs": 31844.2,
+          "endMs": 32185.3
+        },
+        {
+          "word": "हवा",
+          "startMs": 32185.3,
+          "endMs": 32480.9
+        },
+        {
+          "word": "अचानक",
+          "startMs": 32537.8,
+          "endMs": 32969.8
+        },
+        {
+          "word": "ठंडी",
+          "startMs": 32969.8,
+          "endMs": 33322.3
+        },
+        {
+          "word": "हो",
+          "startMs": 33322.3,
+          "endMs": 33470.2
+        },
+        {
+          "word": "जाती",
+          "startMs": 33481.6,
+          "endMs": 33811.2
+        },
+        {
+          "word": "है",
+          "startMs": 33811.2,
+          "endMs": 34095.4
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "beat": "reticle_reveal",
+      "narration": "और इस खाली गलियारे के आखिरी कोने में एक अजीब साया दिखाई देता है।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_07.jpg",
+      "video": null,
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "cctvCam": "CAM-04 // MOTION ALERT",
+      "callout": {
+        "xPct": 76,
+        "yPct": 40,
+        "label": "यहाँ देखो"
+      },
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 820,
+      "durationInFrames": 115,
+      "startMs": 34175.4,
+      "endMs": 38940.2,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 34319.9,
+          "endMs": 34456.1
+        },
+        {
+          "word": "इस",
+          "startMs": 34569.6,
+          "endMs": 34774.0
+        },
+        {
+          "word": "खाली",
+          "startMs": 34796.7,
+          "endMs": 35091.9
+        },
+        {
+          "word": "गलियारे",
+          "startMs": 35091.9,
+          "endMs": 35602.9
+        },
+        {
+          "word": "के",
+          "startMs": 35614.3,
+          "endMs": 35773.2
+        },
+        {
+          "word": "आखिरी",
+          "startMs": 35852.7,
+          "endMs": 36261.5
+        },
+        {
+          "word": "कोने",
+          "startMs": 36261.5,
+          "endMs": 36579.3
+        },
+        {
+          "word": "में",
+          "startMs": 36579.3,
+          "endMs": 36783.8
+        },
+        {
+          "word": "एक",
+          "startMs": 36851.9,
+          "endMs": 37067.6
+        },
+        {
+          "word": "अजीब",
+          "startMs": 37067.6,
+          "endMs": 37499.0
+        },
+        {
+          "word": "साया",
+          "startMs": 37499.0,
+          "endMs": 37862.4
+        },
+        {
+          "word": "दिखाई",
+          "startMs": 37862.4,
+          "endMs": 38203.0
+        },
+        {
+          "word": "देता",
+          "startMs": 38203.0,
+          "endMs": 38555.0
+        },
+        {
+          "word": "है",
+          "startMs": 38555.0,
+          "endMs": 38850.2
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "beat": "silence_drop_twist",
+      "narration": "और अचानक सन्नाटे को चीरती हुई वही एक आवाज़ गूँजती है—काका, मुझे बचाओ!",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_08.jpg",
+      "video": null,
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": true,
+      "cctvCam": "CAM-04 // 4X ZOOM",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 935,
+      "durationInFrames": 139,
+      "startMs": 38940.2,
+      "endMs": 44767.6,
+      "words": [
+        {
+          "word": "और",
+          "startMs": 39354.3,
+          "endMs": 39478.6
+        },
+        {
+          "word": "अचानक",
+          "startMs": 39535.2,
+          "endMs": 39987.4
+        },
+        {
+          "word": "सन्नाटे",
+          "startMs": 39987.4,
+          "endMs": 40530.0
+        },
+        {
+          "word": "को",
+          "startMs": 40530.0,
+          "endMs": 40677.0
+        },
+        {
+          "word": "चीरती",
+          "startMs": 40710.9,
+          "endMs": 41151.7
+        },
+        {
+          "word": "हुई",
+          "startMs": 41151.8,
+          "endMs": 41389.1
+        },
+        {
+          "word": "वही",
+          "startMs": 41400.5,
+          "endMs": 41717.0
+        },
+        {
+          "word": "एक",
+          "startMs": 41807.5,
+          "endMs": 42010.9
+        },
+        {
+          "word": "आवाज़",
+          "startMs": 42078.8,
+          "endMs": 42553.5
+        },
+        {
+          "word": "गूँजती",
+          "startMs": 42553.6,
+          "endMs": 43017.1
+        },
+        {
+          "word": "है",
+          "startMs": 43017.1,
+          "endMs": 43243.2
+        },
+        {
+          "word": "काका",
+          "startMs": 43356.2,
+          "endMs": 43740.6
+        },
+        {
+          "word": "मुझे",
+          "startMs": 43864.9,
+          "endMs": 44170.2
+        },
+        {
+          "word": "बचाओ",
+          "startMs": 44170.2,
+          "endMs": 44667.6
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "beat": "aftermath",
+      "narration": "ढाई सौ साल बाद भी गार्ड्स रात को इस हिस्से के पास अकेले नहीं जाते।",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_09.jpg",
+      "video": null,
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "dust",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "SIGNAL LOST",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 1074,
+      "durationInFrames": 116,
+      "startMs": 44767.6,
+      "endMs": 49601.0,
+      "words": [
+        {
+          "word": "ढाई",
+          "startMs": 44913.0,
+          "endMs": 45234.0
+        },
+        {
+          "word": "सौ",
+          "startMs": 45234.0,
+          "endMs": 45497.6
+        },
+        {
+          "word": "साल",
+          "startMs": 45497.6,
+          "endMs": 45807.1
+        },
+        {
+          "word": "बाद",
+          "startMs": 45807.1,
+          "endMs": 46139.5
+        },
+        {
+          "word": "भी",
+          "startMs": 46139.5,
+          "endMs": 46357.2
+        },
+        {
+          "word": "गार्ड्स",
+          "startMs": 46357.2,
+          "endMs": 46804.3
+        },
+        {
+          "word": "रात",
+          "startMs": 46804.3,
+          "endMs": 47102.3
+        },
+        {
+          "word": "को",
+          "startMs": 47102.4,
+          "endMs": 47297.2
+        },
+        {
+          "word": "इस",
+          "startMs": 47343.1,
+          "endMs": 47538.0
+        },
+        {
+          "word": "हिस्से",
+          "startMs": 47549.4,
+          "endMs": 47893.2
+        },
+        {
+          "word": "के",
+          "startMs": 47893.2,
+          "endMs": 48042.3
+        },
+        {
+          "word": "पास",
+          "startMs": 48042.3,
+          "endMs": 48374.8
+        },
+        {
+          "word": "अकेले",
+          "startMs": 48409.1,
+          "endMs": 48810.3
+        },
+        {
+          "word": "नहीं",
+          "startMs": 48821.7,
+          "endMs": 49085.3
+        },
+        {
+          "word": "जाते",
+          "startMs": 49085.3,
+          "endMs": 49521.0
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "beat": "loop",
+      "narration": "इसीलिए आज भी लोग डरते हैं कि...",
+      "image": "episodes/09-v2-hi-shaniwar-wada/scenes/scene_10.jpg",
+      "video": null,
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "colorGrade": "noir",
+      "shockCut": false,
+      "cctvCam": "CAM-04 // ARCHIVE",
+      "callout": null,
+      "chyron": null,
+      "chapterTitle": null,
+      "startFrame": 1190,
+      "durationInFrames": 62,
+      "startMs": 49601.0,
+      "endMs": 51999.7,
+      "words": [
+        {
+          "word": "इसीलिए",
+          "startMs": 49746.5,
+          "endMs": 50217.3
+        },
+        {
+          "word": "आज",
+          "startMs": 50320.6,
+          "endMs": 50607.6
+        },
+        {
+          "word": "भी",
+          "startMs": 50607.6,
+          "endMs": 50802.9
+        },
+        {
+          "word": "लोग",
+          "startMs": 50802.9,
+          "endMs": 51101.4
+        },
+        {
+          "word": "डरते",
+          "startMs": 51101.4,
+          "endMs": 51480.4
+        },
+        {
+          "word": "हैं",
+          "startMs": 51480.4,
+          "endMs": 51675.6
+        },
+        {
+          "word": "कि",
+          "startMs": 51675.6,
+          "endMs": 51939.7
+        }
+      ]
+    }
+  ]
+}

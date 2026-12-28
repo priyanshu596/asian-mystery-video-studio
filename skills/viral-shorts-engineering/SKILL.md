@@ -33,6 +33,24 @@ Based on 2026 YouTube Shorts algorithm mechanics (Stayed-to-Watch %, Average Vie
 - AIR 18,000-channel data: **30–50 character curiosity titles** outperform long titles on mobile Shorts feed & Browse.
 - Include primary keyword once in title, twice naturally in description, spoken in the first 3 seconds, **3–5 tightly relevant hashtags**, `.srt` closed captions, and a debate-sparking **first comment**.
 
-## 7. Multilingual Reach (English + Hindi)
+## 7. Multilingual Reach & Channel Discipline
 - **English Shorts**: Global high-RPM mystery audience (US, UK, India, SE Asia, Australia).
 - **Hindi Shorts**: Massive high-velocity Indian Shorts audience — use natural spoken Hindustani/Hindi (punchy, conversational, spine-chilling — never stiff textbook Hindi!).
+- **Single-Language Discipline**: Do not mix Hindi and English long-term on the same brand-new channel; pick one primary language per channel so the YouTube Shorts seed audience matches 100% of your viewers, and stagger uploads (1–2/day at peak local hours) instead of dumping 6 videos in 1 minute.
+
+## 8. Viral V2 Blueprint (Top-Grossing Faceless Horror/Mystery Format)
+Engineered directly from the highest-grossing Shorts formats (Zack D. Films `85.4B` views, Mr. Nightmare, Fern, Bhoot FM, Horror Stories India, Khooni Kahaniyan) — enabled via `viralV2: true`:
+
+1. **Raw Found-Footage / CCTV / Flashlight Realism** (never glossy "AI art"):
+   - Shoot frames as gritty security camera footage, phone flashlight POV, or archival police evidence with real lens vignetting, subtle CRT scanlines, and natural shadows.
+2. **Live Ticking CCTV HUD + Time-Place-Threat Hook (`0.0s`)**:
+   - Frame 0 displays a live blinking red `REC · CAM-04` badge, ticking millisecond timecode (`03:12:04:18`), viewfinder corner brackets, and real location tag so the viewer's brain instantly registers real footage.
+3. **Visual Anomaly Reticle Callout (`callout`)**:
+   - On the climax reveal shot, drop a pulsing red targeting ring + `"LOOK HERE"` / `"यहाँ देखो"` label directly on the hidden silhouette/anomaly, followed by an immediate macro telephoto punch-in — forcing viewers to pause, squint, and replay (`>110%` AVD).
+4. **1–2 Word Bouncing Hormozi-Horror Captions (No Box Clutter)**:
+   - Heavy bold (`66–70px`) 1–2 word chunks with thick black stroke + hard drop shadow (no opaque dark pill covering the footage), Electric Yellow `#FFE042` on the active spoken word, and Blood Red `#FF3B30` on `dreadWords` (`scream`, `dead`, `blood`, `चीख`, `खून`, `मौत`, etc.).
+5. **The `0.32s` Dead-Silence Drop Before the Twist (`silence_drop_boom`)**:
+   - Cut the sub-bass drone completely silent for `0.32s` right before the twist word, then slam a sub-bass boom + riser (`whoosh_cut`, `cctv_static`, `accelerating_heartbeat`, `silence_drop_boom`).
+6. **Optional True AI Video Diffusion Upgrade**:
+   - Any scene in `episode.json` can swap seamlessly from animated photoreal stills to native AI video clips (`Kling` / `Wan 2.2` via `FAL_KEY` or `LTX-2`) via `videoSrc` in `CinematicShot.tsx`.
+

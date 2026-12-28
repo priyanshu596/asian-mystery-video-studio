@@ -1,0 +1,162 @@
+{
+  "id": "ep09-v2-hi-shaniwar-wada",
+  "slug": "09-v2-hi-shaniwar-wada",
+  "language": "hi",
+  "viralMode": true,
+  "viralV2": true,
+  "hookBanner": "पुणे · रात 3:12 · असली रहस्य",
+  "dreadWords": [
+    "अचानक",
+    "चीख",
+    "सन्नाटा",
+    "साया",
+    "खून",
+    "कत्ल",
+    "बंद",
+    "डरावनी",
+    "गायब",
+    "बचाओ",
+    "काका"
+  ],
+  "title": "पूर्णिमा की रात यहाँ कौन चीखता है?",
+  "subtitle": "शनिवार वाड़ा, पुणे, भारत",
+  "country": "India",
+  "region": "Pune · Maharashtra",
+  "year": "1773",
+  "coordinates": "18.52° N, 73.86° E",
+  "category": "historical_horror",
+  "caseStatus": "HAUNTED",
+  "closingQuestion": "क्या आप पूर्णिमा की रात यहाँ रुकेंगे?",
+  "accentColor": "#FF3B30",
+  "aspectRatio": "9:16",
+  "outroHoldMs": 160,
+  "voice": {
+    "provider": "edge",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+8%",
+    "pitch": "-2Hz"
+  },
+  "audio": {
+    "theme": "desert_ruins_india"
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "beat": "shock_hook",
+      "cctvCam": "CAM-04 // SHANIWAR WADA",
+      "narration": "रात के तीन बजकर बारह मिनट... पुणे के इस बंद किले के अंदर अचानक चीखें क्यों गूँजती हैं?",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "sub_hit",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_02",
+      "beat": "place",
+      "cctvCam": "GATE-01 // DILLI DARWAZA",
+      "narration": "सूरज डूबते ही शनिवार वाड़ा के भारी लोहे के दरवाज़े बंद कर दिए जाते हैं।",
+      "cameraMotion": "whip_pan_left",
+      "atmosphere": "dust",
+      "sfxCue": "whoosh_cut",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_03",
+      "beat": "pov_enter",
+      "cctvCam": "GUARD-POV // FULL MOON",
+      "narration": "1773 में इसी महल के अंदर तेरह साल के युवा पेशवा नारायणराव का बेरहमी से कत्ल हुआ था।",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "fog",
+      "sfxCue": "cctv_static",
+      "shockCut": true,
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_04",
+      "beat": "stairs",
+      "cctvCam": "GUARD-FLASH // ARCH 02",
+      "narration": "जान बचाने के लिए वह इन्हीं पत्थर की सीढ़ियों पर भागे थे।",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "dust",
+      "sfxCue": "whoosh_cut",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_05",
+      "beat": "gate_lock",
+      "cctvCam": "CAM-01 // PERIMETER",
+      "narration": "लेकिन उस रात महल के हर दरवाज़े पर सन्नाटा था और कोई मदद के लिए नहीं आया।",
+      "cameraMotion": "vertigo_creeping",
+      "atmosphere": "fog",
+      "sfxCue": "accelerating_heartbeat",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_06",
+      "beat": "fountain",
+      "cctvCam": "GUARD-POV // COURTYARD",
+      "narration": "आसपास रहने वाले लोग कहते हैं—हर पूर्णिमा की रात यहाँ हवा अचानक ठंडी हो जाती है।",
+      "cameraMotion": "drift_right",
+      "atmosphere": "fog",
+      "sfxCue": "whoosh_cut",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_07",
+      "beat": "reticle_reveal",
+      "cctvCam": "CAM-04 // MOTION ALERT",
+      "callout": {
+        "xPct": 76,
+        "yPct": 40,
+        "label": "यहाँ देखो"
+      },
+      "narration": "और इस खाली गलियारे के आखिरी कोने में एक अजीब साया दिखाई देता है।",
+      "cameraMotion": "slow_push_in",
+      "atmosphere": "fog",
+      "sfxCue": "cctv_static",
+      "shockCut": true,
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 90
+    },
+    {
+      "id": "scene_08",
+      "beat": "silence_drop_twist",
+      "cctvCam": "CAM-04 // 4X ZOOM",
+      "narration": "और अचानक सन्नाटे को चीरती हुई वही एक आवाज़ गूँजती है—काका, मुझे बचाओ!",
+      "cameraMotion": "punch_zoom",
+      "atmosphere": "fog",
+      "sfxCue": "silence_drop_boom",
+      "shockCut": true,
+      "leadSilenceMs": 320,
+      "tailSilenceMs": 100
+    },
+    {
+      "id": "scene_09",
+      "beat": "aftermath",
+      "cctvCam": "SIGNAL LOST",
+      "narration": "ढाई सौ साल बाद भी गार्ड्स रात को इस हिस्से के पास अकेले नहीं जाते।",
+      "cameraMotion": "handheld_dread",
+      "atmosphere": "dust",
+      "sfxCue": "hollow_bell",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 80
+    },
+    {
+      "id": "scene_10",
+      "beat": "loop",
+      "cctvCam": "CAM-04 // ARCHIVE",
+      "narration": "इसीलिए आज भी लोग डरते हैं कि...",
+      "cameraMotion": "slow_pull_out",
+      "atmosphere": "fog",
+      "sfxCue": "final_sting",
+      "leadSilenceMs": 50,
+      "tailSilenceMs": 60
+    }
+  ]
+}
